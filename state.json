@@ -5,58 +5,6 @@
   "@LaFabricaDelPodcast": "UUDFajagyC0Rq7l5mRSdUnIA"
  },
  "items": {
-  "ylUsrARFwiY": {
-   "id": "ylUsrARFwiY",
-   "title": "¿Pueden crecer a la vez la DEUDA y el SUPERÁVIT? El debate que anticipa TENSIONES para 2027",
-   "publishedAt": "2026-11-25T21:30:34Z",
-   "status": "none",
-   "start": null,
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1795646781830
-  },
-  "DH7H7IkqxXs": {
-   "id": "DH7H7IkqxXs",
-   "title": "¿ARGENTINA ESTÁ EN RECESIÓN TÉCNICA? El dato que reavivó la discusión | Yayi Morales",
-   "publishedAt": "2026-11-25T20:00:04Z",
-   "status": "none",
-   "start": null,
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1795646781830
-  },
-  "WaytsoWJD9E": {
-   "id": "WaytsoWJD9E",
-   "title": "¿QUÉ PREOCUPA AL MERCADO?",
-   "publishedAt": "2026-11-25T19:49:03Z",
-   "status": "none",
-   "start": null,
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1795646781830
-  },
-  "hifulE5WC4o": {
-   "id": "hifulE5WC4o",
-   "title": "¿EL RIESGO PAÍS PUEDE PRESIONAR MÁS AL DÓLAR? CAPRARULO ADVIERTE",
-   "publishedAt": "2026-11-25T18:30:20Z",
-   "status": "none",
-   "start": null,
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1795646781830
-  },
   "eQCJcr6lhus": {
    "id": "eQCJcr6lhus",
    "title": "LAS TRES ESTAFAS MÁS COMUNES Y CÓMO EVITARLAS 🚨",
@@ -121,21 +69,6 @@
    "handle": "@LaFabricaDelPodcast",
    "programs": [
     "La Fábrica Podcast"
-   ],
-   "via": {},
-   "people": [],
-   "firstSeen": 1795667938404
-  },
-  "lr1OMXa00eE": {
-   "id": "lr1OMXa00eE",
-   "title": "Gabriel Rolón: “SI NO DUELE, ES PORQUE NO AMASTE” | La Fórmula Podcast",
-   "publishedAt": "2026-11-18T17:00:13Z",
-   "status": "none",
-   "start": null,
-   "channel": "La Fórmula Podcast",
-   "handle": "@laformulapod",
-   "programs": [
-    "La Fórmula Podcast"
    ],
    "via": {},
    "people": [],
@@ -1138,6 +1071,71 @@
    "via": {},
    "people": [],
    "firstSeen": 1795873711529
+  },
+  "jyZrTnkB9r0": {
+   "id": "jyZrTnkB9r0",
+   "title": "¿QUÉ NO PUEDE FALTAR EN UNA PICADA?",
+   "publishedAt": "2026-11-28T20:05:34Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1795901334033
+  },
+  "83o2CQoP6yM": {
+   "id": "83o2CQoP6yM",
+   "title": "¿Por qué cada sacudón internacional golpea más fuerte a la Argentina? | Salvador Di Stéfano",
+   "publishedAt": "2026-11-28T19:00:23Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1795901334033
+  },
+  "02Rr2pPK74Q": {
+   "id": "02Rr2pPK74Q",
+   "title": "¿CÓMO RECUPERAR EL PESO? Esto dice MARÍA CASTIGLIONI",
+   "publishedAt": "2026-11-28T17:10:04Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1795901334033
+  },
+  "ltgFnksCGsA": {
+   "id": "ltgFnksCGsA",
+   "title": "Estados Unidos y China se acercan, pero la rivalidad sigue en pie | Horacio Busanello",
+   "publishedAt": "2026-11-28T16:00:39Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1795901334033
+  },
+  "fzjF8WZCtlE": {
+   "id": "fzjF8WZCtlE",
+   "title": "¿SABÉS USAR LOS CUBIERTOS? Así se come correctamente",
+   "publishedAt": "2026-11-28T14:18:24Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1795901334033
   }
  },
  "sent": {
