@@ -5,60 +5,6 @@
   "@LaFabricaDelPodcast": "UUDFajagyC0Rq7l5mRSdUnIA"
  },
  "items": {
-  "eQCJcr6lhus": {
-   "id": "eQCJcr6lhus",
-   "title": "LAS TRES ESTAFAS MÁS COMUNES Y CÓMO EVITARLAS 🚨",
-   "publishedAt": "2026-11-26T00:30:00Z",
-   "status": "none",
-   "start": null,
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1795667938404
-  },
-  "kni2iMYuQ3w": {
-   "id": "kni2iMYuQ3w",
-   "title": "¿HAY RECESIÓN EN ARGENTINA?",
-   "publishedAt": "2026-11-25T23:07:47Z",
-   "status": "none",
-   "start": null,
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1795667938404
-  },
-  "55UD9Ba4Hlg": {
-   "id": "55UD9Ba4Hlg",
-   "title": "“UN TERCIO DE NUESTRAS VENTAS SON ELÉCTRICOS”: la apuesta de BYD en Argentina",
-   "publishedAt": "2026-11-25T23:00:36Z",
-   "status": "none",
-   "start": null,
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1795667938404
-  },
-  "3tlBEtPVGIU": {
-   "id": "3tlBEtPVGIU",
-   "title": "La vida teniendo dislexia",
-   "publishedAt": "2026-11-21T15:00:29Z",
-   "status": "none",
-   "start": null,
-   "channel": "La Fábrica Podcast",
-   "handle": "@LaFabricaDelPodcast",
-   "programs": [
-    "La Fábrica Podcast"
-   ],
-   "via": {},
-   "people": [],
-   "firstSeen": 1795667938404
-  },
   "RTz-86kD5Xk": {
    "id": "RTz-86kD5Xk",
    "title": "INFLACIÓN Y RIESGO PAÍS: La reacción de WILLY LABORDA a la economía de MILEI",
@@ -121,21 +67,6 @@
    "id": "v_mXfSKdoDY",
    "title": "Gabriel Rolón: EL DUELO DE LO QUE NO PUDO SER | La Fórmula Podcast",
    "publishedAt": "2026-11-18T20:00:08Z",
-   "status": "none",
-   "start": null,
-   "channel": "La Fórmula Podcast",
-   "handle": "@laformulapod",
-   "programs": [
-    "La Fórmula Podcast"
-   ],
-   "via": {},
-   "people": [],
-   "firstSeen": 1795703314059
-  },
-  "80ddkAMT__s": {
-   "id": "80ddkAMT__s",
-   "title": "Gabriel Rolón: LA LECCIÓN DE MI PADRE QUE CAMBIÓ MI VIDA | La Fórmula Podcast",
-   "publishedAt": "2026-11-18T19:00:04Z",
    "status": "none",
    "start": null,
    "channel": "La Fórmula Podcast",
@@ -1134,6 +1065,73 @@
    "via": {},
    "people": [],
    "firstSeen": 1795919417197
+  },
+  "4aI-3BbY56k": {
+   "id": "4aI-3BbY56k",
+   "title": "¿POR QUÉ WALL STREET NO INVIERTE EN ARGENTINA?",
+   "publishedAt": "2026-11-29T17:14:18Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1795978986864
+  },
+  "NYZFfqDnUH0": {
+   "id": "NYZFfqDnUH0",
+   "title": "Cerró su empresa a los 46 años para dedicarse a la pintura | Historias de vida con Damián Di Pace",
+   "publishedAt": "2026-11-29T16:00:03Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1795978986864
+  },
+  "FQOYBLLOqcg": {
+   "id": "FQOYBLLOqcg",
+   "title": "¿DÓLAR O PLAZO FIJO? ¿QUÉ CONVIENE?",
+   "publishedAt": "2026-11-29T14:07:07Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1795978986864
+  },
+  "GgBTYR9vEo8": {
+   "id": "GgBTYR9vEo8",
+   "title": "El fin de los medios tradicionales: ¿qué está pasando realmente?",
+   "publishedAt": "2026-11-29T13:00:31Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1795978986864
+  },
+  "K5AtHBYVLWI": {
+   "id": "K5AtHBYVLWI",
+   "title": "#129 - La inversión rércord del sector automotriz, Gustavo Salinas",
+   "publishedAt": "2026-11-28T23:32:52Z",
+   "status": "upcoming",
+   "start": "2026-11-29T23:00:00Z",
+   "channel": "La Fábrica Podcast",
+   "handle": "@LaFabricaDelPodcast",
+   "programs": [
+    "La Fábrica Podcast"
+   ],
+   "via": {},
+   "people": [],
+   "firstSeen": 1795978986864
   }
  },
  "sent": {
@@ -1411,15 +1409,16 @@
   "hDd5GpcWLdE:new": 1795791693477,
   "OT_-199gYdk:new": 1795791693477,
   "1qd9zuqhqwo:new": 1795791693477,
-  "spo0wlk5DM0:new": 1795873711529
+  "spo0wlk5DM0:new": 1795873711529,
+  "K5AtHBYVLWI:new": 1795978986864
  },
  "day": {
   "date": "2026-11-29",
-  "count": 0
+  "count": 1
  },
  "initialized": true,
- "lastDigest": "2026-11-28",
- "lastDigestAt": 1795873711529,
+ "lastDigest": "2026-11-29",
+ "lastDigestAt": 1795978986864,
  "known": {
   "@Cronista_ar": true,
   "@laformulapod": true,
