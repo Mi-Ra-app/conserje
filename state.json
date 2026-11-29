@@ -59,21 +59,6 @@
    "people": [],
    "firstSeen": 1795667938404
   },
-  "zFfYK7OpHjs": {
-   "id": "zFfYK7OpHjs",
-   "title": "\"La herencia es un error de cálculos\"",
-   "publishedAt": "2026-11-21T15:00:00Z",
-   "status": "none",
-   "start": null,
-   "channel": "La Fábrica Podcast",
-   "handle": "@LaFabricaDelPodcast",
-   "programs": [
-    "La Fábrica Podcast"
-   ],
-   "via": {},
-   "people": [],
-   "firstSeen": 1795667938404
-  },
   "RTz-86kD5Xk": {
    "id": "RTz-86kD5Xk",
    "title": "INFLACIÓN Y RIESGO PAÍS: La reacción de WILLY LABORDA a la economía de MILEI",
@@ -1136,6 +1121,19 @@
    "via": {},
    "people": [],
    "firstSeen": 1795901334033
+  },
+  "tGS2saWGqbc": {
+   "id": "tGS2saWGqbc",
+   "title": "DI STEFANO, CONTUNDENTE: \"EE.UU. AYUDARÁ A LA ARGENTINA\"",
+   "publishedAt": "2026-11-28T23:06:40Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1795919417197
   }
  },
  "sent": {
