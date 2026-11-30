@@ -35,49 +35,6 @@
    "people": [],
    "firstSeen": 1795703314059
   },
-  "3adjqOcGTak": {
-   "id": "3adjqOcGTak",
-   "title": "¿24 SISTEMAS TRIBUTARIOS PARA UNA EMPRESA? LA CRUDA REALIDAD DE LOS IMPUESTOS EN ARGENTINA",
-   "publishedAt": "2026-11-26T17:11:06Z",
-   "status": "none",
-   "start": "2026-11-26T15:00:00Z",
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1795703314059
-  },
-  "2qcA4q2UpUQ": {
-   "id": "2qcA4q2UpUQ",
-   "title": "Gabriel Rolón: “SIEMPRE VAN A FALTAR 5 PARA EL PESO” | La Fórmula Podcast",
-   "publishedAt": "2026-11-18T23:00:14Z",
-   "status": "none",
-   "start": null,
-   "channel": "La Fórmula Podcast",
-   "handle": "@laformulapod",
-   "programs": [
-    "La Fórmula Podcast"
-   ],
-   "via": {},
-   "people": [],
-   "firstSeen": 1795703314059
-  },
-  "v_mXfSKdoDY": {
-   "id": "v_mXfSKdoDY",
-   "title": "Gabriel Rolón: EL DUELO DE LO QUE NO PUDO SER | La Fórmula Podcast",
-   "publishedAt": "2026-11-18T20:00:08Z",
-   "status": "none",
-   "start": null,
-   "channel": "La Fórmula Podcast",
-   "handle": "@laformulapod",
-   "programs": [
-    "La Fórmula Podcast"
-   ],
-   "via": {},
-   "people": [],
-   "firstSeen": 1795703314059
-  },
   "ayotwdHoUYA": {
    "id": "ayotwdHoUYA",
    "title": "ESPAÑA VUELVE A LAS URNAS CON PEDRO SÁNCHEZ BAJO PRESIÓN",
@@ -1120,9 +1077,9 @@
   },
   "K5AtHBYVLWI": {
    "id": "K5AtHBYVLWI",
-   "title": "#129 - La inversión rércord del sector automotriz, Gustavo Salinas",
-   "publishedAt": "2026-11-28T23:32:52Z",
-   "status": "upcoming",
+   "title": "#129 - De empleado a Presidente de Toyota, Gustavo Salinas",
+   "publishedAt": "2026-11-29T23:00:20Z",
+   "status": "none",
    "start": "2026-11-29T23:00:00Z",
    "channel": "La Fábrica Podcast",
    "handle": "@LaFabricaDelPodcast",
@@ -1132,6 +1089,45 @@
    "via": {},
    "people": [],
    "firstSeen": 1795978986864
+  },
+  "_sl0AytJ3bk": {
+   "id": "_sl0AytJ3bk",
+   "title": "EMILIO OCAMPO: \"EL ESTADO VIOLA LAS LEYES IMPUNEMENTE EN ARGENTINA\"",
+   "publishedAt": "2026-11-30T00:08:04Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1796001503945
+  },
+  "0BGBVCGbftM": {
+   "id": "0BGBVCGbftM",
+   "title": "ESTE ARGENTINO CONQUISTÓ YOUTUBE Y ES PROBABLE QUE NO SEPAS QUIÉN ES",
+   "publishedAt": "2026-11-29T20:05:44Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1796001503945
+  },
+  "cIN0PnSOtuU": {
+   "id": "cIN0PnSOtuU",
+   "title": "El dólar pone a prueba el PLAN ECONÓMICO de MILEI | Iván Carrino",
+   "publishedAt": "2026-11-29T19:30:22Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1796001503945
   }
  },
  "sent": {
