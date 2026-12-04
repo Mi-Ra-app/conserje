@@ -5,118 +5,6 @@
   "@LaFabricaDelPodcast": "UUDFajagyC0Rq7l5mRSdUnIA"
  },
  "items": {
-  "p7h5t-k2StE": {
-   "id": "p7h5t-k2StE",
-   "title": "¿POR QUÉ SUBIÓ EL RIESGO PAÍS? ESTO DICE JOSÉ LUIS DAZA",
-   "publishedAt": "2026-12-01T02:48:58Z",
-   "status": "none",
-   "start": null,
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1796126360488
-  },
-  "eVmlvYKFYzI": {
-   "id": "eVmlvYKFYzI",
-   "title": "DOBLE ALERTA PARA MILEI Y CAPUTO: El análisis de Willy Laborda sobre el RIESGO PAÍS y el DÓLAR",
-   "publishedAt": "2026-12-01T15:56:25Z",
-   "status": "none",
-   "start": "2026-12-01T14:00:00Z",
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1796126360488
-  },
-  "jC-kq4oOeMk": {
-   "id": "jC-kq4oOeMk",
-   "title": "EL PLAN DE MILEI, ¿DE LOS MÁS EXITOSOS EN EL MUNDO? | José Luis Daza",
-   "publishedAt": "2026-12-01T02:12:24Z",
-   "status": "none",
-   "start": null,
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1796126360488
-  },
-  "t2a44VUz5wM": {
-   "id": "t2a44VUz5wM",
-   "title": "ESTO NECESITA MILEI PARA REELEGIR",
-   "publishedAt": "2026-11-30T23:42:08Z",
-   "status": "none",
-   "start": null,
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1796126360488
-  },
-  "L3AKhA2510w": {
-   "id": "L3AKhA2510w",
-   "title": "Mejorar un segundo de producción genera USD 60 millones",
-   "publishedAt": "2026-12-01T07:12:49Z",
-   "status": "none",
-   "start": null,
-   "channel": "La Fábrica Podcast",
-   "handle": "@LaFabricaDelPodcast",
-   "programs": [
-    "La Fábrica Podcast"
-   ],
-   "via": {},
-   "people": [],
-   "firstSeen": 1796126360488
-  },
-  "TzHjW7x4TDY": {
-   "id": "TzHjW7x4TDY",
-   "title": "El orgullo de que el Papa haya elegido Toyota",
-   "publishedAt": "2026-12-01T07:12:09Z",
-   "status": "none",
-   "start": null,
-   "channel": "La Fábrica Podcast",
-   "handle": "@LaFabricaDelPodcast",
-   "programs": [
-    "La Fábrica Podcast"
-   ],
-   "via": {},
-   "people": [],
-   "firstSeen": 1796126360488
-  },
-  "i80x_RJqhyw": {
-   "id": "i80x_RJqhyw",
-   "title": "De empleado a presidente de Toyota",
-   "publishedAt": "2026-12-01T07:11:30Z",
-   "status": "none",
-   "start": null,
-   "channel": "La Fábrica Podcast",
-   "handle": "@LaFabricaDelPodcast",
-   "programs": [
-    "La Fábrica Podcast"
-   ],
-   "via": {},
-   "people": [],
-   "firstSeen": 1796126360488
-  },
-  "A_QtPrpDjhA": {
-   "id": "A_QtPrpDjhA",
-   "title": "El sueño gastronómico de Cabito",
-   "publishedAt": "2026-12-01T07:10:37Z",
-   "status": "none",
-   "start": null,
-   "channel": "La Fábrica Podcast",
-   "handle": "@LaFabricaDelPodcast",
-   "programs": [
-    "La Fábrica Podcast"
-   ],
-   "via": {},
-   "people": [],
-   "firstSeen": 1796126360488
-  },
   "-WL--0C5yCM": {
    "id": "-WL--0C5yCM",
    "title": "EN VIVO | Conferencia de prensa del vocero presidencial Adrián Ravier",
@@ -363,51 +251,6 @@
    "handle": "@LaFabricaDelPodcast",
    "programs": [
     "La Fábrica Podcast"
-   ],
-   "via": {},
-   "people": [],
-   "firstSeen": 1796207497205
-  },
-  "C2WFKAZ8oNA": {
-   "id": "C2WFKAZ8oNA",
-   "title": "#54 - Francisco Cerúndolo: la historia de la raqueta número uno de la Argentina",
-   "publishedAt": "2026-12-01T23:00:07Z",
-   "status": "none",
-   "start": "2026-12-01T23:00:00Z",
-   "channel": "La Fábrica Podcast",
-   "handle": "@LaFabricaDelPodcast",
-   "programs": [
-    "La Fábrica Podcast"
-   ],
-   "via": {},
-   "people": [],
-   "firstSeen": 1796207497205
-  },
-  "o_unvqdyeRI": {
-   "id": "o_unvqdyeRI",
-   "title": "Santiago Bilinkis: ¿ESTAMOS A TIEMPO DE FRENAR LA INTELIGENCIA ARTIFICIAL? | La Fórmula Podcast",
-   "publishedAt": "2026-11-27T14:31:16Z",
-   "status": "none",
-   "start": null,
-   "channel": "La Fórmula Podcast",
-   "handle": "@laformulapod",
-   "programs": [
-    "La Fórmula Podcast"
-   ],
-   "via": {},
-   "people": [],
-   "firstSeen": 1796207497205
-  },
-  "UP87Dblvcqg": {
-   "id": "UP87Dblvcqg",
-   "title": "La IA que viene: lo bueno, lo malo y lo que podemos hacer con Santiago Bilinkis | La Fórmula Podcast",
-   "publishedAt": "2026-11-27T11:00:14Z",
-   "status": "none",
-   "start": null,
-   "channel": "La Fórmula Podcast",
-   "handle": "@laformulapod",
-   "programs": [
-    "La Fórmula Podcast"
    ],
    "via": {},
    "people": [],
@@ -1102,6 +945,161 @@
    "via": {},
    "people": [],
    "firstSeen": 1796372031879
+  },
+  "YebwQHeQE8k": {
+   "id": "YebwQHeQE8k",
+   "title": "🟣 EN VIVO | CUENTAS CLARAS con Sebas Davidovsky y Cata De Elía",
+   "publishedAt": "2026-12-04T13:25:08Z",
+   "status": "live",
+   "start": "2026-12-04T15:00:00Z",
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1796403699760
+  },
+  "h-inFAMOAVk": {
+   "id": "h-inFAMOAVk",
+   "title": "EN VIVO | MILEI VUELVE A TOMAR LAS RIENDAS DEL MERCOSUR EN MEDIO DE LA TENSIÓN CON LULA",
+   "publishedAt": "2026-12-04T13:18:10Z",
+   "status": "none",
+   "start": "2026-12-04T13:18:10Z",
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1796403699760
+  },
+  "YOj9wi4gT2M": {
+   "id": "YOj9wi4gT2M",
+   "title": "\"2027 SERÁ SUDOR Y LÁGRIMAS\": LA PREDICCIÓN DE UN ECONOMISTA",
+   "publishedAt": "2026-12-04T15:58:27Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1796403699760
+  },
+  "sqq0wB14KM8": {
+   "id": "sqq0wB14KM8",
+   "title": "Por qué la ECONOMÍA ARGENTINA no logra despegar pese a una cosecha RÉCORD | Mariano Flores Vidal",
+   "publishedAt": "2026-12-04T15:53:40Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1796403699760
+  },
+  "EUBnnIx7wko": {
+   "id": "EUBnnIx7wko",
+   "title": "\"EL 2027 VA A SER SUDOR Y LÁGRIMAS\": LA ADVERTENCIA DE UN ECONOMISTA PARA LA ECONOMÍA ARGENTINA",
+   "publishedAt": "2026-12-04T15:21:03Z",
+   "status": "none",
+   "start": "2026-12-04T14:00:00Z",
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1796403699760
+  },
+  "ceBJZBCXGDQ": {
+   "id": "ceBJZBCXGDQ",
+   "title": "¿Por qué la mayoría de las EMPRESAS no ven resultados con la IA? | Sin manual",
+   "publishedAt": "2026-12-04T14:00:09Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [
+    "Sin Manual"
+   ],
+   "via": {
+    "Sin Manual": "el título"
+   },
+   "people": [],
+   "firstSeen": 1796403699760
+  },
+  "nUsKzlM72dg": {
+   "id": "nUsKzlM72dg",
+   "title": "🔴 EN VIVO | LQD con Juli Zancada, Andrew Losano, Sofi Altuna y Pablo Finanzas",
+   "publishedAt": "2026-12-04T13:27:01Z",
+   "status": "upcoming",
+   "start": "2026-12-04T17:00:00Z",
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1796403699760
+  },
+  "0ANcmMUJefE": {
+   "id": "0ANcmMUJefE",
+   "title": "La mentalidad, un factor innegociable",
+   "publishedAt": "2026-12-01T07:09:48Z",
+   "status": "none",
+   "start": null,
+   "channel": "La Fábrica Podcast",
+   "handle": "@LaFabricaDelPodcast",
+   "programs": [
+    "La Fábrica Podcast"
+   ],
+   "via": {},
+   "people": [],
+   "firstSeen": 1796403699760
+  },
+  "wN-GbvmiPyw": {
+   "id": "wN-GbvmiPyw",
+   "title": "¿Por qué los extranjeros compran en Buenos Aires?",
+   "publishedAt": "2026-12-01T07:08:27Z",
+   "status": "none",
+   "start": null,
+   "channel": "La Fábrica Podcast",
+   "handle": "@LaFabricaDelPodcast",
+   "programs": [
+    "La Fábrica Podcast"
+   ],
+   "via": {},
+   "people": [],
+   "firstSeen": 1796403699760
+  },
+  "XV4Qqt_i5m0": {
+   "id": "XV4Qqt_i5m0",
+   "title": "¿Por qué Chile si y nosotros no?",
+   "publishedAt": "2026-12-01T07:07:34Z",
+   "status": "none",
+   "start": null,
+   "channel": "La Fábrica Podcast",
+   "handle": "@LaFabricaDelPodcast",
+   "programs": [
+    "La Fábrica Podcast"
+   ],
+   "via": {},
+   "people": [],
+   "firstSeen": 1796403699760
+  },
+  "YtdxCznjsYY": {
+   "id": "YtdxCznjsYY",
+   "title": "El problema de la logística argentina",
+   "publishedAt": "2026-12-01T07:06:56Z",
+   "status": "none",
+   "start": null,
+   "channel": "La Fábrica Podcast",
+   "handle": "@LaFabricaDelPodcast",
+   "programs": [
+    "La Fábrica Podcast"
+   ],
+   "via": {},
+   "people": [],
+   "firstSeen": 1796403699760
   }
  },
  "sent": {
@@ -1401,15 +1399,18 @@
   "mfqnytb3SjA:new": 1796302355329,
   "mfqnytb3SjA:300": 1796302355329,
   "iYkYpKF1hQo:new": 1796302355329,
-  "QtBkRHKC50U:new": 1796302355329
+  "QtBkRHKC50U:new": 1796302355329,
+  "WgFKwp3gBOk:new": 1796403699760,
+  "WXqBbyfCnTI:new": 1796403699760,
+  "ceBJZBCXGDQ:new": 1796403699760
  },
  "day": {
   "date": "2026-12-04",
-  "count": 0
+  "count": 3
  },
  "initialized": true,
- "lastDigest": "2026-12-03",
- "lastDigestAt": 1796302355329,
+ "lastDigest": "2026-12-04",
+ "lastDigestAt": 1796403699760,
  "known": {
   "@Cronista_ar": true,
   "@laformulapod": true,
