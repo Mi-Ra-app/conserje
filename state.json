@@ -31,32 +31,6 @@
    "people": [],
    "firstSeen": 1796207497205
   },
-  "QJAV5eNk0Fo": {
-   "id": "QJAV5eNk0Fo",
-   "title": "\"QUERER INMIGRACIÓN ORDENADA NO ES XENOFOBIA\": MARIANA BREY CONTRA EL PROGRESISMO",
-   "publishedAt": "2026-12-02T00:43:18Z",
-   "status": "none",
-   "start": null,
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1796207497205
-  },
-  "Ozsn798EWxM": {
-   "id": "Ozsn798EWxM",
-   "title": "\"MILEI VA A SER REELECTO\": La TAJANTE PREDICCIÓN de CATALÁN para 2027 | Nada Personal",
-   "publishedAt": "2026-12-02T00:38:36Z",
-   "status": "none",
-   "start": "2026-12-01T23:00:00Z",
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1796207497205
-  },
   "mfqnytb3SjA": {
    "id": "mfqnytb3SjA",
    "title": "Los consejos para hacer CRECER tu NEGOCIO sin perder el CONTROL | Sin Manual con Jonatan Loidi",
@@ -763,7 +737,7 @@
   "h-inFAMOAVk": {
    "id": "h-inFAMOAVk",
    "title": "EN VIVO | MILEI VUELVE A TOMAR LAS RIENDAS DEL MERCOSUR EN MEDIO DE LA TENSIÓN CON LULA",
-   "publishedAt": "2026-12-04T13:18:10Z",
+   "publishedAt": "2026-12-05T04:36:29Z",
    "status": "none",
    "start": "2026-12-04T13:18:10Z",
    "channel": "El Cronista Stream",
@@ -801,7 +775,7 @@
   },
   "EUBnnIx7wko": {
    "id": "EUBnnIx7wko",
-   "title": "\"EL 2027 VA A SER SUDOR Y LÁGRIMAS\": LA ADVERTENCIA DE UN ECONOMISTA PARA LA ECONOMÍA ARGENTINA",
+   "title": "MILEI ASUMIÓ LA PRESIDENCIA DEL MERCOSUR: LA REACCIÓN DE WILLY LABORDA",
    "publishedAt": "2026-12-04T15:21:03Z",
    "status": "none",
    "start": "2026-12-04T14:00:00Z",
@@ -1010,7 +984,7 @@
    "id": "EIXq-QLs-3I",
    "title": "#38 - Ramiro Marra: de romper el tabú de hablar de plata a revolucionar el mercado financiero",
    "publishedAt": "2026-12-04T23:00:08Z",
-   "status": "live",
+   "status": "none",
    "start": "2026-12-04T23:00:00Z",
    "channel": "La Fábrica Podcast",
    "handle": "@LaFabricaDelPodcast",
@@ -1110,6 +1084,36 @@
    "via": {},
    "people": [],
    "firstSeen": 1796428395799
+  },
+  "U0129jUFoFA": {
+   "id": "U0129jUFoFA",
+   "title": "El precio de estar entre los 20 mejores del mundo",
+   "publishedAt": "2026-12-02T02:13:44Z",
+   "status": "none",
+   "start": null,
+   "channel": "La Fábrica Podcast",
+   "handle": "@LaFabricaDelPodcast",
+   "programs": [
+    "La Fábrica Podcast"
+   ],
+   "via": {},
+   "people": [],
+   "firstSeen": 1796449178318
+  },
+  "C4bfk8LtiY8": {
+   "id": "C4bfk8LtiY8",
+   "title": "#16 - De crear un videojuego a los 16 años a revolucionar la educación, Tomás Giovanetti",
+   "publishedAt": "2026-12-02T01:00:09Z",
+   "status": "none",
+   "start": "2026-12-02T01:00:00Z",
+   "channel": "La Fábrica Podcast",
+   "handle": "@LaFabricaDelPodcast",
+   "programs": [
+    "La Fábrica Podcast"
+   ],
+   "via": {},
+   "people": [],
+   "firstSeen": 1796449178318
   }
  },
  "sent": {
@@ -1417,8 +1421,8 @@
   "C2WFKAZ8oNA:new": 1796428395799
  },
  "day": {
-  "date": "2026-12-04",
-  "count": 5
+  "date": "2026-12-05",
+  "count": 0
  },
  "initialized": true,
  "lastDigest": "2026-12-04",
