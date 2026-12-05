@@ -5,32 +5,6 @@
   "@LaFabricaDelPodcast": "UUDFajagyC0Rq7l5mRSdUnIA"
  },
  "items": {
-  "-WL--0C5yCM": {
-   "id": "-WL--0C5yCM",
-   "title": "EN VIVO | Conferencia de prensa del vocero presidencial Adrián Ravier",
-   "publishedAt": "2026-12-02T03:19:16Z",
-   "status": "none",
-   "start": "2026-12-01T14:00:00Z",
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1796207497205
-  },
-  "mwEhMGiT0vg": {
-   "id": "mwEhMGiT0vg",
-   "title": "\"LA TRANSFORMACIÓN QUE HIZO EN YPF ES TREMENDA\": Catalán LLENÓ DE ELOGIOS a Horacio Marín",
-   "publishedAt": "2026-12-02T00:58:55Z",
-   "status": "none",
-   "start": null,
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1796207497205
-  },
   "mfqnytb3SjA": {
    "id": "mfqnytb3SjA",
    "title": "Los consejos para hacer CRECER tu NEGOCIO sin perder el CONTROL | Sin Manual con Jonatan Loidi",
@@ -1114,6 +1088,32 @@
    "via": {},
    "people": [],
    "firstSeen": 1796449178318
+  },
+  "C0pwRE_Pv-o": {
+   "id": "C0pwRE_Pv-o",
+   "title": "¿EL PERONISMO PUEDE IR DIVIDIDO?",
+   "publishedAt": "2026-12-05T14:11:11Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1796481755765
+  },
+  "GWeB5DrO9Wg": {
+   "id": "GWeB5DrO9Wg",
+   "title": "\"POR AYUDAR A MI PADRE ME ENAMORÉ DEL VINO\" | Laura Catena en Sello Argento",
+   "publishedAt": "2026-12-05T13:00:33Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1796481755765
   }
  },
  "sent": {
@@ -1418,15 +1418,16 @@
   "WXqBbyfCnTI:new": 1796403699760,
   "ceBJZBCXGDQ:new": 1796403699760,
   "EIXq-QLs-3I:new": 1796428395799,
-  "C2WFKAZ8oNA:new": 1796428395799
+  "C2WFKAZ8oNA:new": 1796428395799,
+  "C4bfk8LtiY8:new": 1796481755765
  },
  "day": {
   "date": "2026-12-05",
-  "count": 0
+  "count": 1
  },
  "initialized": true,
- "lastDigest": "2026-12-04",
- "lastDigestAt": 1796403699760,
+ "lastDigest": "2026-12-05",
+ "lastDigestAt": 1796481755765,
  "known": {
   "@Cronista_ar": true,
   "@laformulapod": true,
