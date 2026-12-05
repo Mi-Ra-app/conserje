@@ -421,81 +421,6 @@
    "people": [],
    "firstSeen": 1796302355329
   },
-  "W7TkGyvXNqI": {
-   "id": "W7TkGyvXNqI",
-   "title": "5 expertos en salud: ¿LOS CARBOHIDRATOS ENGORDAN? | La Fórmula Podcast",
-   "publishedAt": "2026-12-02T14:00:39Z",
-   "status": "none",
-   "start": null,
-   "channel": "La Fórmula Podcast",
-   "handle": "@laformulapod",
-   "programs": [
-    "La Fórmula Podcast"
-   ],
-   "via": {},
-   "people": [],
-   "firstSeen": 1796302355329
-  },
-  "2Q1XErtM9YY": {
-   "id": "2Q1XErtM9YY",
-   "title": "5 EXPERTOS revelan qué estamos haciendo mal con nuestra SALUD | La Fórmula Podcast",
-   "publishedAt": "2026-12-02T11:00:08Z",
-   "status": "none",
-   "start": null,
-   "channel": "La Fórmula Podcast",
-   "handle": "@laformulapod",
-   "programs": [
-    "La Fórmula Podcast"
-   ],
-   "via": {},
-   "people": [],
-   "firstSeen": 1796302355329
-  },
-  "6xtaFjOSeCw": {
-   "id": "6xtaFjOSeCw",
-   "title": "Santiago Bilinkis: NADIE SUBE UN VIDEO CUANDO LA ESTÁ PASANDO MAL | La Fórmula Podcast",
-   "publishedAt": "2026-11-27T19:00:37Z",
-   "status": "none",
-   "start": null,
-   "channel": "La Fórmula Podcast",
-   "handle": "@laformulapod",
-   "programs": [
-    "La Fórmula Podcast"
-   ],
-   "via": {},
-   "people": [],
-   "firstSeen": 1796302355329
-  },
-  "NjCLfk4Jh5I": {
-   "id": "NjCLfk4Jh5I",
-   "title": "Santiago Bilinkis: TU PAREJA DE IA ESTÁ DISEÑADA PARA ENAMORARTE | La Fórmula Podcast",
-   "publishedAt": "2026-11-27T17:00:20Z",
-   "status": "none",
-   "start": null,
-   "channel": "La Fórmula Podcast",
-   "handle": "@laformulapod",
-   "programs": [
-    "La Fórmula Podcast"
-   ],
-   "via": {},
-   "people": [],
-   "firstSeen": 1796302355329
-  },
-  "7KgGP4QbEwY": {
-   "id": "7KgGP4QbEwY",
-   "title": "Santiago Bilinkis: UNA IA SIN SENTIDO COMÚN PODRÍA HACER COSAS HORRIBLES | La Fórmula Podcast",
-   "publishedAt": "2026-11-27T15:30:28Z",
-   "status": "none",
-   "start": null,
-   "channel": "La Fórmula Podcast",
-   "handle": "@laformulapod",
-   "programs": [
-    "La Fórmula Podcast"
-   ],
-   "via": {},
-   "people": [],
-   "firstSeen": 1796302355329
-  },
   "36iRGdMrYyg": {
    "id": "36iRGdMrYyg",
    "title": "¿QUÉ RIESGOS TRAE LA IA?",
@@ -1114,6 +1039,71 @@
    "via": {},
    "people": [],
    "firstSeen": 1796481755765
+  },
+  "ZcIPGktY3-w": {
+   "id": "ZcIPGktY3-w",
+   "title": "¿LA IA CAMBIARÁ EL TRABAJO?",
+   "publishedAt": "2026-12-05T20:32:06Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1796508045657
+  },
+  "HI4bdPH1_gU": {
+   "id": "HI4bdPH1_gU",
+   "title": "¿COBRÁS EL AGUINALDO? MODO FINANZAS REVELA COMO INVERTIRLO | LQD",
+   "publishedAt": "2026-12-05T19:00:10Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1796508045657
+  },
+  "bLnfKd9DRcY": {
+   "id": "bLnfKd9DRcY",
+   "title": "CÓMO USAR LA IA PARA ELEGIR UN BUEN VINO",
+   "publishedAt": "2026-12-05T18:05:49Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1796508045657
+  },
+  "kaW82ULPkqM": {
+   "id": "kaW82ULPkqM",
+   "title": "\"EL RIESGO PAÍS VA A IR BAJANDO\": El pronóstico de Adrián Ravier para 2027",
+   "publishedAt": "2026-12-05T16:00:01Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1796508045657
+  },
+  "zAxIF4MKO84": {
+   "id": "zAxIF4MKO84",
+   "title": "LA \"MASCOTA\" INSÓLITA QUE FUE UN ÉXITO DE VENTAS",
+   "publishedAt": "2026-12-05T15:32:32Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1796508045657
   }
  },
  "sent": {
