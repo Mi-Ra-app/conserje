@@ -161,49 +161,6 @@
    "people": [],
    "firstSeen": 1796372031879
   },
-  "mXMiy2J5wKI": {
-   "id": "mXMiy2J5wKI",
-   "title": "MERCADO PAGO SERÁ UN BANCO: qué cambia para millones de usuarios | La columna de Seba Davidovsky",
-   "publishedAt": "2026-12-03T12:57:24Z",
-   "status": "none",
-   "start": null,
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1796372031879
-  },
-  "WgFKwp3gBOk": {
-   "id": "WgFKwp3gBOk",
-   "title": "#7 - Misión 7 - ¿Puede la Patagonia convertirse en un Hub de IA? Germán Palladino y Axel Arias",
-   "publishedAt": "2026-12-04T01:00:08Z",
-   "status": "none",
-   "start": "2026-12-04T01:00:00Z",
-   "channel": "La Fábrica Podcast",
-   "handle": "@LaFabricaDelPodcast",
-   "programs": [
-    "La Fábrica Podcast"
-   ],
-   "via": {},
-   "people": [],
-   "firstSeen": 1796372031879
-  },
-  "WXqBbyfCnTI": {
-   "id": "WXqBbyfCnTI",
-   "title": "#70 - De cadete a liderar la empresa familiar, María Clara Mato",
-   "publishedAt": "2026-12-03T23:00:10Z",
-   "status": "none",
-   "start": "2026-12-03T23:00:00Z",
-   "channel": "La Fábrica Podcast",
-   "handle": "@LaFabricaDelPodcast",
-   "programs": [
-    "La Fábrica Podcast"
-   ],
-   "via": {},
-   "people": [],
-   "firstSeen": 1796372031879
-  },
   "YebwQHeQE8k": {
    "id": "YebwQHeQE8k",
    "title": "\"MILEI VA A GANAR EN PRIMERA VUELTA\": La predicción de BONGIOVANNI en Cuentas Claras",
@@ -1040,8 +997,8 @@
   "W0UDK0xcYJQ": {
    "id": "W0UDK0xcYJQ",
    "title": "#130 - ¿Que hicieron para que Nissan los elija?, Sergio Schwartz",
-   "publishedAt": "2026-12-06T16:20:44Z",
-   "status": "upcoming",
+   "publishedAt": "2026-12-06T23:00:10Z",
+   "status": "none",
    "start": "2026-12-06T23:00:00Z",
    "channel": "La Fábrica Podcast",
    "handle": "@LaFabricaDelPodcast",
@@ -1126,6 +1083,45 @@
    "via": {},
    "people": [],
    "firstSeen": 1796586757950
+  },
+  "zW7QcbinkWU": {
+   "id": "zW7QcbinkWU",
+   "title": "LA INDIGNACIÓN DE OLIVETO CON LOS DIPUTADOS: \"BUSCAN EL RECORTE EN REDES\"",
+   "publishedAt": "2026-12-06T23:05:20Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1796607623707
+  },
+  "l8qMSw9TVw0": {
+   "id": "l8qMSw9TVw0",
+   "title": "ASÍ ES EL LUGAR MÁS CALIENTE DEL MUNDO",
+   "publishedAt": "2026-12-06T20:33:43Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1796607623707
+  },
+  "ByXTl6fR9sY": {
+   "id": "ByXTl6fR9sY",
+   "title": "Qué está pasando con el RIESGO PAÍS y qué temen los inversores | Mariano Flores Vidal",
+   "publishedAt": "2026-12-06T20:00:26Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1796607623707
   }
  },
  "sent": {
