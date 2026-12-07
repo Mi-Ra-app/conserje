@@ -135,32 +135,6 @@
    "people": [],
    "firstSeen": 1796372031879
   },
-  "5ikKWUC-mCI": {
-   "id": "5ikKWUC-mCI",
-   "title": "¿QUÉ SOSTIENE A MILEI?",
-   "publishedAt": "2026-12-03T16:43:30Z",
-   "status": "none",
-   "start": null,
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1796372031879
-  },
-  "T_A5B3mUdUE": {
-   "id": "T_A5B3mUdUE",
-   "title": "\"VAMOS A UNA ARGENTINA CON MENOS ESTADO Y MÁS LIBERTAD\": El mensaje de Milei que ILUSIONA",
-   "publishedAt": "2026-12-03T15:40:46Z",
-   "status": "none",
-   "start": null,
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1796372031879
-  },
   "YebwQHeQE8k": {
    "id": "YebwQHeQE8k",
    "title": "\"MILEI VA A GANAR EN PRIMERA VUELTA\": La predicción de BONGIOVANNI en Cuentas Claras",
@@ -1122,6 +1096,36 @@
    "via": {},
    "people": [],
    "firstSeen": 1796607623707
+  },
+  "WgFKwp3gBOk": {
+   "id": "WgFKwp3gBOk",
+   "title": "#7 - Misión 7 - ¿Puede la Patagonia convertirse en un Hub de IA? Germán Palladino y Axel Arias",
+   "publishedAt": "2026-12-04T01:00:08Z",
+   "status": "none",
+   "start": "2026-12-04T01:00:00Z",
+   "channel": "La Fábrica Podcast",
+   "handle": "@LaFabricaDelPodcast",
+   "programs": [
+    "La Fábrica Podcast"
+   ],
+   "via": {},
+   "people": [],
+   "firstSeen": 1796639500494
+  },
+  "WXqBbyfCnTI": {
+   "id": "WXqBbyfCnTI",
+   "title": "#70 - De cadete a liderar la empresa familiar, María Clara Mato",
+   "publishedAt": "2026-12-03T23:00:10Z",
+   "status": "none",
+   "start": "2026-12-03T23:00:00Z",
+   "channel": "La Fábrica Podcast",
+   "handle": "@LaFabricaDelPodcast",
+   "programs": [
+    "La Fábrica Podcast"
+   ],
+   "via": {},
+   "people": [],
+   "firstSeen": 1796639500494
   }
  },
  "sent": {
@@ -1438,8 +1442,8 @@
   "W0UDK0xcYJQ:new": 1796586757950
  },
  "day": {
-  "date": "2026-12-06",
-  "count": 8
+  "date": "2026-12-07",
+  "count": 0
  },
  "initialized": true,
  "lastDigest": "2026-12-06",
