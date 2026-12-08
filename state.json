@@ -5,19 +5,6 @@
   "@LaFabricaDelPodcast": "UUDFajagyC0Rq7l5mRSdUnIA"
  },
  "items": {
-  "36iRGdMrYyg": {
-   "id": "36iRGdMrYyg",
-   "title": "¿QUÉ RIESGOS TRAE LA IA?",
-   "publishedAt": "2026-12-04T00:32:34Z",
-   "status": "none",
-   "start": null,
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1796372031879
-  },
   "YebwQHeQE8k": {
    "id": "YebwQHeQE8k",
    "title": "\"MILEI VA A GANAR EN PRIMERA VUELTA\": La predicción de BONGIOVANNI en Cuentas Claras",
@@ -27,148 +14,6 @@
    "channel": "El Cronista Stream",
    "handle": "@Cronista_ar",
    "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1796403699760
-  },
-  "h-inFAMOAVk": {
-   "id": "h-inFAMOAVk",
-   "title": "EN VIVO | MILEI VUELVE A TOMAR LAS RIENDAS DEL MERCOSUR EN MEDIO DE LA TENSIÓN CON LULA",
-   "publishedAt": "2026-12-05T04:36:29Z",
-   "status": "none",
-   "start": "2026-12-04T13:18:10Z",
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1796403699760
-  },
-  "YOj9wi4gT2M": {
-   "id": "YOj9wi4gT2M",
-   "title": "\"2027 SERÁ SUDOR Y LÁGRIMAS\": LA PREDICCIÓN DE UN ECONOMISTA",
-   "publishedAt": "2026-12-04T15:58:27Z",
-   "status": "none",
-   "start": null,
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1796403699760
-  },
-  "sqq0wB14KM8": {
-   "id": "sqq0wB14KM8",
-   "title": "Por qué la ECONOMÍA ARGENTINA no logra despegar pese a una cosecha RÉCORD | Mariano Flores Vidal",
-   "publishedAt": "2026-12-04T15:53:40Z",
-   "status": "none",
-   "start": null,
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1796403699760
-  },
-  "EUBnnIx7wko": {
-   "id": "EUBnnIx7wko",
-   "title": "MILEI ASUMIÓ LA PRESIDENCIA DEL MERCOSUR: LA REACCIÓN DE WILLY LABORDA",
-   "publishedAt": "2026-12-04T15:21:03Z",
-   "status": "none",
-   "start": "2026-12-04T14:00:00Z",
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1796403699760
-  },
-  "ceBJZBCXGDQ": {
-   "id": "ceBJZBCXGDQ",
-   "title": "¿Por qué la mayoría de las EMPRESAS no ven resultados con la IA? | Sin manual",
-   "publishedAt": "2026-12-04T14:00:09Z",
-   "status": "none",
-   "start": null,
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [
-    "Sin Manual"
-   ],
-   "via": {
-    "Sin Manual": "el título"
-   },
-   "people": [],
-   "firstSeen": 1796403699760
-  },
-  "nUsKzlM72dg": {
-   "id": "nUsKzlM72dg",
-   "title": "¿POR QUÉ NO CONTAMOS CUÁNTO GANAMOS? El TABÚ de hablar de DINERO con amigos | LQD",
-   "publishedAt": "2026-12-04T18:49:05Z",
-   "status": "none",
-   "start": "2026-12-04T17:00:00Z",
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1796403699760
-  },
-  "0ANcmMUJefE": {
-   "id": "0ANcmMUJefE",
-   "title": "La mentalidad, un factor innegociable",
-   "publishedAt": "2026-12-01T07:09:48Z",
-   "status": "none",
-   "start": null,
-   "channel": "La Fábrica Podcast",
-   "handle": "@LaFabricaDelPodcast",
-   "programs": [
-    "La Fábrica Podcast"
-   ],
-   "via": {},
-   "people": [],
-   "firstSeen": 1796403699760
-  },
-  "wN-GbvmiPyw": {
-   "id": "wN-GbvmiPyw",
-   "title": "¿Por qué los extranjeros compran en Buenos Aires?",
-   "publishedAt": "2026-12-01T07:08:27Z",
-   "status": "none",
-   "start": null,
-   "channel": "La Fábrica Podcast",
-   "handle": "@LaFabricaDelPodcast",
-   "programs": [
-    "La Fábrica Podcast"
-   ],
-   "via": {},
-   "people": [],
-   "firstSeen": 1796403699760
-  },
-  "XV4Qqt_i5m0": {
-   "id": "XV4Qqt_i5m0",
-   "title": "¿Por qué Chile si y nosotros no?",
-   "publishedAt": "2026-12-01T07:07:34Z",
-   "status": "none",
-   "start": null,
-   "channel": "La Fábrica Podcast",
-   "handle": "@LaFabricaDelPodcast",
-   "programs": [
-    "La Fábrica Podcast"
-   ],
-   "via": {},
-   "people": [],
-   "firstSeen": 1796403699760
-  },
-  "YtdxCznjsYY": {
-   "id": "YtdxCznjsYY",
-   "title": "El problema de la logística argentina",
-   "publishedAt": "2026-12-01T07:06:56Z",
-   "status": "none",
-   "start": null,
-   "channel": "La Fábrica Podcast",
-   "handle": "@LaFabricaDelPodcast",
-   "programs": [
-    "La Fábrica Podcast"
-   ],
    "via": {},
    "people": [],
    "firstSeen": 1796403699760
@@ -1138,6 +983,153 @@
    "via": {},
    "people": [],
    "firstSeen": 1796688133539
+  },
+  "bm5U3Xww_ag": {
+   "id": "bm5U3Xww_ag",
+   "title": "🔵 EN VIVO | Juan Politi, CEO de ALLARIA, en SELLO ARGENTO con Jairo Straccia",
+   "publishedAt": "2026-12-08T18:48:06Z",
+   "status": "live",
+   "start": "2026-12-08T22:00:00Z",
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1796767850699
+  },
+  "SVH3he1k930": {
+   "id": "SVH3he1k930",
+   "title": "¿MILEI O KICILLOF? LA MIRADA DEL MERCADO",
+   "publishedAt": "2026-12-08T22:03:48Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1796767850699
+  },
+  "h2UtvMbKP1Q": {
+   "id": "h2UtvMbKP1Q",
+   "title": "\"EL RÉGIMEN CAMBIARIO DE MILEI FRACASÓ\": MELCONIAN ADVIERTE SOBRE EL PLAN",
+   "publishedAt": "2026-12-08T21:00:08Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1796767850699
+  },
+  "KiIymR29HG4": {
+   "id": "KiIymR29HG4",
+   "title": "🟡 EN VIVO | HORACIO MARÍN en PULSO FINANCIERO con Willy Laborda",
+   "publishedAt": "2026-12-08T19:47:44Z",
+   "status": "upcoming",
+   "start": "2026-12-09T14:00:00Z",
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1796767850699
+  },
+  "POuJ5QUoXLg": {
+   "id": "POuJ5QUoXLg",
+   "title": "¿ADMINISTRACIÓN E INGENIERÍA INDUSTRIAL: PARECIDAS?",
+   "publishedAt": "2026-12-08T18:18:55Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1796767850699
+  },
+  "mXZvRWK5Lcg": {
+   "id": "mXZvRWK5Lcg",
+   "title": "POR QUÉ WALL STREET FELICITA A LA ARGENTINA PERO \"NO PONE UN DÓLAR\" | Fausto Spotorno",
+   "publishedAt": "2026-12-08T18:00:28Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1796767850699
+  },
+  "GdzgbwvF2e0": {
+   "id": "GdzgbwvF2e0",
+   "title": "\"VINE POR MILEI\": la historia de José Luis Daza",
+   "publishedAt": "2026-12-08T15:42:53Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1796767850699
+  },
+  "cRxGPR8oy44": {
+   "id": "cRxGPR8oy44",
+   "title": "La clave para que Argentina crezca a largo plazo no está solo en sus exportaciones | Iván Carrino",
+   "publishedAt": "2026-12-08T15:00:22Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1796767850699
+  },
+  "IjNlSDjaRKY": {
+   "id": "IjNlSDjaRKY",
+   "title": "\"ESTAMOS ABSOLUTAMENTE CALZADOS\": Daza detalla cómo se pagará la deuda en 2027",
+   "publishedAt": "2026-12-08T13:00:39Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1796767850699
+  },
+  "8WyBs_wA-Sg": {
+   "id": "8WyBs_wA-Sg",
+   "title": "#17 - El futuro del marketing digital: cómo vender más en la era de la IA, Caro Dubiansky",
+   "publishedAt": "2026-12-07T00:40:17Z",
+   "status": "upcoming",
+   "start": "2026-12-09T01:00:00Z",
+   "channel": "La Fábrica Podcast",
+   "handle": "@LaFabricaDelPodcast",
+   "programs": [
+    "La Fábrica Podcast"
+   ],
+   "via": {},
+   "people": [],
+   "firstSeen": 1796767850699
+  },
+  "ibXDrsjSVYs": {
+   "id": "ibXDrsjSVYs",
+   "title": "#55 - Mariano Andújar: la mentalidad de un arquero que llegó a la élite del fútbol mundial",
+   "publishedAt": "2026-12-07T00:24:58Z",
+   "status": "upcoming",
+   "start": "2026-12-08T23:00:00Z",
+   "channel": "La Fábrica Podcast",
+   "handle": "@LaFabricaDelPodcast",
+   "programs": [
+    "La Fábrica Podcast"
+   ],
+   "via": {},
+   "people": [],
+   "firstSeen": 1796767850699
   }
  },
  "sent": {
@@ -1455,15 +1447,17 @@
   "UT5KeGNJRjg:new": 1796688133539,
   "VYQ8jmYk1nU:new": 1796688133539,
   "jN0TzePWHx8:new": 1796688133539,
-  "re5HhkVZdEs:new": 1796688133539
+  "re5HhkVZdEs:new": 1796688133539,
+  "8WyBs_wA-Sg:new": 1796767850699,
+  "ibXDrsjSVYs:new": 1796767850699
  },
  "day": {
   "date": "2026-12-08",
-  "count": 0
+  "count": 2
  },
  "initialized": true,
- "lastDigest": "2026-12-07",
- "lastDigestAt": 1796688133539,
+ "lastDigest": "2026-12-08",
+ "lastDigestAt": 1796767850699,
  "known": {
   "@Cronista_ar": true,
   "@laformulapod": true,
