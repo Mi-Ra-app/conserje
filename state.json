@@ -5,19 +5,6 @@
   "@LaFabricaDelPodcast": "UUDFajagyC0Rq7l5mRSdUnIA"
  },
  "items": {
-  "YebwQHeQE8k": {
-   "id": "YebwQHeQE8k",
-   "title": "\"MILEI VA A GANAR EN PRIMERA VUELTA\": La predicción de BONGIOVANNI en Cuentas Claras",
-   "publishedAt": "2026-12-04T17:07:18Z",
-   "status": "none",
-   "start": "2026-12-04T15:00:00Z",
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1796403699760
-  },
   "hfTbZNay4uw": {
    "id": "hfTbZNay4uw",
    "title": "¿YA PENSASTE TUS VACACIONES 2027?",
@@ -986,9 +973,9 @@
   },
   "bm5U3Xww_ag": {
    "id": "bm5U3Xww_ag",
-   "title": "🔵 EN VIVO | Juan Politi, CEO de ALLARIA, en SELLO ARGENTO con Jairo Straccia",
+   "title": "\"SI GANA MILEI, LOS BONOS PUEDEN SUBIR HASTA...\": LA APUESTA DEL MERCADO PARA 2027 | Sello Argento",
    "publishedAt": "2026-12-08T18:48:06Z",
-   "status": "live",
+   "status": "none",
    "start": "2026-12-08T22:00:00Z",
    "channel": "El Cronista Stream",
    "handle": "@Cronista_ar",
@@ -1104,8 +1091,8 @@
   "8WyBs_wA-Sg": {
    "id": "8WyBs_wA-Sg",
    "title": "#17 - El futuro del marketing digital: cómo vender más en la era de la IA, Caro Dubiansky",
-   "publishedAt": "2026-12-07T00:40:17Z",
-   "status": "upcoming",
+   "publishedAt": "2026-12-09T01:00:08Z",
+   "status": "none",
    "start": "2026-12-09T01:00:00Z",
    "channel": "La Fábrica Podcast",
    "handle": "@LaFabricaDelPodcast",
@@ -1119,8 +1106,8 @@
   "ibXDrsjSVYs": {
    "id": "ibXDrsjSVYs",
    "title": "#55 - Mariano Andújar: la mentalidad de un arquero que llegó a la élite del fútbol mundial",
-   "publishedAt": "2026-12-07T00:24:58Z",
-   "status": "upcoming",
+   "publishedAt": "2026-12-08T23:00:07Z",
+   "status": "none",
    "start": "2026-12-08T23:00:00Z",
    "channel": "La Fábrica Podcast",
    "handle": "@LaFabricaDelPodcast",
@@ -1130,6 +1117,19 @@
    "via": {},
    "people": [],
    "firstSeen": 1796767850699
+  },
+  "K_GiaAJrswU": {
+   "id": "K_GiaAJrswU",
+   "title": "\"EL CORRALITO FUE UN QUIEBRE DEL SISTEMA FINANCIERO\"",
+   "publishedAt": "2026-12-08T23:31:39Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1796798624586
   }
  },
  "sent": {
@@ -1452,8 +1452,8 @@
   "ibXDrsjSVYs:new": 1796767850699
  },
  "day": {
-  "date": "2026-12-08",
-  "count": 2
+  "date": "2026-12-09",
+  "count": 0
  },
  "initialized": true,
  "lastDigest": "2026-12-08",
