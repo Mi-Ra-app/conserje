@@ -5,53 +5,10 @@
   "@LaFabricaDelPodcast": "UUDFajagyC0Rq7l5mRSdUnIA"
  },
  "items": {
-  "U0129jUFoFA": {
-   "id": "U0129jUFoFA",
-   "title": "El precio de estar entre los 20 mejores del mundo",
-   "publishedAt": "2026-12-02T02:13:44Z",
-   "status": "none",
-   "start": null,
-   "channel": "La Fábrica Podcast",
-   "handle": "@LaFabricaDelPodcast",
-   "programs": [
-    "La Fábrica Podcast"
-   ],
-   "via": {},
-   "people": [],
-   "firstSeen": 1796449178318
-  },
-  "C4bfk8LtiY8": {
-   "id": "C4bfk8LtiY8",
-   "title": "#16 - De crear un videojuego a los 16 años a revolucionar la educación, Tomás Giovanetti",
-   "publishedAt": "2026-12-02T01:00:09Z",
-   "status": "none",
-   "start": "2026-12-02T01:00:00Z",
-   "channel": "La Fábrica Podcast",
-   "handle": "@LaFabricaDelPodcast",
-   "programs": [
-    "La Fábrica Podcast"
-   ],
-   "via": {},
-   "people": [],
-   "firstSeen": 1796449178318
-  },
   "C0pwRE_Pv-o": {
    "id": "C0pwRE_Pv-o",
    "title": "¿EL PERONISMO PUEDE IR DIVIDIDO?",
    "publishedAt": "2026-12-05T14:11:11Z",
-   "status": "none",
-   "start": null,
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1796481755765
-  },
-  "GWeB5DrO9Wg": {
-   "id": "GWeB5DrO9Wg",
-   "title": "\"POR AYUDAR A MI PADRE ME ENAMORÉ DEL VINO\" | Laura Catena en Sello Argento",
-   "publishedAt": "2026-12-05T13:00:33Z",
    "status": "none",
    "start": null,
    "channel": "El Cronista Stream",
@@ -951,7 +908,7 @@
   "fxi7Y_iY9yY": {
    "id": "fxi7Y_iY9yY",
    "title": "EN VIVO | Conferencia de prensa del vocero presidencial Adrián Ravier",
-   "publishedAt": "2026-12-09T17:49:01Z",
+   "publishedAt": "2026-12-10T07:13:56Z",
    "status": "none",
    "start": "2026-12-09T18:00:00Z",
    "channel": "El Cronista Stream",
@@ -1042,8 +999,8 @@
   "wSIsUpzvWTQ": {
    "id": "wSIsUpzvWTQ",
    "title": "#12 - ¿Cómo preparar nuestro cuerpo para vivir más y mejor?, Alejandro Druetto",
-   "publishedAt": "2026-12-08T14:31:38Z",
-   "status": "upcoming",
+   "publishedAt": "2026-12-10T01:00:07Z",
+   "status": "none",
    "start": "2026-12-10T01:00:00Z",
    "channel": "La Fábrica Podcast",
    "handle": "@LaFabricaDelPodcast",
@@ -1057,8 +1014,8 @@
   "xy3viEh0gxY": {
    "id": "xy3viEh0gxY",
    "title": "Mesaza #2 - El futuro del negocio inmobiliario argentino: ¿crisis u oportunidad?",
-   "publishedAt": "2026-12-08T14:19:22Z",
-   "status": "upcoming",
+   "publishedAt": "2026-12-09T23:00:08Z",
+   "status": "none",
    "start": "2026-12-09T23:00:00Z",
    "channel": "La Fábrica Podcast",
    "handle": "@LaFabricaDelPodcast",
@@ -1128,6 +1085,49 @@
    "via": {},
    "people": [],
    "firstSeen": 1796852753389
+  },
+  "d0QCPbNxWjs": {
+   "id": "d0QCPbNxWjs",
+   "title": "EL DETALLISMO DE HORACIO MARÍN",
+   "publishedAt": "2026-12-09T22:07:00Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1796897211684
+  },
+  "EIXq-QLs-3I": {
+   "id": "EIXq-QLs-3I",
+   "title": "#38 - Ramiro Marra: de romper el tabú de hablar de plata a revolucionar el mercado financiero",
+   "publishedAt": "2026-12-04T23:00:08Z",
+   "status": "none",
+   "start": "2026-12-04T23:00:00Z",
+   "channel": "La Fábrica Podcast",
+   "handle": "@LaFabricaDelPodcast",
+   "programs": [
+    "La Fábrica Podcast"
+   ],
+   "via": {},
+   "people": [],
+   "firstSeen": 1796897211684
+  },
+  "yF1KsFh2JMw": {
+   "id": "yF1KsFh2JMw",
+   "title": "Eial Moldavsky: ¿POR QUÉ NOS CUESTA TANTO ELEGIR A ALGUIEN? | La Fórmula Podcast",
+   "publishedAt": "2026-12-09T23:00:17Z",
+   "status": "none",
+   "start": null,
+   "channel": "La Fórmula Podcast",
+   "handle": "@laformulapod",
+   "programs": [
+    "La Fórmula Podcast"
+   ],
+   "via": {},
+   "people": [],
+   "firstSeen": 1796897211684
   }
  },
  "sent": {
@@ -1452,8 +1452,8 @@
   "xy3viEh0gxY:new": 1796852753389
  },
  "day": {
-  "date": "2026-12-09",
-  "count": 2
+  "date": "2026-12-10",
+  "count": 0
  },
  "initialized": true,
  "lastDigest": "2026-12-09",
