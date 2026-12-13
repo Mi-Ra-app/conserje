@@ -5,84 +5,6 @@
   "@LaFabricaDelPodcast": "UUDFajagyC0Rq7l5mRSdUnIA"
  },
  "items": {
-  "MW72KOqc8bg": {
-   "id": "MW72KOqc8bg",
-   "title": "LA DEUDA ARGENTINA BAJO LA LUPA: QUÉ PASÓ CON CADA GOBIERNO | Juan Manuel Telechea",
-   "publishedAt": "2026-12-09T21:00:14Z",
-   "status": "none",
-   "start": null,
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1796852753389
-  },
-  "RrGUb3KsqKg": {
-   "id": "RrGUb3KsqKg",
-   "title": "¿VACA MUERTA FRENA A LOS INGLESES? La bomba de Fabián Calle",
-   "publishedAt": "2026-12-09T19:39:29Z",
-   "status": "none",
-   "start": null,
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1796852753389
-  },
-  "fxi7Y_iY9yY": {
-   "id": "fxi7Y_iY9yY",
-   "title": "EN VIVO | Conferencia de prensa del vocero presidencial Adrián Ravier",
-   "publishedAt": "2026-12-10T07:13:56Z",
-   "status": "none",
-   "start": "2026-12-09T18:00:00Z",
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1796852753389
-  },
-  "wo_oWyf8Z6s": {
-   "id": "wo_oWyf8Z6s",
-   "title": "El plan de Milei frente al MUNDO: ¿es un éxito o un fracaso? | Yayi Morales",
-   "publishedAt": "2026-12-09T19:00:04Z",
-   "status": "none",
-   "start": null,
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1796852753389
-  },
-  "yX5XkdrWbfE": {
-   "id": "yX5XkdrWbfE",
-   "title": "El nuevo interés de Estados Unidos en el ATLÁNTICO SUR y su impacto en MALVINAS | Fabián Calle",
-   "publishedAt": "2026-12-09T17:27:10Z",
-   "status": "none",
-   "start": null,
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1796852753389
-  },
-  "Yon6iaeBems": {
-   "id": "Yon6iaeBems",
-   "title": "\"EL MERCOSUR ES UN DESASTRE\": Fabián Calle, SIN FILTRO en Cuentas Claras",
-   "publishedAt": "2026-12-09T17:06:27Z",
-   "status": "none",
-   "start": "2026-12-09T15:00:00Z",
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1796852753389
-  },
   "d0QCPbNxWjs": {
    "id": "d0QCPbNxWjs",
    "title": "EL DETALLISMO DE HORACIO MARÍN",
@@ -1126,6 +1048,92 @@
    "via": {},
    "people": [],
    "firstSeen": 1797127755212
+  },
+  "qxy1ttVvTiA": {
+   "id": "qxy1ttVvTiA",
+   "title": "¿SIRVE EL IMPUESTO A LA RIQUEZA? El análisis de Rochi Grimaldi",
+   "publishedAt": "2026-12-13T15:32:12Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1797177349812
+  },
+  "B0CsZYejeRA": {
+   "id": "B0CsZYejeRA",
+   "title": "¿Qué puede pasar con los bonos si Milei logra la reelección? | Sello Argento",
+   "publishedAt": "2026-12-13T13:00:18Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1797177349812
+  },
+  "oAXUIRHZ0jQ": {
+   "id": "oAXUIRHZ0jQ",
+   "title": "Eial Moldavsky: ¿DEJAR ALGO QUE EMPEZASTE ES FRACASAR? | La Fórmula Podcast",
+   "publishedAt": "2026-12-09T21:00:26Z",
+   "status": "none",
+   "start": null,
+   "channel": "La Fórmula Podcast",
+   "handle": "@laformulapod",
+   "programs": [
+    "La Fórmula Podcast"
+   ],
+   "via": {},
+   "people": [],
+   "firstSeen": 1797177349812
+  },
+  "M4D8J6InBOw": {
+   "id": "M4D8J6InBOw",
+   "title": "Eial Moldavsky: CÓMO PERDONARTE LO QUE HICISTE MAL | La Fórmula Podcast",
+   "publishedAt": "2026-12-09T19:00:12Z",
+   "status": "none",
+   "start": null,
+   "channel": "La Fórmula Podcast",
+   "handle": "@laformulapod",
+   "programs": [
+    "La Fórmula Podcast"
+   ],
+   "via": {},
+   "people": [],
+   "firstSeen": 1797177349812
+  },
+  "d2lakW-lWu0": {
+   "id": "d2lakW-lWu0",
+   "title": "Eial Moldavsky: ¿Y SI UN DÍA NADIE TE EXTRAÑA? | La Fórmula Podcast",
+   "publishedAt": "2026-12-09T16:00:09Z",
+   "status": "none",
+   "start": null,
+   "channel": "La Fórmula Podcast",
+   "handle": "@laformulapod",
+   "programs": [
+    "La Fórmula Podcast"
+   ],
+   "via": {},
+   "people": [],
+   "firstSeen": 1797177349812
+  },
+  "k4UqqjcewLw": {
+   "id": "k4UqqjcewLw",
+   "title": "\"Que la vida valga la pena\": filosofía para vivir mejor con Eial Moldavsky | La Fórmula Podcast",
+   "publishedAt": "2026-12-09T11:00:13Z",
+   "status": "none",
+   "start": null,
+   "channel": "La Fórmula Podcast",
+   "handle": "@laformulapod",
+   "programs": [
+    "La Fórmula Podcast"
+   ],
+   "via": {},
+   "people": [],
+   "firstSeen": 1797177349812
   }
  },
  "sent": {
@@ -1463,15 +1471,17 @@
   "mA1aEkMphIs:new": 1797071113750,
   "ZD0ygMYCbUk:new": 1797071113750,
   "NkUDdeVJcFk:new": 1797071113750,
-  "8AfSJUMMVi0:new": 1797071113750
+  "8AfSJUMMVi0:new": 1797071113750,
+  "rpmgrI-Uqs8:new": 1797177349812,
+  "dCtEuk0XvEE:new": 1797177349812
  },
  "day": {
-  "date": "2026-12-12",
-  "count": 8
+  "date": "2026-12-13",
+  "count": 2
  },
  "initialized": true,
- "lastDigest": "2026-12-11",
- "lastDigestAt": 1797019006920,
+ "lastDigest": "2026-12-13",
+ "lastDigestAt": 1797177349812,
  "known": {
   "@Cronista_ar": true,
   "@laformulapod": true,
