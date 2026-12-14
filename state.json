@@ -5,49 +5,6 @@
   "@LaFabricaDelPodcast": "UUDFajagyC0Rq7l5mRSdUnIA"
  },
  "items": {
-  "d0QCPbNxWjs": {
-   "id": "d0QCPbNxWjs",
-   "title": "EL DETALLISMO DE HORACIO MARÍN",
-   "publishedAt": "2026-12-09T22:07:00Z",
-   "status": "none",
-   "start": null,
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1796897211684
-  },
-  "EIXq-QLs-3I": {
-   "id": "EIXq-QLs-3I",
-   "title": "#38 - Ramiro Marra: de romper el tabú de hablar de plata a revolucionar el mercado financiero",
-   "publishedAt": "2026-12-04T23:00:08Z",
-   "status": "none",
-   "start": "2026-12-04T23:00:00Z",
-   "channel": "La Fábrica Podcast",
-   "handle": "@LaFabricaDelPodcast",
-   "programs": [
-    "La Fábrica Podcast"
-   ],
-   "via": {},
-   "people": [],
-   "firstSeen": 1796897211684
-  },
-  "yF1KsFh2JMw": {
-   "id": "yF1KsFh2JMw",
-   "title": "Eial Moldavsky: ¿POR QUÉ NOS CUESTA TANTO ELEGIR A ALGUIEN? | La Fórmula Podcast",
-   "publishedAt": "2026-12-09T23:00:17Z",
-   "status": "none",
-   "start": null,
-   "channel": "La Fórmula Podcast",
-   "handle": "@laformulapod",
-   "programs": [
-    "La Fórmula Podcast"
-   ],
-   "via": {},
-   "people": [],
-   "firstSeen": 1796897211684
-  },
   "u_Jl4-vI0GU": {
    "id": "u_Jl4-vI0GU",
    "title": "¿QUÉ SE NECESITA PARA REFORMAR UN SISTEMA POLÍTICO? 🇻🇪",
@@ -225,47 +182,6 @@
    "people": [],
    "firstSeen": 1796959386686
   },
-  "n9wI6DGiuE0": {
-   "id": "n9wI6DGiuE0",
-   "title": "\"ES UN MUY BUEN DATO\": WILLY LABORDA REACCIONA A LA INFLACIÓN EN CABA DE NOVIEMBRE",
-   "publishedAt": "2026-12-10T15:21:05Z",
-   "status": "none",
-   "start": "2026-12-10T14:00:00Z",
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1796959386686
-  },
-  "cFubV9N1vOQ": {
-   "id": "cFubV9N1vOQ",
-   "title": "MILEI VS LA UCA: EL DATO DE POBREZA QUE GENERÓ DISCUSIÓN | Ramiro Castiñeira",
-   "publishedAt": "2026-12-10T14:21:25Z",
-   "status": "none",
-   "start": null,
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1796959386686
-  },
-  "Aa7d0XrBHO4": {
-   "id": "Aa7d0XrBHO4",
-   "title": "#71 - De una locura familiar a llevar carne argentina a las góndolas de Dubái, Sebastián Castillo",
-   "publishedAt": "2026-12-10T23:00:10Z",
-   "status": "none",
-   "start": "2026-12-10T23:00:00Z",
-   "channel": "La Fábrica Podcast",
-   "handle": "@LaFabricaDelPodcast",
-   "programs": [
-    "La Fábrica Podcast"
-   ],
-   "via": {},
-   "people": [],
-   "firstSeen": 1796959386686
-  },
   "ATLwGTOk9NY": {
    "id": "ATLwGTOk9NY",
    "title": "¿QUÉ ACCIONES ESTÁ COMPRANDO PABLO?",
@@ -281,7 +197,7 @@
   },
   "R5qRR_NGXxY": {
    "id": "R5qRR_NGXxY",
-   "title": "MILEI frente a otros planes de ajuste: el balance que hizo Federico Domínguez | Cuentas Claras",
+   "title": "¿QUÉ VA A PASAR CON LOS DÓLARES EN 2027? Dominguez ADVIERTE | Cuentas Claras",
    "publishedAt": "2026-12-11T18:53:10Z",
    "status": "none",
    "start": null,
@@ -1134,6 +1050,86 @@
    "via": {},
    "people": [],
    "firstSeen": 1797177349812
+  },
+  "vDCLv9M4sI0": {
+   "id": "vDCLv9M4sI0",
+   "title": "FABIÁN CALLE DESTROZÓ AL PROGRESISMO: “UN NIVEL DE IMBECILIDAD…”",
+   "publishedAt": "2026-12-14T00:08:13Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1797228138189
+  },
+  "8EHW_LRvr7s": {
+   "id": "8EHW_LRvr7s",
+   "title": "QUÉ PASA CON TUS VACACIONES SI RENUNCIÁS O TE DESPIDEN 💼",
+   "publishedAt": "2026-12-13T20:30:05Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1797228138189
+  },
+  "9pxsQ7W96sA": {
+   "id": "9pxsQ7W96sA",
+   "title": "El TOP 3 de inversiones de PABLO FINANZAS para DICIEMBRE 2026",
+   "publishedAt": "2026-12-13T20:00:03Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1797228138189
+  },
+  "fr5fjx1zhZ8": {
+   "id": "fr5fjx1zhZ8",
+   "title": "LO QUE DEBERÍAMOS APRENDER DEL CAMPO",
+   "publishedAt": "2026-12-13T18:08:28Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1797228138189
+  },
+  "jCYv5tA98WU": {
+   "id": "jCYv5tA98WU",
+   "title": "Malvinas: La estrategia de TRUMP y EE.UU que podría acercar aún más a la Argentina | Fabián Calle",
+   "publishedAt": "2026-12-13T16:00:06Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1797228138189
+  },
+  "Bk4NqfYLjZo": {
+   "id": "Bk4NqfYLjZo",
+   "title": "#131 - Horacio Marín: cómo se hizo posible la inversión más grande de la historia Argentina",
+   "publishedAt": "2026-12-13T23:00:22Z",
+   "status": "none",
+   "start": "2026-12-13T23:00:00Z",
+   "channel": "La Fábrica Podcast",
+   "handle": "@LaFabricaDelPodcast",
+   "programs": [
+    "La Fábrica Podcast"
+   ],
+   "via": {},
+   "people": [],
+   "firstSeen": 1797228138189
   }
  },
  "sent": {
@@ -1476,8 +1472,8 @@
   "dCtEuk0XvEE:new": 1797177349812
  },
  "day": {
-  "date": "2026-12-13",
-  "count": 2
+  "date": "2026-12-14",
+  "count": 0
  },
  "initialized": true,
  "lastDigest": "2026-12-13",
