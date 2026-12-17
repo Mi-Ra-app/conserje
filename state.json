@@ -5,19 +5,6 @@
   "@LaFabricaDelPodcast": "UUDFajagyC0Rq7l5mRSdUnIA"
  },
  "items": {
-  "SpHyTVP_keg": {
-   "id": "SpHyTVP_keg",
-   "title": "¿QUÉ TORTA ELIGEN LOS ARGENTINOS?",
-   "publishedAt": "2026-12-15T00:06:03Z",
-   "status": "none",
-   "start": null,
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1797298257210
-  },
   "J41KHYEK9y8": {
    "id": "J41KHYEK9y8",
    "title": "\"ME PROHIBIERON EJERCER LA DOCENCIA\": LA SUPERACIÓN DE BERNARDO KOSACOFF",
@@ -381,81 +368,6 @@
    "handle": "@LaFabricaDelPodcast",
    "programs": [
     "La Fábrica Podcast"
-   ],
-   "via": {},
-   "people": [],
-   "firstSeen": 1797367996531
-  },
-  "y9ea2E9L5tg": {
-   "id": "y9ea2E9L5tg",
-   "title": "Victoria Kopelowicz: TE TENÉS QUE SUBIR AL ESCENARIO | La Fórmula Podcast",
-   "publishedAt": "2026-12-11T16:00:12Z",
-   "status": "none",
-   "start": null,
-   "channel": "La Fórmula Podcast",
-   "handle": "@laformulapod",
-   "programs": [
-    "La Fórmula Podcast"
-   ],
-   "via": {},
-   "people": [],
-   "firstSeen": 1797367996531
-  },
-  "dxgRhDEpwks": {
-   "id": "dxgRhDEpwks",
-   "title": "Victoria Kopelowicz: ¿POR QUÉ LOS JÓVENES TIENEN MENOS SEXO? | La Fórmula Podcast",
-   "publishedAt": "2026-12-11T13:13:58Z",
-   "status": "none",
-   "start": null,
-   "channel": "La Fórmula Podcast",
-   "handle": "@laformulapod",
-   "programs": [
-    "La Fórmula Podcast"
-   ],
-   "via": {},
-   "people": [],
-   "firstSeen": 1797367996531
-  },
-  "YR8JMxS-AhY": {
-   "id": "YR8JMxS-AhY",
-   "title": "No existe la hoja en blanco: despertá tu creatividad con Victoria Kopelowicz | La Fórmula Podcast",
-   "publishedAt": "2026-12-11T11:00:31Z",
-   "status": "none",
-   "start": null,
-   "channel": "La Fórmula Podcast",
-   "handle": "@laformulapod",
-   "programs": [
-    "La Fórmula Podcast"
-   ],
-   "via": {},
-   "people": [],
-   "firstSeen": 1797367996531
-  },
-  "Fh6PpPwJRxg": {
-   "id": "Fh6PpPwJRxg",
-   "title": "5 expertos en salud: MENOPAUSIA Y TERAPIA HORMONAL: LO QUE NADIE TE CUENTA | La Fórmula Podcast",
-   "publishedAt": "2026-12-02T18:00:35Z",
-   "status": "none",
-   "start": null,
-   "channel": "La Fórmula Podcast",
-   "handle": "@laformulapod",
-   "programs": [
-    "La Fórmula Podcast"
-   ],
-   "via": {},
-   "people": [],
-   "firstSeen": 1797367996531
-  },
-  "98C3N1DZUN8": {
-   "id": "98C3N1DZUN8",
-   "title": "5 expertos en salud: TITULARES ALARMISTAS: POR QUÉ EL MIEDO SE VIRALIZA MÁS | La Fórmula Podcast",
-   "publishedAt": "2026-12-02T17:00:37Z",
-   "status": "none",
-   "start": null,
-   "channel": "La Fórmula Podcast",
-   "handle": "@laformulapod",
-   "programs": [
-    "La Fórmula Podcast"
    ],
    "via": {},
    "people": [],
@@ -1092,9 +1004,9 @@
   },
   "g6OE7yPzcts": {
    "id": "g6OE7yPzcts",
-   "title": "EL SWAP DE BESSENT HUNDIÓ EL RIESGO PAÍS: NICOLÁS DUJOVNE | PULSO FINANCIERO EN VIVO",
+   "title": "\"NUNCA SE VIO UN APOYO TAN DIRECTO A LA ARGENTINA\": Willy Laborda sobre el apoyo de BESSENT a MILEI",
    "publishedAt": "2026-12-17T12:39:09Z",
-   "status": "live",
+   "status": "none",
    "start": "2026-12-17T14:00:00Z",
    "channel": "El Cronista Stream",
    "handle": "@Cronista_ar",
@@ -1105,9 +1017,9 @@
   },
   "44_I_f_nPFM": {
    "id": "44_I_f_nPFM",
-   "title": "🔵 EN VIVO | SIN MANUAL con Jonatan Loidi, Gaita González, Elena Financiera y Seba Koroch",
+   "title": "Cómo VENDER lo que sea cuando el consumo cae | Sin Manual con Jonatan Loidi",
    "publishedAt": "2026-12-17T12:48:37Z",
-   "status": "upcoming",
+   "status": "none",
    "start": "2026-12-17T17:00:00Z",
    "channel": "El Cronista Stream",
    "handle": "@Cronista_ar",
@@ -1122,9 +1034,9 @@
   },
   "m8pZeEpcazQ": {
    "id": "m8pZeEpcazQ",
-   "title": "🟣 EN VIVO | CUENTAS CLARAS con Sebas Davidovsky y Cata De Elía",
-   "publishedAt": "2026-12-17T12:42:49Z",
-   "status": "upcoming",
+   "title": "\"EL KIRCHNERISMO TE PUEDE HACER UNA 125 CON VACA MUERTA\": BONGIOVANNI, SIN FILTRO",
+   "publishedAt": "2026-12-17T17:05:33Z",
+   "status": "none",
    "start": "2026-12-17T15:00:00Z",
    "channel": "El Cronista Stream",
    "handle": "@Cronista_ar",
@@ -1132,6 +1044,84 @@
    "via": {},
    "people": [],
    "firstSeen": 1797517451425
+  },
+  "8NWbmDUq5e8": {
+   "id": "8NWbmDUq5e8",
+   "title": "\"ESTE ES EL GOBIERNO CON MAYOR ESTABILIDAD FINANCIERA\" | Julián Yosovitch",
+   "publishedAt": "2026-12-17T18:30:38Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1797534663195
+  },
+  "6mQRYqnknGQ": {
+   "id": "6mQRYqnknGQ",
+   "title": "¿POR QUÉ EE.UU. APOYA A ARGENTINA?",
+   "publishedAt": "2026-12-17T17:38:27Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1797534663195
+  },
+  "v9IS0PvLasc": {
+   "id": "v9IS0PvLasc",
+   "title": "¿LA REFORMA DEL BCRA SUPERA A TODAS LAS MEDIDAS DE MILEI? La mirada de Bongiovanni",
+   "publishedAt": "2026-12-17T17:14:25Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1797534663195
+  },
+  "bAVuQO2TcTc": {
+   "id": "bAVuQO2TcTc",
+   "title": "Bonos en pesos o en dólares: qué recomienda una analista ante el riesgo electoral",
+   "publishedAt": "2026-12-17T16:06:21Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1797534663195
+  },
+  "4jZEvVpcT1g": {
+   "id": "4jZEvVpcT1g",
+   "title": "ASÍ ES LA MEJOR CAJA NAVIDEÑA DEL PAÍS",
+   "publishedAt": "2026-12-17T15:08:50Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1797534663195
+  },
+  "0TGZgFQnNqo": {
+   "id": "0TGZgFQnNqo",
+   "title": "El swap hundió el RIESGO PAÍS y le da un respiro a Milei y Caputo | Pulso Financiero",
+   "publishedAt": "2026-12-17T14:43:12Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1797534663195
   }
  },
  "sent": {
