@@ -57,19 +57,6 @@
    "people": [],
    "firstSeen": 1797298257210
   },
-  "Pck3ZMuAG04": {
-   "id": "Pck3ZMuAG04",
-   "title": "EN VIVO | DISCURSO DE MILEI EN LA CUMBRE DEL G20 EN FLORIDA",
-   "publishedAt": "2026-12-14T19:26:40Z",
-   "status": "none",
-   "start": "2026-12-14T19:15:00Z",
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1797298257210
-  },
   "J41KHYEK9y8": {
    "id": "J41KHYEK9y8",
    "title": "\"ME PROHIBIERON EJERCER LA DOCENCIA\": LA SUPERACIÓN DE BERNARDO KOSACOFF",
@@ -916,7 +903,7 @@
    "id": "oL4hf_mNYXU",
    "title": "#13 - El poder de una sonrisa en los momentos más difíciles, Andrés Kogan",
    "publishedAt": "2026-12-17T01:00:07Z",
-   "status": "live",
+   "status": "none",
    "start": "2026-12-17T01:00:00Z",
    "channel": "La Fábrica Podcast",
    "handle": "@LaFabricaDelPodcast",
@@ -1128,6 +1115,19 @@
    "via": {},
    "people": [],
    "firstSeen": 1797469442388
+  },
+  "y_oAOuppGxo": {
+   "id": "y_oAOuppGxo",
+   "title": "REFORMA LABORAL: QUÉ CAMBIA EN LA ORGANIZACIÓN DE LAS VACACIONES 📆",
+   "publishedAt": "2026-12-17T01:30:13Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1797491656103
   }
  },
  "sent": {
@@ -1490,8 +1490,8 @@
   "0ORM1qTq5OA:new": 1797449589143
  },
  "day": {
-  "date": "2026-12-16",
-  "count": 8
+  "date": "2026-12-17",
+  "count": 0
  },
  "initialized": true,
  "lastDigest": "2026-12-16",
