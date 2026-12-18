@@ -208,36 +208,6 @@
    "people": [],
    "firstSeen": 1797367996531
   },
-  "IOxHMzbxJa8": {
-   "id": "IOxHMzbxJa8",
-   "title": "¿Qué pasa con la jubilación?",
-   "publishedAt": "2026-12-15T02:53:24Z",
-   "status": "none",
-   "start": null,
-   "channel": "La Fábrica Podcast",
-   "handle": "@LaFabricaDelPodcast",
-   "programs": [
-    "La Fábrica Podcast"
-   ],
-   "via": {},
-   "people": [],
-   "firstSeen": 1797367996531
-  },
-  "J-Yap-nID6c": {
-   "id": "J-Yap-nID6c",
-   "title": "Del mundo tech a la carne",
-   "publishedAt": "2026-12-15T02:52:36Z",
-   "status": "none",
-   "start": null,
-   "channel": "La Fábrica Podcast",
-   "handle": "@LaFabricaDelPodcast",
-   "programs": [
-    "La Fábrica Podcast"
-   ],
-   "via": {},
-   "people": [],
-   "firstSeen": 1797367996531
-  },
   "wJQ13wsGm5g": {
    "id": "wJQ13wsGm5g",
    "title": "¿PBA PUEDE FRENAR EL PROYECTO DE MILEI? SEBASTIÁN PAREJA ADVIERTE",
@@ -1117,6 +1087,34 @@
    "via": {},
    "people": [],
    "firstSeen": 1797558846479
+  },
+  "92k_zyA3w3M": {
+   "id": "92k_zyA3w3M",
+   "title": "MILEI: \"ESTAMOS ANIQUILANDO LA INFLACIÓN\" | Discurso COMPLETO en el America Business Forum",
+   "publishedAt": "2026-12-18T03:02:42Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1797579512333
+  },
+  "-ZSWSXnc35k": {
+   "id": "-ZSWSXnc35k",
+   "title": "Las críticas por ser mujer y el \"no sabés nada del negocio\"",
+   "publishedAt": "2026-12-15T02:50:30Z",
+   "status": "none",
+   "start": null,
+   "channel": "La Fábrica Podcast",
+   "handle": "@LaFabricaDelPodcast",
+   "programs": [
+    "La Fábrica Podcast"
+   ],
+   "via": {},
+   "people": [],
+   "firstSeen": 1797579512333
   }
  },
  "sent": {
@@ -1486,8 +1484,8 @@
   "XGjuQY-aebU:new": 1797547696496
  },
  "day": {
-  "date": "2026-12-17",
-  "count": 6
+  "date": "2026-12-18",
+  "count": 0
  },
  "initialized": true,
  "lastDigest": "2026-12-17",
