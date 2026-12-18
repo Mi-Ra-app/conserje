@@ -238,21 +238,6 @@
    "people": [],
    "firstSeen": 1797367996531
   },
-  "-ZSWSXnc35k": {
-   "id": "-ZSWSXnc35k",
-   "title": "Las críticas por ser mujer y el \"no sabés nada del negocio\"",
-   "publishedAt": "2026-12-15T02:50:30Z",
-   "status": "none",
-   "start": null,
-   "channel": "La Fábrica Podcast",
-   "handle": "@LaFabricaDelPodcast",
-   "programs": [
-    "La Fábrica Podcast"
-   ],
-   "via": {},
-   "people": [],
-   "firstSeen": 1797367996531
-  },
   "wJQ13wsGm5g": {
    "id": "wJQ13wsGm5g",
    "title": "¿PBA PUEDE FRENAR EL PROYECTO DE MILEI? SEBASTIÁN PAREJA ADVIERTE",
@@ -1063,8 +1048,8 @@
   "XGjuQY-aebU": {
    "id": "XGjuQY-aebU",
    "title": "#72 - De una pyme familiar a exportar 500 millones de dólares al año, Marcelo y Diego Glikman",
-   "publishedAt": "2026-12-17T14:52:22Z",
-   "status": "upcoming",
+   "publishedAt": "2026-12-17T23:00:08Z",
+   "status": "none",
    "start": "2026-12-17T23:00:00Z",
    "channel": "La Fábrica Podcast",
    "handle": "@LaFabricaDelPodcast",
@@ -1119,6 +1104,19 @@
    "via": {},
    "people": [],
    "firstSeen": 1797547696496
+  },
+  "CGQ6OpKFzLY": {
+   "id": "CGQ6OpKFzLY",
+   "title": "¿QUÉ HIZO DESPEGAR A BONGIOVANNI?",
+   "publishedAt": "2026-12-17T23:04:23Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1797558846479
   }
  },
  "sent": {
