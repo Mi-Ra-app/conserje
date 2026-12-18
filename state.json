@@ -109,105 +109,6 @@
    "people": [],
    "firstSeen": 1797367996531
   },
-  "ubw91UG59_4": {
-   "id": "ubw91UG59_4",
-   "title": "\"VA A SEGUIR BAJANDO\": La predicción de ARTANA sobre la INFLACIÓN en 2027",
-   "publishedAt": "2026-12-15T15:23:28Z",
-   "status": "none",
-   "start": "2026-12-15T14:00:00Z",
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1797367996531
-  },
-  "R9X5MsJv3_0": {
-   "id": "R9X5MsJv3_0",
-   "title": "EN VIVO | Conferencia de prensa del vocero presidencial Adrián Ravier",
-   "publishedAt": "2026-12-16T02:59:06Z",
-   "status": "none",
-   "start": "2026-12-15T14:05:00Z",
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1797367996531
-  },
-  "YAuPM0TT5KE": {
-   "id": "YAuPM0TT5KE",
-   "title": "\"VEO MUCHO OPTIMISMO EN LA INFLACIÓN\": el dato de ARACRE que ilusiona",
-   "publishedAt": "2026-12-15T14:00:38Z",
-   "status": "none",
-   "start": null,
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1797367996531
-  },
-  "xNLpJ5L8_p8": {
-   "id": "xNLpJ5L8_p8",
-   "title": "#56 - Alessandro de Tullio: el argentino que sueña con conquistar la IndyCar",
-   "publishedAt": "2026-12-15T23:00:11Z",
-   "status": "none",
-   "start": "2026-12-15T23:00:00Z",
-   "channel": "La Fábrica Podcast",
-   "handle": "@LaFabricaDelPodcast",
-   "programs": [
-    "La Fábrica Podcast"
-   ],
-   "via": {},
-   "people": [],
-   "firstSeen": 1797367996531
-  },
-  "307rkdlBmh0": {
-   "id": "307rkdlBmh0",
-   "title": "#18 - De ordeñar vacas en Navarro a liderar la expansión de un unicornio tecnológico, Marcos Diehl",
-   "publishedAt": "2026-12-16T01:00:11Z",
-   "status": "none",
-   "start": "2026-12-16T01:00:00Z",
-   "channel": "La Fábrica Podcast",
-   "handle": "@LaFabricaDelPodcast",
-   "programs": [
-    "La Fábrica Podcast"
-   ],
-   "via": {},
-   "people": [],
-   "firstSeen": 1797367996531
-  },
-  "SFvWHW8woYk": {
-   "id": "SFvWHW8woYk",
-   "title": "El dolor de rodilla que muchos runners ignoran",
-   "publishedAt": "2026-12-15T02:55:17Z",
-   "status": "none",
-   "start": null,
-   "channel": "La Fábrica Podcast",
-   "handle": "@LaFabricaDelPodcast",
-   "programs": [
-    "La Fábrica Podcast"
-   ],
-   "via": {},
-   "people": [],
-   "firstSeen": 1797367996531
-  },
-  "ZQ824sKwNYw": {
-   "id": "ZQ824sKwNYw",
-   "title": "Hacerse cargo y generar trabajo",
-   "publishedAt": "2026-12-15T02:54:00Z",
-   "status": "none",
-   "start": null,
-   "channel": "La Fábrica Podcast",
-   "handle": "@LaFabricaDelPodcast",
-   "programs": [
-    "La Fábrica Podcast"
-   ],
-   "via": {},
-   "people": [],
-   "firstSeen": 1797367996531
-  },
   "wJQ13wsGm5g": {
    "id": "wJQ13wsGm5g",
    "title": "¿PBA PUEDE FRENAR EL PROYECTO DE MILEI? SEBASTIÁN PAREJA ADVIERTE",
@@ -1115,6 +1016,103 @@
    "via": {},
    "people": [],
    "firstSeen": 1797579512333
+  },
+  "vyzhQyOrV-U": {
+   "id": "vyzhQyOrV-U",
+   "title": "ECONOMÍA DE MILEI: ¿CÓMO SE PREPARA PARA EL 2027? LUCIANO LASPINA | PULSO FINANCIERO EN VIVO",
+   "publishedAt": "2026-12-18T12:45:37Z",
+   "status": "live",
+   "start": "2026-12-18T14:00:00Z",
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1797603881273
+  },
+  "Ao3G2XHfsEA": {
+   "id": "Ao3G2XHfsEA",
+   "title": "Como IMPORTAR de China a Argentina paso a paso | Javier Paik",
+   "publishedAt": "2026-12-18T14:00:01Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1797603881273
+  },
+  "wf1DRmPtqCw": {
+   "id": "wf1DRmPtqCw",
+   "title": "🔴 EN VIVO | LQD con Juli Zancada, Andrew Losano, Sofi Altuna y Pablo Finanzas",
+   "publishedAt": "2026-12-18T12:49:09Z",
+   "status": "upcoming",
+   "start": "2026-12-18T17:00:00Z",
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1797603881273
+  },
+  "0nJz4sxq33M": {
+   "id": "0nJz4sxq33M",
+   "title": "🟣 EN VIVO | CUENTAS CLARAS con Sebas Davidovsky y Cata De Elía",
+   "publishedAt": "2026-12-18T12:46:44Z",
+   "status": "upcoming",
+   "start": "2026-12-18T15:00:00Z",
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1797603881273
+  },
+  "IOxHMzbxJa8": {
+   "id": "IOxHMzbxJa8",
+   "title": "¿Qué pasa con la jubilación?",
+   "publishedAt": "2026-12-15T02:53:24Z",
+   "status": "none",
+   "start": null,
+   "channel": "La Fábrica Podcast",
+   "handle": "@LaFabricaDelPodcast",
+   "programs": [
+    "La Fábrica Podcast"
+   ],
+   "via": {},
+   "people": [],
+   "firstSeen": 1797603881273
+  },
+  "J-Yap-nID6c": {
+   "id": "J-Yap-nID6c",
+   "title": "Del mundo tech a la carne",
+   "publishedAt": "2026-12-15T02:52:36Z",
+   "status": "none",
+   "start": null,
+   "channel": "La Fábrica Podcast",
+   "handle": "@LaFabricaDelPodcast",
+   "programs": [
+    "La Fábrica Podcast"
+   ],
+   "via": {},
+   "people": [],
+   "firstSeen": 1797603881273
+  },
+  "qvXIUNpNq98": {
+   "id": "qvXIUNpNq98",
+   "title": "Visualizar, soñar y ejecutar: cómo lograr lo imposible con Horacio Marín | La Fórmula Podcast",
+   "publishedAt": "2026-12-18T11:00:20Z",
+   "status": "none",
+   "start": null,
+   "channel": "La Fórmula Podcast",
+   "handle": "@laformulapod",
+   "programs": [
+    "La Fórmula Podcast"
+   ],
+   "via": {},
+   "people": [],
+   "firstSeen": 1797603881273
   }
  },
  "sent": {
@@ -1488,8 +1486,8 @@
   "count": 0
  },
  "initialized": true,
- "lastDigest": "2026-12-17",
- "lastDigestAt": 1797517451425,
+ "lastDigest": "2026-12-18",
+ "lastDigestAt": 1797603881273,
  "known": {
   "@Cronista_ar": true,
   "@laformulapod": true,
