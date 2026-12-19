@@ -225,21 +225,6 @@
    "people": [],
    "firstSeen": 1797449589143
   },
-  "3XQ1_VnyyuY": {
-   "id": "3XQ1_VnyyuY",
-   "title": "Todos tenemos un narcisista adentro: cómo cuidar tu autoestima con Luis Gratch | La Fórmula Podcast",
-   "publishedAt": "2026-12-16T11:00:09Z",
-   "status": "none",
-   "start": null,
-   "channel": "La Fórmula Podcast",
-   "handle": "@laformulapod",
-   "programs": [
-    "La Fórmula Podcast"
-   ],
-   "via": {},
-   "people": [],
-   "firstSeen": 1797449589143
-  },
   "CNrZ-2KPkgM": {
    "id": "CNrZ-2KPkgM",
    "title": "¿LOS CLUBES ARGENTINOS PUEDEN EXPANDIRSE?",
@@ -1097,8 +1082,8 @@
   "WTOiZdqGFlE": {
    "id": "WTOiZdqGFlE",
    "title": "#40 - ¿Por qué invertir en los emprendedores argentinos?, Mariano Mayer",
-   "publishedAt": "2026-12-18T19:45:32Z",
-   "status": "upcoming",
+   "publishedAt": "2026-12-18T23:00:07Z",
+   "status": "none",
    "start": "2026-12-18T23:00:00Z",
    "channel": "La Fábrica Podcast",
    "handle": "@LaFabricaDelPodcast",
@@ -1123,6 +1108,23 @@
    "via": {},
    "people": [],
    "firstSeen": 1797633911896
+  },
+  "Hs_xBJcvYbk": {
+   "id": "Hs_xBJcvYbk",
+   "title": "¿QUIÉN ES RESPONSABLE DE LA DECADENCIA ARGENTINA?",
+   "publishedAt": "2026-12-19T00:04:24Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [
+    "Sin Manual"
+   ],
+   "via": {
+    "Sin Manual": "la descripción"
+   },
+   "people": [],
+   "firstSeen": 1797644588515
   }
  },
  "sent": {
