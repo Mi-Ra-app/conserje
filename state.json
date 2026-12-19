@@ -180,36 +180,6 @@
    "people": [],
    "firstSeen": 1797449589143
   },
-  "TjuznVFAmkc": {
-   "id": "TjuznVFAmkc",
-   "title": "Luis Gratch: ¿POR QUÉ NUNCA NOS SENTIMOS DEL TODO SATISFECHOS? | La Fórmula Podcast",
-   "publishedAt": "2026-12-16T19:00:06Z",
-   "status": "none",
-   "start": null,
-   "channel": "La Fórmula Podcast",
-   "handle": "@laformulapod",
-   "programs": [
-    "La Fórmula Podcast"
-   ],
-   "via": {},
-   "people": [],
-   "firstSeen": 1797449589143
-  },
-  "yxNu9pmCX1I": {
-   "id": "yxNu9pmCX1I",
-   "title": "Luis Gratch: TODOS NECESITAMOS UN BUFÓN DEL REY | La Fórmula Podcast",
-   "publishedAt": "2026-12-16T16:00:01Z",
-   "status": "none",
-   "start": null,
-   "channel": "La Fórmula Podcast",
-   "handle": "@laformulapod",
-   "programs": [
-    "La Fórmula Podcast"
-   ],
-   "via": {},
-   "people": [],
-   "firstSeen": 1797449589143
-  },
   "CNrZ-2KPkgM": {
    "id": "CNrZ-2KPkgM",
    "title": "¿LOS CLUBES ARGENTINOS PUEDEN EXPANDIRSE?",
@@ -1125,6 +1095,34 @@
    "via": {},
    "people": [],
    "firstSeen": 1797663554783
+  },
+  "a8Dt7fpCTXs": {
+   "id": "a8Dt7fpCTXs",
+   "title": "¿A QUIÉNES BENEFICIA EL RIGI?",
+   "publishedAt": "2026-12-19T12:31:46Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1797685220357
+  },
+  "uujGdLaJ-6w": {
+   "id": "uujGdLaJ-6w",
+   "title": "Luis Gratch: EL ÚNICO SENTIDO DE LA VIDA ES EL QUE VOS LE DAS | La Fórmula Podcast",
+   "publishedAt": "2026-12-16T14:59:17Z",
+   "status": "none",
+   "start": null,
+   "channel": "La Fórmula Podcast",
+   "handle": "@laformulapod",
+   "programs": [
+    "La Fórmula Podcast"
+   ],
+   "via": {},
+   "people": [],
+   "firstSeen": 1797685220357
   }
  },
  "sent": {
@@ -1499,15 +1497,20 @@
   "WijFbAbuaf4:new": 1797620899199,
   "E4j5ITbH0qA:new": 1797620899199,
   "llyq9XlltI0:new": 1797620899199,
-  "jUKbYF_XNHM:new": 1797620899199
+  "jUKbYF_XNHM:new": 1797620899199,
+  "FE3yBx8gnog:new": 1797685220357,
+  "Yw9TNKK1Xe0:new": 1797685220357,
+  "1o0TXnwlxuA:new": 1797685220357,
+  "WTOiZdqGFlE:new": 1797685220357,
+  "Hs_xBJcvYbk:new": 1797685220357
  },
  "day": {
   "date": "2026-12-19",
-  "count": 0
+  "count": 5
  },
  "initialized": true,
- "lastDigest": "2026-12-18",
- "lastDigestAt": 1797603881273,
+ "lastDigest": "2026-12-19",
+ "lastDigestAt": 1797685220357,
  "known": {
   "@Cronista_ar": true,
   "@laformulapod": true,
