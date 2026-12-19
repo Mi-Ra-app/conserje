@@ -210,21 +210,6 @@
    "people": [],
    "firstSeen": 1797449589143
   },
-  "uujGdLaJ-6w": {
-   "id": "uujGdLaJ-6w",
-   "title": "Luis Gratch: EL ÚNICO SENTIDO DE LA VIDA ES EL QUE VOS LE DAS | La Fórmula Podcast",
-   "publishedAt": "2026-12-16T14:59:17Z",
-   "status": "none",
-   "start": null,
-   "channel": "La Fórmula Podcast",
-   "handle": "@laformulapod",
-   "programs": [
-    "La Fórmula Podcast"
-   ],
-   "via": {},
-   "people": [],
-   "firstSeen": 1797449589143
-  },
   "CNrZ-2KPkgM": {
    "id": "CNrZ-2KPkgM",
    "title": "¿LOS CLUBES ARGENTINOS PUEDEN EXPANDIRSE?",
@@ -1125,6 +1110,21 @@
    },
    "people": [],
    "firstSeen": 1797644588515
+  },
+  "3XQ1_VnyyuY": {
+   "id": "3XQ1_VnyyuY",
+   "title": "Todos tenemos un narcisista adentro: cómo cuidar tu autoestima con Luis Gratch | La Fórmula Podcast",
+   "publishedAt": "2026-12-16T11:00:09Z",
+   "status": "none",
+   "start": null,
+   "channel": "La Fórmula Podcast",
+   "handle": "@laformulapod",
+   "programs": [
+    "La Fórmula Podcast"
+   ],
+   "via": {},
+   "people": [],
+   "firstSeen": 1797663554783
   }
  },
  "sent": {
@@ -1502,8 +1502,8 @@
   "jUKbYF_XNHM:new": 1797620899199
  },
  "day": {
-  "date": "2026-12-18",
-  "count": 8
+  "date": "2026-12-19",
+  "count": 0
  },
  "initialized": true,
  "lastDigest": "2026-12-18",
