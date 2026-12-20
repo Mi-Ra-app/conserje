@@ -87,66 +87,6 @@
    "people": [],
    "firstSeen": 1797469442388
   },
-  "oAXUIRHZ0jQ": {
-   "id": "oAXUIRHZ0jQ",
-   "title": "Eial Moldavsky: ¿DEJAR ALGO QUE EMPEZASTE ES FRACASAR? | La Fórmula Podcast",
-   "publishedAt": "2026-12-09T21:00:26Z",
-   "status": "none",
-   "start": null,
-   "channel": "La Fórmula Podcast",
-   "handle": "@laformulapod",
-   "programs": [
-    "La Fórmula Podcast"
-   ],
-   "via": {},
-   "people": [],
-   "firstSeen": 1797469442388
-  },
-  "M4D8J6InBOw": {
-   "id": "M4D8J6InBOw",
-   "title": "Eial Moldavsky: CÓMO PERDONARTE LO QUE HICISTE MAL | La Fórmula Podcast",
-   "publishedAt": "2026-12-09T19:00:12Z",
-   "status": "none",
-   "start": null,
-   "channel": "La Fórmula Podcast",
-   "handle": "@laformulapod",
-   "programs": [
-    "La Fórmula Podcast"
-   ],
-   "via": {},
-   "people": [],
-   "firstSeen": 1797469442388
-  },
-  "d2lakW-lWu0": {
-   "id": "d2lakW-lWu0",
-   "title": "Eial Moldavsky: ¿Y SI UN DÍA NADIE TE EXTRAÑA? | La Fórmula Podcast",
-   "publishedAt": "2026-12-09T16:00:09Z",
-   "status": "none",
-   "start": null,
-   "channel": "La Fórmula Podcast",
-   "handle": "@laformulapod",
-   "programs": [
-    "La Fórmula Podcast"
-   ],
-   "via": {},
-   "people": [],
-   "firstSeen": 1797469442388
-  },
-  "k4UqqjcewLw": {
-   "id": "k4UqqjcewLw",
-   "title": "\"Que la vida valga la pena\": filosofía para vivir mejor con Eial Moldavsky | La Fórmula Podcast",
-   "publishedAt": "2026-12-09T11:00:13Z",
-   "status": "none",
-   "start": null,
-   "channel": "La Fórmula Podcast",
-   "handle": "@laformulapod",
-   "programs": [
-    "La Fórmula Podcast"
-   ],
-   "via": {},
-   "people": [],
-   "firstSeen": 1797469442388
-  },
   "y_oAOuppGxo": {
    "id": "y_oAOuppGxo",
    "title": "REFORMA LABORAL: QUÉ CAMBIA EN LA ORGANIZACIÓN DE LAS VACACIONES 📆",
@@ -1127,6 +1067,62 @@
    "via": {},
    "people": [],
    "firstSeen": 1797778204561
+  },
+  "vBqcxh5l58A": {
+   "id": "vBqcxh5l58A",
+   "title": "AGUSTÍN LAJE ADVIERTE SOBRE EL PAPEL DE LULA EN LAS ELECCIONES ARGENTINAS",
+   "publishedAt": "2026-12-20T16:00:13Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1797793150481
+  },
+  "nm1h5WaOxEU": {
+   "id": "nm1h5WaOxEU",
+   "title": "\"SE ABRIÓ LA IMPORTACIÓN Y NO SABEN IMPORTAR\"",
+   "publishedAt": "2026-12-20T15:32:08Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1797793150481
+  },
+  "byMbzJxKJHg": {
+   "id": "byMbzJxKJHg",
+   "title": "El problema de los barchos chinos en el mar argentino",
+   "publishedAt": "2026-12-20T15:00:35Z",
+   "status": "none",
+   "start": null,
+   "channel": "La Fábrica Podcast",
+   "handle": "@LaFabricaDelPodcast",
+   "programs": [
+    "La Fábrica Podcast"
+   ],
+   "via": {},
+   "people": [],
+   "firstSeen": 1797793150481
+  },
+  "L_uEqXmCshs": {
+   "id": "L_uEqXmCshs",
+   "title": "#132 - El unicornio argentino que acordó con OpenAI para comercializar ChatGPT, Gastón Taratuta",
+   "publishedAt": "2026-12-20T00:32:37Z",
+   "status": "upcoming",
+   "start": "2026-12-20T23:00:00Z",
+   "channel": "La Fábrica Podcast",
+   "handle": "@LaFabricaDelPodcast",
+   "programs": [
+    "La Fábrica Podcast"
+   ],
+   "via": {},
+   "people": [],
+   "firstSeen": 1797793150481
   }
  },
  "sent": {
@@ -1510,11 +1506,13 @@
   "CSCGc_X_WgY:new": 1797701436234,
   "N9FDl171keo:new": 1797701436234,
   "VB5ZQbv34ZY:new": 1797701436234,
-  "MQXXcd1G0ZY:new": 1797778204561
+  "MQXXcd1G0ZY:new": 1797778204561,
+  "byMbzJxKJHg:new": 1797793150481,
+  "L_uEqXmCshs:new": 1797793150481
  },
  "day": {
   "date": "2026-12-20",
-  "count": 1
+  "count": 3
  },
  "initialized": true,
  "lastDigest": "2026-12-20",
