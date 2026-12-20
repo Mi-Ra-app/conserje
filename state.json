@@ -5,32 +5,6 @@
   "@LaFabricaDelPodcast": "UUDFajagyC0Rq7l5mRSdUnIA"
  },
  "items": {
-  "PDTXSOF0oAQ": {
-   "id": "PDTXSOF0oAQ",
-   "title": "¿MILEI REELIGE EN 2027?",
-   "publishedAt": "2026-12-16T19:32:05Z",
-   "status": "none",
-   "start": null,
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1797449589143
-  },
-  "s8l3PNmJ2EU": {
-   "id": "s8l3PNmJ2EU",
-   "title": "El respaldo de Estados Unidos a la Argentina va más allá de TRUMP | Agustín Laje",
-   "publishedAt": "2026-12-16T18:30:21Z",
-   "status": "none",
-   "start": null,
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1797449589143
-  },
   "CNrZ-2KPkgM": {
    "id": "CNrZ-2KPkgM",
    "title": "¿LOS CLUBES ARGENTINOS PUEDEN EXPANDIRSE?",
@@ -1127,6 +1101,32 @@
    "via": {},
    "people": [],
    "firstSeen": 1797723074416
+  },
+  "2E7Ip47c-MQ": {
+   "id": "2E7Ip47c-MQ",
+   "title": "¿LAS EMPRESAS NECESITAN PROTECCIÓN FRENTE A CHINA?",
+   "publishedAt": "2026-12-20T13:27:45Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1797778204561
+  },
+  "etPzSUpTUdc": {
+   "id": "etPzSUpTUdc",
+   "title": "\"NO PODEMOS GASTAR MÁS DE LO QUE TENEMOS\": la mirada de Mirgor sobre el consumo",
+   "publishedAt": "2026-12-20T13:00:02Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1797778204561
   }
  },
  "sent": {
@@ -1509,15 +1509,16 @@
   "Hs_xBJcvYbk:new": 1797685220357,
   "CSCGc_X_WgY:new": 1797701436234,
   "N9FDl171keo:new": 1797701436234,
-  "VB5ZQbv34ZY:new": 1797701436234
+  "VB5ZQbv34ZY:new": 1797701436234,
+  "MQXXcd1G0ZY:new": 1797778204561
  },
  "day": {
   "date": "2026-12-20",
-  "count": 0
+  "count": 1
  },
  "initialized": true,
- "lastDigest": "2026-12-19",
- "lastDigestAt": 1797685220357,
+ "lastDigest": "2026-12-20",
+ "lastDigestAt": 1797778204561,
  "known": {
   "@Cronista_ar": true,
   "@laformulapod": true,
