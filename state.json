@@ -5,19 +5,6 @@
   "@LaFabricaDelPodcast": "UUDFajagyC0Rq7l5mRSdUnIA"
  },
  "items": {
-  "8NWbmDUq5e8": {
-   "id": "8NWbmDUq5e8",
-   "title": "\"ESTE ES EL GOBIERNO CON MAYOR ESTABILIDAD FINANCIERA\" | Julián Yosovitch",
-   "publishedAt": "2026-12-17T18:30:38Z",
-   "status": "none",
-   "start": null,
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1797534663195
-  },
   "Wol4ZlJOj4c": {
    "id": "Wol4ZlJOj4c",
    "title": "Economía 2027: el dato de actividad que abre una expectativa de mejora para Milei",
@@ -910,7 +897,7 @@
    "id": "L_uEqXmCshs",
    "title": "#132 - El unicornio argentino que acordó con OpenAI para comercializar ChatGPT, Gastón Taratuta",
    "publishedAt": "2026-12-20T23:00:09Z",
-   "status": "live",
+   "status": "none",
    "start": "2026-12-20T23:00:00Z",
    "channel": "La Fábrica Podcast",
    "handle": "@LaFabricaDelPodcast",
@@ -1141,6 +1128,21 @@
    "via": {},
    "people": [],
    "firstSeen": 1797815779823
+  },
+  "EY-RSEKxmd0": {
+   "id": "EY-RSEKxmd0",
+   "title": "#51 - Vendió su casa para apostar por el negocio gastronómico de su familia, Ricardo Delfino",
+   "publishedAt": "2026-12-20T20:18:34Z",
+   "status": "upcoming",
+   "start": "2026-12-21T23:00:00Z",
+   "channel": "La Fábrica Podcast",
+   "handle": "@LaFabricaDelPodcast",
+   "programs": [
+    "La Fábrica Podcast"
+   ],
+   "via": {},
+   "people": [],
+   "firstSeen": 1797838461375
   }
  },
  "sent": {
@@ -1534,8 +1536,8 @@
   "bjqA9ZkeCuo:new": 1797815779823
  },
  "day": {
-  "date": "2026-12-20",
-  "count": 8
+  "date": "2026-12-21",
+  "count": 0
  },
  "initialized": true,
  "lastDigest": "2026-12-20",
