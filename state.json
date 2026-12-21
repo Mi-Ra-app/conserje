@@ -5,88 +5,6 @@
   "@LaFabricaDelPodcast": "UUDFajagyC0Rq7l5mRSdUnIA"
  },
  "items": {
-  "vyzhQyOrV-U": {
-   "id": "vyzhQyOrV-U",
-   "title": "\"HAY UNA OPORTUNIDAD EXTRAORDINARIA EN LA ARGENTINA\": LUCIANO LASPINA | PULSO FINANCIERO",
-   "publishedAt": "2026-12-18T15:07:50Z",
-   "status": "none",
-   "start": "2026-12-18T14:00:00Z",
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1797603881273
-  },
-  "Ao3G2XHfsEA": {
-   "id": "Ao3G2XHfsEA",
-   "title": "Como IMPORTAR de China a Argentina paso a paso | Javier Paik",
-   "publishedAt": "2026-12-18T14:00:01Z",
-   "status": "none",
-   "start": null,
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1797603881273
-  },
-  "wf1DRmPtqCw": {
-   "id": "wf1DRmPtqCw",
-   "title": "\"GRAN BALANCE EL DE MICRON\": por qué Pablo Finanzas ve más oportunidades hacia 2027",
-   "publishedAt": "2026-12-18T20:29:14Z",
-   "status": "none",
-   "start": "2026-12-18T17:00:00Z",
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1797603881273
-  },
-  "0nJz4sxq33M": {
-   "id": "0nJz4sxq33M",
-   "title": "\"SI FUESE EL GOBIERNO TRATARÍA DE...\": La mirada de DANIEL HADAD sobre el PLAN de MILEI",
-   "publishedAt": "2026-12-18T17:06:24Z",
-   "status": "none",
-   "start": "2026-12-18T15:00:00Z",
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1797603881273
-  },
-  "IOxHMzbxJa8": {
-   "id": "IOxHMzbxJa8",
-   "title": "¿Qué pasa con la jubilación?",
-   "publishedAt": "2026-12-15T02:53:24Z",
-   "status": "none",
-   "start": null,
-   "channel": "La Fábrica Podcast",
-   "handle": "@LaFabricaDelPodcast",
-   "programs": [
-    "La Fábrica Podcast"
-   ],
-   "via": {},
-   "people": [],
-   "firstSeen": 1797603881273
-  },
-  "J-Yap-nID6c": {
-   "id": "J-Yap-nID6c",
-   "title": "Del mundo tech a la carne",
-   "publishedAt": "2026-12-15T02:52:36Z",
-   "status": "none",
-   "start": null,
-   "channel": "La Fábrica Podcast",
-   "handle": "@LaFabricaDelPodcast",
-   "programs": [
-    "La Fábrica Podcast"
-   ],
-   "via": {},
-   "people": [],
-   "firstSeen": 1797603881273
-  },
   "CpPbTXtwGf4": {
    "id": "CpPbTXtwGf4",
    "title": "Más reservas y dólares: cómo llega la economía de Milei a las elecciones de 2027",
@@ -216,96 +134,6 @@
    "id": "WijFbAbuaf4",
    "title": "¿Cómo pasaron de cocineros a dueños de restaurante?",
    "publishedAt": "2026-12-18T18:29:16Z",
-   "status": "none",
-   "start": null,
-   "channel": "La Fábrica Podcast",
-   "handle": "@LaFabricaDelPodcast",
-   "programs": [
-    "La Fábrica Podcast"
-   ],
-   "via": {},
-   "people": [],
-   "firstSeen": 1797620899199
-  },
-  "E4j5ITbH0qA": {
-   "id": "E4j5ITbH0qA",
-   "title": "El sueño de llegar a competir en las 500 millas de Indianapolis",
-   "publishedAt": "2026-12-18T18:27:17Z",
-   "status": "none",
-   "start": null,
-   "channel": "La Fábrica Podcast",
-   "handle": "@LaFabricaDelPodcast",
-   "programs": [
-    "La Fábrica Podcast"
-   ],
-   "via": {},
-   "people": [],
-   "firstSeen": 1797620899199
-  },
-  "llyq9XlltI0": {
-   "id": "llyq9XlltI0",
-   "title": "El sacrificio para alcanzar su máximo sueño",
-   "publishedAt": "2026-12-18T18:25:31Z",
-   "status": "none",
-   "start": null,
-   "channel": "La Fábrica Podcast",
-   "handle": "@LaFabricaDelPodcast",
-   "programs": [
-    "La Fábrica Podcast"
-   ],
-   "via": {},
-   "people": [],
-   "firstSeen": 1797620899199
-  },
-  "jUKbYF_XNHM": {
-   "id": "jUKbYF_XNHM",
-   "title": "La historia del gigante pesquero argentino",
-   "publishedAt": "2026-12-18T18:22:18Z",
-   "status": "none",
-   "start": null,
-   "channel": "La Fábrica Podcast",
-   "handle": "@LaFabricaDelPodcast",
-   "programs": [
-    "La Fábrica Podcast"
-   ],
-   "via": {},
-   "people": [],
-   "firstSeen": 1797620899199
-  },
-  "FE3yBx8gnog": {
-   "id": "FE3yBx8gnog",
-   "title": "Reinventarse a los 40 años tras fallar en un negocio",
-   "publishedAt": "2026-12-18T18:20:46Z",
-   "status": "none",
-   "start": null,
-   "channel": "La Fábrica Podcast",
-   "handle": "@LaFabricaDelPodcast",
-   "programs": [
-    "La Fábrica Podcast"
-   ],
-   "via": {},
-   "people": [],
-   "firstSeen": 1797620899199
-  },
-  "CSCGc_X_WgY": {
-   "id": "CSCGc_X_WgY",
-   "title": "¿Cómo es vender millones en edificios en Brasil?",
-   "publishedAt": "2026-12-18T18:19:56Z",
-   "status": "none",
-   "start": null,
-   "channel": "La Fábrica Podcast",
-   "handle": "@LaFabricaDelPodcast",
-   "programs": [
-    "La Fábrica Podcast"
-   ],
-   "via": {},
-   "people": [],
-   "firstSeen": 1797620899199
-  },
-  "Yw9TNKK1Xe0": {
-   "id": "Yw9TNKK1Xe0",
-   "title": "¿Cómo funciona el negocio inmobiliario en Brasil?",
-   "publishedAt": "2026-12-18T18:18:54Z",
    "status": "none",
    "start": null,
    "channel": "La Fábrica Podcast",
@@ -959,8 +787,8 @@
   "EY-RSEKxmd0": {
    "id": "EY-RSEKxmd0",
    "title": "#51 - Vendió su casa para apostar por el negocio gastronómico de su familia, Ricardo Delfino",
-   "publishedAt": "2026-12-20T20:18:34Z",
-   "status": "upcoming",
+   "publishedAt": "2026-12-21T23:00:11Z",
+   "status": "live",
    "start": "2026-12-21T23:00:00Z",
    "channel": "La Fábrica Podcast",
    "handle": "@LaFabricaDelPodcast",
@@ -973,9 +801,9 @@
   },
   "v67QAERAJZw": {
    "id": "v67QAERAJZw",
-   "title": "🔵 EN VIVO | SIN MANUAL con Jonatan Loidi, Gaita González, Elena Financiera y Seba Koroch",
-   "publishedAt": "2026-12-21T13:05:22Z",
-   "status": "live",
+   "title": "Cómo ser un MEJOR EMPRESARIO: la importancia de invertir en vos | Sin Manual con Jonatan Loidi",
+   "publishedAt": "2026-12-21T18:33:40Z",
+   "status": "none",
    "start": "2026-12-21T17:00:00Z",
    "channel": "El Cronista Stream",
    "handle": "@Cronista_ar",
@@ -990,9 +818,9 @@
   },
   "VgH_EZrP6Sg": {
    "id": "VgH_EZrP6Sg",
-   "title": "FEDERICO STURZENEGGER EN CUENTAS CLARAS con Sebas Davidovsky y Cata De Elía | EN VIVO",
-   "publishedAt": "2026-12-21T12:58:15Z",
-   "status": "live",
+   "title": "\"FUE UN AÑO MEDIOCRE\" El LAPIDARIO comentario de BOSSIO sobre la ECONOMÍA de Milei",
+   "publishedAt": "2026-12-21T17:26:12Z",
+   "status": "none",
    "start": "2026-12-21T15:00:00Z",
    "channel": "El Cronista Stream",
    "handle": "@Cronista_ar",
@@ -1136,6 +964,180 @@
    "via": {},
    "people": [],
    "firstSeen": 1797873179850
+  },
+  "iz6HCCimI1s": {
+   "id": "iz6HCCimI1s",
+   "title": "¿QUÉ EMPRESARIOS NECESITA ARGENTINA?",
+   "publishedAt": "2026-12-21T21:07:15Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [
+    "Sin Manual"
+   ],
+   "via": {
+    "Sin Manual": "la descripción"
+   },
+   "people": [],
+   "firstSeen": 1797896113086
+  },
+  "WA2-qMIGFeU": {
+   "id": "WA2-qMIGFeU",
+   "title": "El costo de los préstamos BAJO LA LUPA: cuánto se paga en impuestos en Argentina",
+   "publishedAt": "2026-12-21T21:00:23Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1797896113086
+  },
+  "y12S1N41sGE": {
+   "id": "y12S1N41sGE",
+   "title": "“EL DÓLAR ESTÁ BARATO”: Bossio explica el riesgo que ve para la economía argentina",
+   "publishedAt": "2026-12-21T19:30:20Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1797896113086
+  },
+  "67VkQsYMx1c": {
+   "id": "67VkQsYMx1c",
+   "title": "¿QUÉ DIJO STURZENEGGER DEL PARO DE LA CGT Y ATE?",
+   "publishedAt": "2026-12-21T18:08:18Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1797896113086
+  },
+  "TMBWXfK_9ZI": {
+   "id": "TMBWXfK_9ZI",
+   "title": "\"ESTOY CONVENCIDO QUE MILEI REELIGE\": Federico Sturzenegger en Cuentas Claras",
+   "publishedAt": "2026-12-21T18:04:11Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1797896113086
+  },
+  "Tuk86jpxjqM": {
+   "id": "Tuk86jpxjqM",
+   "title": "¿Qué son la vida y la muerte?",
+   "publishedAt": "2026-12-21T21:00:01Z",
+   "status": "none",
+   "start": null,
+   "channel": "La Fábrica Podcast",
+   "handle": "@LaFabricaDelPodcast",
+   "programs": [
+    "La Fábrica Podcast"
+   ],
+   "via": {},
+   "people": [],
+   "firstSeen": 1797896113086
+  },
+  "2VMbAwEc4vw": {
+   "id": "2VMbAwEc4vw",
+   "title": "¿Cuál es la definición de pasión?",
+   "publishedAt": "2026-12-21T19:00:37Z",
+   "status": "none",
+   "start": null,
+   "channel": "La Fábrica Podcast",
+   "handle": "@LaFabricaDelPodcast",
+   "programs": [
+    "La Fábrica Podcast"
+   ],
+   "via": {},
+   "people": [],
+   "firstSeen": 1797896113086
+  },
+  "B_5R9UHcp9E": {
+   "id": "B_5R9UHcp9E",
+   "title": "De despedido a emprendedor, ¿cómo es el pasaje tras una situación tan difícil?",
+   "publishedAt": "2026-12-21T18:00:00Z",
+   "status": "none",
+   "start": null,
+   "channel": "La Fábrica Podcast",
+   "handle": "@LaFabricaDelPodcast",
+   "programs": [
+    "La Fábrica Podcast"
+   ],
+   "via": {},
+   "people": [],
+   "firstSeen": 1797896113086
+  },
+  "qvXIUNpNq98": {
+   "id": "qvXIUNpNq98",
+   "title": "Visualizar, soñar y ejecutar: cómo lograr lo imposible con Horacio Marín | La Fórmula Podcast",
+   "publishedAt": "2026-12-18T11:00:20Z",
+   "status": "none",
+   "start": null,
+   "channel": "La Fórmula Podcast",
+   "handle": "@laformulapod",
+   "programs": [
+    "La Fórmula Podcast"
+   ],
+   "via": {},
+   "people": [],
+   "firstSeen": 1797896113086
+  },
+  "y9ea2E9L5tg": {
+   "id": "y9ea2E9L5tg",
+   "title": "Victoria Kopelowicz: TE TENÉS QUE SUBIR AL ESCENARIO | La Fórmula Podcast",
+   "publishedAt": "2026-12-11T16:00:12Z",
+   "status": "none",
+   "start": null,
+   "channel": "La Fórmula Podcast",
+   "handle": "@laformulapod",
+   "programs": [
+    "La Fórmula Podcast"
+   ],
+   "via": {},
+   "people": [],
+   "firstSeen": 1797896113086
+  },
+  "dxgRhDEpwks": {
+   "id": "dxgRhDEpwks",
+   "title": "Victoria Kopelowicz: ¿POR QUÉ LOS JÓVENES TIENEN MENOS SEXO? | La Fórmula Podcast",
+   "publishedAt": "2026-12-11T13:13:58Z",
+   "status": "none",
+   "start": null,
+   "channel": "La Fórmula Podcast",
+   "handle": "@laformulapod",
+   "programs": [
+    "La Fórmula Podcast"
+   ],
+   "via": {},
+   "people": [],
+   "firstSeen": 1797896113086
+  },
+  "YR8JMxS-AhY": {
+   "id": "YR8JMxS-AhY",
+   "title": "No existe la hoja en blanco: despertá tu creatividad con Victoria Kopelowicz | La Fórmula Podcast",
+   "publishedAt": "2026-12-11T11:00:31Z",
+   "status": "none",
+   "start": null,
+   "channel": "La Fórmula Podcast",
+   "handle": "@laformulapod",
+   "programs": [
+    "La Fórmula Podcast"
+   ],
+   "via": {},
+   "people": [],
+   "firstSeen": 1797896113086
   }
  },
  "sent": {
@@ -1533,11 +1535,12 @@
   "v67QAERAJZw:new": 1797873179850,
   "iYiqxR9aIWs:new": 1797873179850,
   "lIhxTddLYhc:new": 1797873179850,
-  "DVTGwFxP8QI:new": 1797873179850
+  "DVTGwFxP8QI:new": 1797873179850,
+  "iz6HCCimI1s:new": 1797896113086
  },
  "day": {
   "date": "2026-12-21",
-  "count": 7
+  "count": 8
  },
  "initialized": true,
  "lastDigest": "2026-12-21",
