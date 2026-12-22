@@ -5,19 +5,6 @@
   "@LaFabricaDelPodcast": "UUDFajagyC0Rq7l5mRSdUnIA"
  },
  "items": {
-  "CpPbTXtwGf4": {
-   "id": "CpPbTXtwGf4",
-   "title": "Más reservas y dólares: cómo llega la economía de Milei a las elecciones de 2027",
-   "publishedAt": "2026-12-18T19:00:17Z",
-   "status": "none",
-   "start": null,
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1797620899199
-  },
   "p04T26fUYg0": {
    "id": "p04T26fUYg0",
    "title": "¿ES MOMENTO DE COMPRAR NVIDIA?",
@@ -40,103 +27,6 @@
    "channel": "El Cronista Stream",
    "handle": "@Cronista_ar",
    "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1797633911896
-  },
-  "42OFsh1h8m4": {
-   "id": "42OFsh1h8m4",
-   "title": "A 25 AÑOS DEL CORRALITO: ¿QUIÉNES GANARON Y QUIÉNES PERDIERON?",
-   "publishedAt": "2026-12-18T21:12:01Z",
-   "status": "none",
-   "start": null,
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1797633911896
-  },
-  "PzpBC03Vwzw": {
-   "id": "PzpBC03Vwzw",
-   "title": "MÁS ALLÁ DE LAS PASO: QUÉ CAMBIOS TRAE LA REFORMA ELECTORAL",
-   "publishedAt": "2026-12-18T21:02:59Z",
-   "status": "none",
-   "start": null,
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1797633911896
-  },
-  "gSoGrQ-FRTQ": {
-   "id": "gSoGrQ-FRTQ",
-   "title": "La desigualdad en Argentina: quiénes ganan más y de dónde vienen sus ingresos | Rochi Grimaldi",
-   "publishedAt": "2026-12-18T20:30:10Z",
-   "status": "none",
-   "start": null,
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1797633911896
-  },
-  "CJmbtZOiVwo": {
-   "id": "CJmbtZOiVwo",
-   "title": "¿CÓMO PREPARARSE PARA EL 2027?",
-   "publishedAt": "2026-12-18T20:07:18Z",
-   "status": "none",
-   "start": null,
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1797633911896
-  },
-  "1o0TXnwlxuA": {
-   "id": "1o0TXnwlxuA",
-   "title": "El pescado ¿es un producto caro?",
-   "publishedAt": "2026-12-18T20:00:31Z",
-   "status": "none",
-   "start": null,
-   "channel": "La Fábrica Podcast",
-   "handle": "@LaFabricaDelPodcast",
-   "programs": [
-    "La Fábrica Podcast"
-   ],
-   "via": {},
-   "people": [],
-   "firstSeen": 1797633911896
-  },
-  "WTOiZdqGFlE": {
-   "id": "WTOiZdqGFlE",
-   "title": "#40 - ¿Por qué invertir en los emprendedores argentinos?, Mariano Mayer",
-   "publishedAt": "2026-12-18T23:00:07Z",
-   "status": "none",
-   "start": "2026-12-18T23:00:00Z",
-   "channel": "La Fábrica Podcast",
-   "handle": "@LaFabricaDelPodcast",
-   "programs": [
-    "La Fábrica Podcast"
-   ],
-   "via": {},
-   "people": [],
-   "firstSeen": 1797633911896
-  },
-  "BWhA8xmgf-M": {
-   "id": "BWhA8xmgf-M",
-   "title": "5 expertos en salud: 6 HÁBITOS SIMPLES QUE CAMBIAN TU SALUD | La Fórmula Podcast",
-   "publishedAt": "2026-12-02T23:00:03Z",
-   "status": "none",
-   "start": null,
-   "channel": "La Fórmula Podcast",
-   "handle": "@laformulapod",
-   "programs": [
-    "La Fórmula Podcast"
-   ],
    "via": {},
    "people": [],
    "firstSeen": 1797633911896
@@ -1105,9 +995,9 @@
   },
   "5GNGsZ_5dFE": {
    "id": "5GNGsZ_5dFE",
-   "title": "🔵 EN VIVO | Leandro Canabe, CEO de CAFÉ MARTÍNEZ, en Sello Argento",
+   "title": "CUÁNTO CUESTA ABRIR UN CAFÉ MARTÍNEZ Y EN CUÁNTO TIEMPO SE RECUPERA LA INVERSIÓN | Sello Argento",
    "publishedAt": "2026-12-22T13:10:04Z",
-   "status": "upcoming",
+   "status": "none",
    "start": "2026-12-22T22:00:00Z",
    "channel": "El Cronista Stream",
    "handle": "@Cronista_ar",
@@ -1128,6 +1018,116 @@
    "via": {},
    "people": [],
    "firstSeen": 1797963368908
+  },
+  "cYYE0P0nUmE": {
+   "id": "cYYE0P0nUmE",
+   "title": "🔴 EN VIVO | JAVIER MILEI EN CADENA NACIONAL",
+   "publishedAt": "2026-12-22T22:09:20Z",
+   "status": "live",
+   "start": "2026-12-22T23:30:00Z",
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1797981901368
+  },
+  "koJI5ufcXeg": {
+   "id": "koJI5ufcXeg",
+   "title": "🔴 EN VIVO | NADA PERSONAL con Mariana Brey, Antonio Aracre, Agustín D´Attellis y Mariano Gorodisch",
+   "publishedAt": "2026-12-22T21:56:56Z",
+   "status": "live",
+   "start": "2026-12-22T23:00:00Z",
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1797981901368
+  },
+  "53utjG5Mhf0": {
+   "id": "53utjG5Mhf0",
+   "title": "¿CÓMO ESTÁ EL CONSUMO DE CAFÉ EN ARGENTINA?",
+   "publishedAt": "2026-12-22T22:06:43Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1797981901368
+  },
+  "UWD9WBXrCbY": {
+   "id": "UWD9WBXrCbY",
+   "title": "¿QUÉ FRENA AL EMPLEO ARGENTINO?",
+   "publishedAt": "2026-12-22T20:01:41Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1797981901368
+  },
+  "RVidsUWAGO4": {
+   "id": "RVidsUWAGO4",
+   "title": "La confianza del consumidor repuntó, pero un dato enciende las alarmas para Milei | Damián Di Pace",
+   "publishedAt": "2026-12-22T18:30:04Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1797981901368
+  },
+  "dwhzitqFZpk": {
+   "id": "dwhzitqFZpk",
+   "title": "#57 - Los secretos detrás de la recuperación de los mejores del mundo, Jorge y Franco Bombicino",
+   "publishedAt": "2026-12-22T23:00:09Z",
+   "status": "live",
+   "start": "2026-12-22T23:00:00Z",
+   "channel": "La Fábrica Podcast",
+   "handle": "@LaFabricaDelPodcast",
+   "programs": [
+    "La Fábrica Podcast"
+   ],
+   "via": {},
+   "people": [],
+   "firstSeen": 1797981901368
+  },
+  "nzn0jL3PLVc": {
+   "id": "nzn0jL3PLVc",
+   "title": "Los Bombicino: la historia de los kinesiólogos de River",
+   "publishedAt": "2026-12-22T21:40:09Z",
+   "status": "none",
+   "start": null,
+   "channel": "La Fábrica Podcast",
+   "handle": "@LaFabricaDelPodcast",
+   "programs": [
+    "La Fábrica Podcast"
+   ],
+   "via": {},
+   "people": [],
+   "firstSeen": 1797981901368
+  },
+  "392GfmAC6LM": {
+   "id": "392GfmAC6LM",
+   "title": "#19 - ¿Estamos preparados para el mundo que está construyendo la IA?, Santiago Bilinkis",
+   "publishedAt": "2026-12-22T14:05:39Z",
+   "status": "upcoming",
+   "start": "2026-12-23T01:00:00Z",
+   "channel": "La Fábrica Podcast",
+   "handle": "@LaFabricaDelPodcast",
+   "programs": [
+    "La Fábrica Podcast"
+   ],
+   "via": {},
+   "people": [],
+   "firstSeen": 1797981901368
   }
  },
  "sent": {
@@ -1529,11 +1529,14 @@
   "iz6HCCimI1s:new": 1797896113086,
   "Tuk86jpxjqM:new": 1797939560993,
   "2VMbAwEc4vw:new": 1797939560993,
-  "B_5R9UHcp9E:new": 1797939560993
+  "B_5R9UHcp9E:new": 1797939560993,
+  "dwhzitqFZpk:new": 1797981901368,
+  "nzn0jL3PLVc:new": 1797981901368,
+  "392GfmAC6LM:new": 1797981901368
  },
  "day": {
   "date": "2026-12-22",
-  "count": 3
+  "count": 6
  },
  "initialized": true,
  "lastDigest": "2026-12-22",
