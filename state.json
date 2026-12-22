@@ -788,7 +788,7 @@
    "id": "EY-RSEKxmd0",
    "title": "#51 - Vendió su casa para apostar por el negocio gastronómico de su familia, Ricardo Delfino",
    "publishedAt": "2026-12-21T23:00:11Z",
-   "status": "live",
+   "status": "none",
    "start": "2026-12-21T23:00:00Z",
    "channel": "La Fábrica Podcast",
    "handle": "@LaFabricaDelPodcast",
@@ -871,7 +871,7 @@
   "c6QAmrFRiGw": {
    "id": "c6QAmrFRiGw",
    "title": "EN VIVO | MILEI ENCABEZA LA ENTREGA DE DESPACHOS Y SABLES A LAS FUERZAS ARMADAS",
-   "publishedAt": "2026-12-21T14:40:08Z",
+   "publishedAt": "2026-12-22T03:55:55Z",
    "status": "none",
    "start": "2026-12-21T15:00:00Z",
    "channel": "El Cronista Stream",
@@ -1539,8 +1539,8 @@
   "iz6HCCimI1s:new": 1797896113086
  },
  "day": {
-  "date": "2026-12-21",
-  "count": 8
+  "date": "2026-12-22",
+  "count": 0
  },
  "initialized": true,
  "lastDigest": "2026-12-21",
