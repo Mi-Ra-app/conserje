@@ -5,64 +5,6 @@
   "@LaFabricaDelPodcast": "UUDFajagyC0Rq7l5mRSdUnIA"
  },
  "items": {
-  "p04T26fUYg0": {
-   "id": "p04T26fUYg0",
-   "title": "¿ES MOMENTO DE COMPRAR NVIDIA?",
-   "publishedAt": "2026-12-18T22:05:29Z",
-   "status": "none",
-   "start": null,
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1797633911896
-  },
-  "DJWPoD6NNjs": {
-   "id": "DJWPoD6NNjs",
-   "title": "SATÉLITES EN LA MIRA: EL NUEVO FRENTE DE DISPUTA ENTRE POTENCIAS 🛰️",
-   "publishedAt": "2026-12-18T21:48:04Z",
-   "status": "none",
-   "start": null,
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1797633911896
-  },
-  "Hs_xBJcvYbk": {
-   "id": "Hs_xBJcvYbk",
-   "title": "¿QUIÉN ES RESPONSABLE DE LA DECADENCIA ARGENTINA?",
-   "publishedAt": "2026-12-19T00:04:24Z",
-   "status": "none",
-   "start": null,
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [
-    "Sin Manual"
-   ],
-   "via": {
-    "Sin Manual": "la descripción"
-   },
-   "people": [],
-   "firstSeen": 1797644588515
-  },
-  "3XQ1_VnyyuY": {
-   "id": "3XQ1_VnyyuY",
-   "title": "Todos tenemos un narcisista adentro: cómo cuidar tu autoestima con Luis Gratch | La Fórmula Podcast",
-   "publishedAt": "2026-12-16T11:00:09Z",
-   "status": "none",
-   "start": null,
-   "channel": "La Fórmula Podcast",
-   "handle": "@laformulapod",
-   "programs": [
-    "La Fórmula Podcast"
-   ],
-   "via": {},
-   "people": [],
-   "firstSeen": 1797663554783
-  },
   "a8Dt7fpCTXs": {
    "id": "a8Dt7fpCTXs",
    "title": "¿A QUIÉNES BENEFICIA EL RIGI?",
@@ -1022,8 +964,8 @@
   "cYYE0P0nUmE": {
    "id": "cYYE0P0nUmE",
    "title": "🔴 EN VIVO | JAVIER MILEI EN CADENA NACIONAL",
-   "publishedAt": "2026-12-22T22:09:20Z",
-   "status": "live",
+   "publishedAt": "2026-12-22T23:50:18Z",
+   "status": "none",
    "start": "2026-12-22T23:30:00Z",
    "channel": "El Cronista Stream",
    "handle": "@Cronista_ar",
@@ -1034,9 +976,9 @@
   },
   "koJI5ufcXeg": {
    "id": "koJI5ufcXeg",
-   "title": "🔴 EN VIVO | NADA PERSONAL con Mariana Brey, Antonio Aracre, Agustín D´Attellis y Mariano Gorodisch",
-   "publishedAt": "2026-12-22T21:56:56Z",
-   "status": "live",
+   "title": "\"EL 95% DEL TRABAJO DEL MUNDO LO DAN LAS PYMES\": Esteban Wolf en Nada Personal",
+   "publishedAt": "2026-12-23T01:18:37Z",
+   "status": "none",
    "start": "2026-12-22T23:00:00Z",
    "channel": "El Cronista Stream",
    "handle": "@Cronista_ar",
@@ -1088,7 +1030,7 @@
    "id": "dwhzitqFZpk",
    "title": "#57 - Los secretos detrás de la recuperación de los mejores del mundo, Jorge y Franco Bombicino",
    "publishedAt": "2026-12-22T23:00:09Z",
-   "status": "live",
+   "status": "none",
    "start": "2026-12-22T23:00:00Z",
    "channel": "La Fábrica Podcast",
    "handle": "@LaFabricaDelPodcast",
@@ -1117,8 +1059,8 @@
   "392GfmAC6LM": {
    "id": "392GfmAC6LM",
    "title": "#19 - ¿Estamos preparados para el mundo que está construyendo la IA?, Santiago Bilinkis",
-   "publishedAt": "2026-12-22T14:05:39Z",
-   "status": "upcoming",
+   "publishedAt": "2026-12-23T01:00:09Z",
+   "status": "none",
    "start": "2026-12-23T01:00:00Z",
    "channel": "La Fábrica Podcast",
    "handle": "@LaFabricaDelPodcast",
@@ -1128,6 +1070,60 @@
    "via": {},
    "people": [],
    "firstSeen": 1797981901368
+  },
+  "_Yfq-nTBhKY": {
+   "id": "_Yfq-nTBhKY",
+   "title": "AGUSTÍN ETCHEBARNE EXPLICÓ CÓMO ESTÁ LA ARGENTINA DE MILEI FRENTE AL MUNDO: \"ESTAMOS MUY BIEN\"",
+   "publishedAt": "2026-12-23T01:30:25Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1797996495527
+  },
+  "T7L40I-b_gY": {
+   "id": "T7L40I-b_gY",
+   "title": "MILEI EN CADENA NACIONAL: \"EL 2027 DEBERÍA SER UN AÑO DE CRECIMIENTO\" | REACCIÓN EN NADA PERSONAL",
+   "publishedAt": "2026-12-23T00:37:33Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1797996495527
+  },
+  "_a1oF3TVWoo": {
+   "id": "_a1oF3TVWoo",
+   "title": "EL GESTO DE MILEI A LOS DIPUTADOS OPOSITORES EN EL CONGRESO",
+   "publishedAt": "2026-12-22T23:28:04Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1797996495527
+  },
+  "BWhA8xmgf-M": {
+   "id": "BWhA8xmgf-M",
+   "title": "5 expertos en salud: 6 HÁBITOS SIMPLES QUE CAMBIAN TU SALUD | La Fórmula Podcast",
+   "publishedAt": "2026-12-02T23:00:03Z",
+   "status": "none",
+   "start": null,
+   "channel": "La Fórmula Podcast",
+   "handle": "@laformulapod",
+   "programs": [
+    "La Fórmula Podcast"
+   ],
+   "via": {},
+   "people": [],
+   "firstSeen": 1797996495527
   }
  },
  "sent": {
@@ -1535,8 +1531,8 @@
   "392GfmAC6LM:new": 1797981901368
  },
  "day": {
-  "date": "2026-12-22",
-  "count": 6
+  "date": "2026-12-23",
+  "count": 0
  },
  "initialized": true,
  "lastDigest": "2026-12-22",
