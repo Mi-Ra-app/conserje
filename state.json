@@ -5,19 +5,6 @@
   "@LaFabricaDelPodcast": "UUDFajagyC0Rq7l5mRSdUnIA"
  },
  "items": {
-  "a8Dt7fpCTXs": {
-   "id": "a8Dt7fpCTXs",
-   "title": "¿A QUIÉNES BENEFICIA EL RIGI?",
-   "publishedAt": "2026-12-19T12:31:46Z",
-   "status": "none",
-   "start": null,
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1797685220357
-  },
   "acvgRNPL2Qo": {
    "id": "acvgRNPL2Qo",
    "title": "Cómo hacer rendir el AGUINALDO en diciembre de 2026 | Elena Financiera",
@@ -53,81 +40,6 @@
    "channel": "El Cronista Stream",
    "handle": "@Cronista_ar",
    "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1797701436234
-  },
-  "N9FDl171keo": {
-   "id": "N9FDl171keo",
-   "title": "Un error del equipo le hizo perder la carrera",
-   "publishedAt": "2026-12-19T15:00:28Z",
-   "status": "none",
-   "start": null,
-   "channel": "La Fábrica Podcast",
-   "handle": "@LaFabricaDelPodcast",
-   "programs": [
-    "La Fábrica Podcast"
-   ],
-   "via": {},
-   "people": [],
-   "firstSeen": 1797701436234
-  },
-  "VB5ZQbv34ZY": {
-   "id": "VB5ZQbv34ZY",
-   "title": "La irrupción de la IA en los reclutamientos",
-   "publishedAt": "2026-12-19T14:00:27Z",
-   "status": "none",
-   "start": null,
-   "channel": "La Fábrica Podcast",
-   "handle": "@LaFabricaDelPodcast",
-   "programs": [
-    "La Fábrica Podcast"
-   ],
-   "via": {},
-   "people": [],
-   "firstSeen": 1797701436234
-  },
-  "MQXXcd1G0ZY": {
-   "id": "MQXXcd1G0ZY",
-   "title": "Los payasos del Garrahan",
-   "publishedAt": "2026-12-19T14:00:24Z",
-   "status": "none",
-   "start": null,
-   "channel": "La Fábrica Podcast",
-   "handle": "@LaFabricaDelPodcast",
-   "programs": [
-    "La Fábrica Podcast"
-   ],
-   "via": {},
-   "people": [],
-   "firstSeen": 1797701436234
-  },
-  "TjuznVFAmkc": {
-   "id": "TjuznVFAmkc",
-   "title": "Luis Gratch: ¿POR QUÉ NUNCA NOS SENTIMOS DEL TODO SATISFECHOS? | La Fórmula Podcast",
-   "publishedAt": "2026-12-16T19:00:06Z",
-   "status": "none",
-   "start": null,
-   "channel": "La Fórmula Podcast",
-   "handle": "@laformulapod",
-   "programs": [
-    "La Fórmula Podcast"
-   ],
-   "via": {},
-   "people": [],
-   "firstSeen": 1797701436234
-  },
-  "yxNu9pmCX1I": {
-   "id": "yxNu9pmCX1I",
-   "title": "Luis Gratch: TODOS NECESITAMOS UN BUFÓN DEL REY | La Fórmula Podcast",
-   "publishedAt": "2026-12-16T16:00:01Z",
-   "status": "none",
-   "start": null,
-   "channel": "La Fórmula Podcast",
-   "handle": "@laformulapod",
-   "programs": [
-    "La Fórmula Podcast"
-   ],
    "via": {},
    "people": [],
    "firstSeen": 1797701436234
@@ -1124,6 +1036,90 @@
    "via": {},
    "people": [],
    "firstSeen": 1798022503929
+  },
+  "sfSgGDNcFOU": {
+   "id": "sfSgGDNcFOU",
+   "title": "¿DÓNDE CONVIENE VACACIONAR EN ENERO?",
+   "publishedAt": "2026-12-23T17:11:18Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1798047345434
+  },
+  "xoMevlgAVkI": {
+   "id": "xoMevlgAVkI",
+   "title": "Esteban Wolf señala el cambio que falta para aliviar a las empresas | Nada Personal",
+   "publishedAt": "2026-12-23T15:30:48Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1798047345434
+  },
+  "HBwrX-TVDBc": {
+   "id": "HBwrX-TVDBc",
+   "title": "¿PAPÁ NOEL TRANSFORMÓ MONTE CASTRO?",
+   "publishedAt": "2026-12-23T14:04:48Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1798047345434
+  },
+  "U-U_7EtaO9c": {
+   "id": "U-U_7EtaO9c",
+   "title": "Fredi Vivas: ¿CUALQUIERA PUEDE HACER CUALQUIER COSA CON IA? | La Fórmula Podcast",
+   "publishedAt": "2026-12-23T16:22:30Z",
+   "status": "none",
+   "start": null,
+   "channel": "La Fórmula Podcast",
+   "handle": "@laformulapod",
+   "programs": [
+    "La Fórmula Podcast"
+   ],
+   "via": {},
+   "people": [],
+   "firstSeen": 1798047345434
+  },
+  "waOeW0XaPYk": {
+   "id": "waOeW0XaPYk",
+   "title": "Todos usan IA, pocos la entienden: cómo sacarle ventaja con Fredi Vivas | La Fórmula Podcast",
+   "publishedAt": "2026-12-23T11:00:13Z",
+   "status": "none",
+   "start": null,
+   "channel": "La Fórmula Podcast",
+   "handle": "@laformulapod",
+   "programs": [
+    "La Fórmula Podcast"
+   ],
+   "via": {},
+   "people": [],
+   "firstSeen": 1798047345434
+  },
+  "uujGdLaJ-6w": {
+   "id": "uujGdLaJ-6w",
+   "title": "Luis Gratch: EL ÚNICO SENTIDO DE LA VIDA ES EL QUE VOS LE DAS | La Fórmula Podcast",
+   "publishedAt": "2026-12-16T14:59:17Z",
+   "status": "none",
+   "start": null,
+   "channel": "La Fórmula Podcast",
+   "handle": "@laformulapod",
+   "programs": [
+    "La Fórmula Podcast"
+   ],
+   "via": {},
+   "people": [],
+   "firstSeen": 1798047345434
   }
  },
  "sent": {
@@ -1535,8 +1531,8 @@
   "count": 0
  },
  "initialized": true,
- "lastDigest": "2026-12-22",
- "lastDigestAt": 1797963368908,
+ "lastDigest": "2026-12-23",
+ "lastDigestAt": 1798047345434,
  "known": {
   "@Cronista_ar": true,
   "@laformulapod": true,
