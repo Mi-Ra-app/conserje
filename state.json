@@ -5,62 +5,6 @@
   "@LaFabricaDelPodcast": "UUDFajagyC0Rq7l5mRSdUnIA"
  },
  "items": {
-  "vBqcxh5l58A": {
-   "id": "vBqcxh5l58A",
-   "title": "AGUSTÍN LAJE ADVIERTE SOBRE EL PAPEL DE LULA EN LAS ELECCIONES ARGENTINAS",
-   "publishedAt": "2026-12-20T16:00:13Z",
-   "status": "none",
-   "start": null,
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1797793150481
-  },
-  "nm1h5WaOxEU": {
-   "id": "nm1h5WaOxEU",
-   "title": "\"SE ABRIÓ LA IMPORTACIÓN Y NO SABEN IMPORTAR\"",
-   "publishedAt": "2026-12-20T15:32:08Z",
-   "status": "none",
-   "start": null,
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1797793150481
-  },
-  "byMbzJxKJHg": {
-   "id": "byMbzJxKJHg",
-   "title": "El problema de los barchos chinos en el mar argentino",
-   "publishedAt": "2026-12-20T15:00:35Z",
-   "status": "none",
-   "start": null,
-   "channel": "La Fábrica Podcast",
-   "handle": "@LaFabricaDelPodcast",
-   "programs": [
-    "La Fábrica Podcast"
-   ],
-   "via": {},
-   "people": [],
-   "firstSeen": 1797793150481
-  },
-  "L_uEqXmCshs": {
-   "id": "L_uEqXmCshs",
-   "title": "#132 - El unicornio argentino que acordó con OpenAI para comercializar ChatGPT, Gastón Taratuta",
-   "publishedAt": "2026-12-20T23:00:09Z",
-   "status": "none",
-   "start": "2026-12-20T23:00:00Z",
-   "channel": "La Fábrica Podcast",
-   "handle": "@LaFabricaDelPodcast",
-   "programs": [
-    "La Fábrica Podcast"
-   ],
-   "via": {},
-   "people": [],
-   "firstSeen": 1797793150481
-  },
   "e8-s1TqfkCo": {
    "id": "e8-s1TqfkCo",
    "title": "Micron tuvo un balance récord, pero el mercado ya teme lo que viene en 2028",
@@ -1059,8 +1003,8 @@
   "Za-QrnihwZI": {
    "id": "Za-QrnihwZI",
    "title": "#14 - ¿Cuánto de nuestra vida está determinado por nuestra genética?, Jorge Dotto",
-   "publishedAt": "2026-12-23T13:44:48Z",
-   "status": "upcoming",
+   "publishedAt": "2026-12-24T01:00:07Z",
+   "status": "none",
    "start": "2026-12-24T01:00:00Z",
    "channel": "La Fábrica Podcast",
    "handle": "@LaFabricaDelPodcast",
@@ -1074,8 +1018,8 @@
   "di628MH0KGQ": {
    "id": "di628MH0KGQ",
    "title": "#76 - De vender ocho camisas en un año a desarrollar 60.000M2, Gastón y Jony Akkauy",
-   "publishedAt": "2026-12-23T02:36:07Z",
-   "status": "upcoming",
+   "publishedAt": "2026-12-23T23:00:08Z",
+   "status": "none",
    "start": "2026-12-23T23:00:00Z",
    "channel": "La Fábrica Podcast",
    "handle": "@LaFabricaDelPodcast",
@@ -1130,6 +1074,60 @@
    "via": {},
    "people": [],
    "firstSeen": 1798063950313
+  },
+  "Qy8zb2O5Pqw": {
+   "id": "Qy8zb2O5Pqw",
+   "title": "CÓMO PREPARARTE PARA NEGOCIAR TU SALARIO 💸",
+   "publishedAt": "2026-12-23T23:30:25Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1798079918930
+  },
+  "PyppkXfU1Uw": {
+   "id": "PyppkXfU1Uw",
+   "title": "¿EL DATO DEL AÑO? ARGENTINA Y UNA NUEVA ENTRADA DE DÓLARES | Julián Yosovitch",
+   "publishedAt": "2026-12-23T23:00:39Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1798079918930
+  },
+  "smLbBPi2fso": {
+   "id": "smLbBPi2fso",
+   "title": "¿QUIÉNES PAGAN LOS IMPUESTOS?",
+   "publishedAt": "2026-12-23T22:32:23Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1798079918930
+  },
+  "omlLy2j04pc": {
+   "id": "omlLy2j04pc",
+   "title": "Fredi Vivas: SOLO LOS EXPERTOS VAN A SOBREVIVIR A LA IA | La Fórmula Podcast",
+   "publishedAt": "2026-12-23T23:00:06Z",
+   "status": "none",
+   "start": null,
+   "channel": "La Fórmula Podcast",
+   "handle": "@laformulapod",
+   "programs": [
+    "La Fórmula Podcast"
+   ],
+   "via": {},
+   "people": [],
+   "firstSeen": 1798079918930
   }
  },
  "sent": {
