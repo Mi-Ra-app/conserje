@@ -106,51 +106,6 @@
    "people": [],
    "firstSeen": 1797804732083
   },
-  "M4D8J6InBOw": {
-   "id": "M4D8J6InBOw",
-   "title": "Eial Moldavsky: CÓMO PERDONARTE LO QUE HICISTE MAL | La Fórmula Podcast",
-   "publishedAt": "2026-12-09T19:00:12Z",
-   "status": "none",
-   "start": null,
-   "channel": "La Fórmula Podcast",
-   "handle": "@laformulapod",
-   "programs": [
-    "La Fórmula Podcast"
-   ],
-   "via": {},
-   "people": [],
-   "firstSeen": 1797804732083
-  },
-  "d2lakW-lWu0": {
-   "id": "d2lakW-lWu0",
-   "title": "Eial Moldavsky: ¿Y SI UN DÍA NADIE TE EXTRAÑA? | La Fórmula Podcast",
-   "publishedAt": "2026-12-09T16:00:09Z",
-   "status": "none",
-   "start": null,
-   "channel": "La Fórmula Podcast",
-   "handle": "@laformulapod",
-   "programs": [
-    "La Fórmula Podcast"
-   ],
-   "via": {},
-   "people": [],
-   "firstSeen": 1797804732083
-  },
-  "k4UqqjcewLw": {
-   "id": "k4UqqjcewLw",
-   "title": "\"Que la vida valga la pena\": filosofía para vivir mejor con Eial Moldavsky | La Fórmula Podcast",
-   "publishedAt": "2026-12-09T11:00:13Z",
-   "status": "none",
-   "start": null,
-   "channel": "La Fórmula Podcast",
-   "handle": "@laformulapod",
-   "programs": [
-    "La Fórmula Podcast"
-   ],
-   "via": {},
-   "people": [],
-   "firstSeen": 1797804732083
-  },
   "bjqA9ZkeCuo": {
    "id": "bjqA9ZkeCuo",
    "title": "China en el nuevo orden mundial",
@@ -1128,6 +1083,45 @@
    "via": {},
    "people": [],
    "firstSeen": 1798079918930
+  },
+  "krUDM3LGIlo": {
+   "id": "krUDM3LGIlo",
+   "title": "El peligroso camino de las potencias: ¿Qué significa para la Argentina?",
+   "publishedAt": "2026-12-24T16:00:35Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1798130494442
+  },
+  "A8D3XBUEHc8": {
+   "id": "A8D3XBUEHc8",
+   "title": "¿QUÉ PASA CON EL RIGI?",
+   "publishedAt": "2026-12-24T15:33:57Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1798130494442
+  },
+  "EYkpms94ofs": {
+   "id": "EYkpms94ofs",
+   "title": "Horacio Marín cuenta por qué YPF dejó el petróleo convencional y qué viene ahora",
+   "publishedAt": "2026-12-24T13:00:09Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1798130494442
   }
  },
  "sent": {
@@ -1541,8 +1535,8 @@
   "count": 0
  },
  "initialized": true,
- "lastDigest": "2026-12-23",
- "lastDigestAt": 1798047345434,
+ "lastDigest": "2026-12-24",
+ "lastDigestAt": 1798130494442,
  "known": {
   "@Cronista_ar": true,
   "@laformulapod": true,
