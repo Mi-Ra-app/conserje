@@ -5,36 +5,6 @@
   "@LaFabricaDelPodcast": "UUDFajagyC0Rq7l5mRSdUnIA"
  },
  "items": {
-  "v67QAERAJZw": {
-   "id": "v67QAERAJZw",
-   "title": "Cómo ser un MEJOR EMPRESARIO: la importancia de invertir en vos | Sin Manual con Jonatan Loidi",
-   "publishedAt": "2026-12-21T18:33:40Z",
-   "status": "none",
-   "start": "2026-12-21T17:00:00Z",
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [
-    "Sin Manual"
-   ],
-   "via": {
-    "Sin Manual": "el título"
-   },
-   "people": [],
-   "firstSeen": 1797873179850
-  },
-  "VgH_EZrP6Sg": {
-   "id": "VgH_EZrP6Sg",
-   "title": "\"FUE UN AÑO MEDIOCRE\" El LAPIDARIO comentario de BOSSIO sobre la ECONOMÍA de Milei",
-   "publishedAt": "2026-12-21T17:26:12Z",
-   "status": "none",
-   "start": "2026-12-21T15:00:00Z",
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1797873179850
-  },
   "iz6HCCimI1s": {
    "id": "iz6HCCimI1s",
    "title": "¿QUÉ EMPRESARIOS NECESITA ARGENTINA?",
@@ -168,36 +138,6 @@
    "id": "y9ea2E9L5tg",
    "title": "Victoria Kopelowicz: TE TENÉS QUE SUBIR AL ESCENARIO | La Fórmula Podcast",
    "publishedAt": "2026-12-11T16:00:12Z",
-   "status": "none",
-   "start": null,
-   "channel": "La Fórmula Podcast",
-   "handle": "@laformulapod",
-   "programs": [
-    "La Fórmula Podcast"
-   ],
-   "via": {},
-   "people": [],
-   "firstSeen": 1797896113086
-  },
-  "dxgRhDEpwks": {
-   "id": "dxgRhDEpwks",
-   "title": "Victoria Kopelowicz: ¿POR QUÉ LOS JÓVENES TIENEN MENOS SEXO? | La Fórmula Podcast",
-   "publishedAt": "2026-12-11T13:13:58Z",
-   "status": "none",
-   "start": null,
-   "channel": "La Fórmula Podcast",
-   "handle": "@laformulapod",
-   "programs": [
-    "La Fórmula Podcast"
-   ],
-   "via": {},
-   "people": [],
-   "firstSeen": 1797896113086
-  },
-  "YR8JMxS-AhY": {
-   "id": "YR8JMxS-AhY",
-   "title": "No existe la hoja en blanco: despertá tu creatividad con Victoria Kopelowicz | La Fórmula Podcast",
-   "publishedAt": "2026-12-11T11:00:31Z",
    "status": "none",
    "start": null,
    "channel": "La Fórmula Podcast",
@@ -1140,6 +1080,62 @@
    "via": {},
    "people": [],
    "firstSeen": 1798163354206
+  },
+  "UJH_sw4mbpM": {
+   "id": "UJH_sw4mbpM",
+   "title": "¿QUÉ PLANEA CAFÉ MARTÍNEZ EN VACA MUERTA?",
+   "publishedAt": "2026-12-25T15:34:19Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1798214060778
+  },
+  "DSOnt4iqq3M": {
+   "id": "DSOnt4iqq3M",
+   "title": "La ambición de LULA en el MERCOSUR y el desafío que plantea para la Argentina de MILEI",
+   "publishedAt": "2026-12-25T15:21:22Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1798214060778
+  },
+  "Pww1CXKEjwQ": {
+   "id": "Pww1CXKEjwQ",
+   "title": "Así se fabrica una camioneta: recorremos la fábrica de Renault en Santa Isabel con su CEO",
+   "publishedAt": "2026-12-25T15:20:22Z",
+   "status": "upcoming",
+   "start": "2026-12-25T20:00:00Z",
+   "channel": "La Fábrica Podcast",
+   "handle": "@LaFabricaDelPodcast",
+   "programs": [
+    "La Fábrica Podcast"
+   ],
+   "via": {},
+   "people": [],
+   "firstSeen": 1798214060778
+  },
+  "UY1-7jjy3xY": {
+   "id": "UY1-7jjy3xY",
+   "title": "Riquelme llamó al Kenesiólogo de River",
+   "publishedAt": "2026-12-25T15:00:13Z",
+   "status": "none",
+   "start": null,
+   "channel": "La Fábrica Podcast",
+   "handle": "@LaFabricaDelPodcast",
+   "programs": [
+    "La Fábrica Podcast"
+   ],
+   "via": {},
+   "people": [],
+   "firstSeen": 1798214060778
   }
  },
  "sent": {
@@ -1554,15 +1550,23 @@
   "vv5zXElUIXY:new": 1798148012903,
   "qcqzEO4aHyw:new": 1798148012903,
   "PIPmFPpfMc0:new": 1798148012903,
-  "up244HmY1Aw:new": 1798148012903
+  "up244HmY1Aw:new": 1798148012903,
+  "qxNwK3RnATg:new": 1798214060778,
+  "4uccx0Wx8kc:new": 1798214060778,
+  "3prQl6lWHnA:new": 1798214060778,
+  "EtAV8ZZC-ZY:new": 1798214060778,
+  "qAhX6I0jZUc:new": 1798214060778,
+  "FSr9eh7QkrU:new": 1798214060778,
+  "HFxT12iyf-w:new": 1798214060778,
+  "Pww1CXKEjwQ:new": 1798214060778
  },
  "day": {
   "date": "2026-12-25",
-  "count": 0
+  "count": 8
  },
  "initialized": true,
- "lastDigest": "2026-12-24",
- "lastDigestAt": 1798130494442,
+ "lastDigest": "2026-12-25",
+ "lastDigestAt": 1798214060778,
  "known": {
   "@Cronista_ar": true,
   "@laformulapod": true,
