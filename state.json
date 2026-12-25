@@ -61,94 +61,6 @@
    "people": [],
    "firstSeen": 1797896113086
   },
-  "TMBWXfK_9ZI": {
-   "id": "TMBWXfK_9ZI",
-   "title": "\"ESTOY CONVENCIDO QUE MILEI REELIGE\": Federico Sturzenegger en Cuentas Claras",
-   "publishedAt": "2026-12-21T18:04:11Z",
-   "status": "none",
-   "start": null,
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1797896113086
-  },
-  "Tuk86jpxjqM": {
-   "id": "Tuk86jpxjqM",
-   "title": "¿Qué son la vida y la muerte?",
-   "publishedAt": "2026-12-21T21:00:01Z",
-   "status": "none",
-   "start": null,
-   "channel": "La Fábrica Podcast",
-   "handle": "@LaFabricaDelPodcast",
-   "programs": [
-    "La Fábrica Podcast"
-   ],
-   "via": {},
-   "people": [],
-   "firstSeen": 1797896113086
-  },
-  "2VMbAwEc4vw": {
-   "id": "2VMbAwEc4vw",
-   "title": "¿Cuál es la definición de pasión?",
-   "publishedAt": "2026-12-21T19:00:37Z",
-   "status": "none",
-   "start": null,
-   "channel": "La Fábrica Podcast",
-   "handle": "@LaFabricaDelPodcast",
-   "programs": [
-    "La Fábrica Podcast"
-   ],
-   "via": {},
-   "people": [],
-   "firstSeen": 1797896113086
-  },
-  "B_5R9UHcp9E": {
-   "id": "B_5R9UHcp9E",
-   "title": "De despedido a emprendedor, ¿cómo es el pasaje tras una situación tan difícil?",
-   "publishedAt": "2026-12-21T18:00:00Z",
-   "status": "none",
-   "start": null,
-   "channel": "La Fábrica Podcast",
-   "handle": "@LaFabricaDelPodcast",
-   "programs": [
-    "La Fábrica Podcast"
-   ],
-   "via": {},
-   "people": [],
-   "firstSeen": 1797896113086
-  },
-  "qvXIUNpNq98": {
-   "id": "qvXIUNpNq98",
-   "title": "Visualizar, soñar y ejecutar: cómo lograr lo imposible con Horacio Marín | La Fórmula Podcast",
-   "publishedAt": "2026-12-18T11:00:20Z",
-   "status": "none",
-   "start": null,
-   "channel": "La Fórmula Podcast",
-   "handle": "@laformulapod",
-   "programs": [
-    "La Fórmula Podcast"
-   ],
-   "via": {},
-   "people": [],
-   "firstSeen": 1797896113086
-  },
-  "y9ea2E9L5tg": {
-   "id": "y9ea2E9L5tg",
-   "title": "Victoria Kopelowicz: TE TENÉS QUE SUBIR AL ESCENARIO | La Fórmula Podcast",
-   "publishedAt": "2026-12-11T16:00:12Z",
-   "status": "none",
-   "start": null,
-   "channel": "La Fórmula Podcast",
-   "handle": "@laformulapod",
-   "programs": [
-    "La Fórmula Podcast"
-   ],
-   "via": {},
-   "people": [],
-   "firstSeen": 1797896113086
-  },
   "0IVubbUMs-w": {
    "id": "0IVubbUMs-w",
    "title": "“NO VA A HABER SALTO CAMBIARIO”: RAPPALLINI REVELÓ QUE HABLÓ CON CAPUTO SOBRE EL DÓLAR",
@@ -1110,8 +1022,8 @@
   "Pww1CXKEjwQ": {
    "id": "Pww1CXKEjwQ",
    "title": "Así se fabrica una camioneta: recorremos la fábrica de Renault en Santa Isabel con su CEO",
-   "publishedAt": "2026-12-25T15:20:22Z",
-   "status": "upcoming",
+   "publishedAt": "2026-12-25T20:00:10Z",
+   "status": "none",
    "start": "2026-12-25T20:00:00Z",
    "channel": "La Fábrica Podcast",
    "handle": "@LaFabricaDelPodcast",
@@ -1136,6 +1048,90 @@
    "via": {},
    "people": [],
    "firstSeen": 1798214060778
+  },
+  "CwDAIhn_hpk": {
+   "id": "CwDAIhn_hpk",
+   "title": "¿CÓMO HACER PLATA EMPRENDIENDO?",
+   "publishedAt": "2026-12-25T19:07:24Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1798232562715
+  },
+  "Y9R-SWTK1EY": {
+   "id": "Y9R-SWTK1EY",
+   "title": "Los debates ECONÓMICOS que pueden marcar el 2027 en Argentina | Rochi Grimaldi",
+   "publishedAt": "2026-12-25T19:00:25Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1798232562715
+  },
+  "HPYVMw2gWFs": {
+   "id": "HPYVMw2gWFs",
+   "title": "INFLACIÓN, ARANCELES Y POLÍTICA EXTERIOR: LOS DESAFÍOS DE TRUMP PARA 2027 🇺🇸",
+   "publishedAt": "2026-12-25T18:00:08Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1798232562715
+  },
+  "r8lj6aX1wls": {
+   "id": "r8lj6aX1wls",
+   "title": "Se endeudó y compró un banco",
+   "publishedAt": "2026-12-25T19:00:07Z",
+   "status": "none",
+   "start": null,
+   "channel": "La Fábrica Podcast",
+   "handle": "@LaFabricaDelPodcast",
+   "programs": [
+    "La Fábrica Podcast"
+   ],
+   "via": {},
+   "people": [],
+   "firstSeen": 1798232562715
+  },
+  "dxgRhDEpwks": {
+   "id": "dxgRhDEpwks",
+   "title": "Victoria Kopelowicz: ¿POR QUÉ LOS JÓVENES TIENEN MENOS SEXO? | La Fórmula Podcast",
+   "publishedAt": "2026-12-11T13:13:58Z",
+   "status": "none",
+   "start": null,
+   "channel": "La Fórmula Podcast",
+   "handle": "@laformulapod",
+   "programs": [
+    "La Fórmula Podcast"
+   ],
+   "via": {},
+   "people": [],
+   "firstSeen": 1798232562715
+  },
+  "YR8JMxS-AhY": {
+   "id": "YR8JMxS-AhY",
+   "title": "No existe la hoja en blanco: despertá tu creatividad con Victoria Kopelowicz | La Fórmula Podcast",
+   "publishedAt": "2026-12-11T11:00:31Z",
+   "status": "none",
+   "start": null,
+   "channel": "La Fórmula Podcast",
+   "handle": "@laformulapod",
+   "programs": [
+    "La Fórmula Podcast"
+   ],
+   "via": {},
+   "people": [],
+   "firstSeen": 1798232562715
   }
  },
  "sent": {
