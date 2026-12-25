@@ -35,58 +35,6 @@
    "people": [],
    "firstSeen": 1797873179850
   },
-  "plukzh2DBko": {
-   "id": "plukzh2DBko",
-   "title": "La Argentina de Milei tiene un negocio que atrae inversores de todo el mundo | Ricardo Cavanagh",
-   "publishedAt": "2026-12-21T17:00:28Z",
-   "status": "none",
-   "start": null,
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1797873179850
-  },
-  "q7c9N8Y0dVo": {
-   "id": "q7c9N8Y0dVo",
-   "title": "SWAP CHINA-ARGENTINA: EL BCRA FORTALECE SU LIQUIDEZ Y MILEI Y CAPUTO FESTEJAN | Pulso Financiero",
-   "publishedAt": "2026-12-21T16:35:17Z",
-   "status": "none",
-   "start": "2026-12-21T14:00:00Z",
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1797873179850
-  },
-  "3-yj4f1gAZw": {
-   "id": "3-yj4f1gAZw",
-   "title": "¿QUÉ ACCIONES ARGENTINAS COMPRAR?",
-   "publishedAt": "2026-12-21T15:51:51Z",
-   "status": "none",
-   "start": null,
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1797873179850
-  },
-  "c6QAmrFRiGw": {
-   "id": "c6QAmrFRiGw",
-   "title": "EN VIVO | MILEI ENCABEZA LA ENTREGA DE DESPACHOS Y SABLES A LAS FUERZAS ARMADAS",
-   "publishedAt": "2026-12-22T03:55:55Z",
-   "status": "none",
-   "start": "2026-12-21T15:00:00Z",
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1797873179850
-  },
   "iz6HCCimI1s": {
    "id": "iz6HCCimI1s",
    "title": "¿QUÉ EMPRESARIOS NECESITA ARGENTINA?",
@@ -1134,6 +1082,64 @@
     }
    ],
    "firstSeen": 1798148012903
+  },
+  "y5m5KxjBuL8": {
+   "id": "y5m5KxjBuL8",
+   "title": "¿CÓMO TERMINA EL AÑO ECONÓMICO?",
+   "publishedAt": "2026-12-24T23:05:10Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1798163354206
+  },
+  "XTPNO-DnZwA": {
+   "id": "XTPNO-DnZwA",
+   "title": "Luis Gratch: EL PACTO QUE MEJORA CUALQUIER RELACIÓN | La Fórmula Podcast",
+   "publishedAt": "2026-12-16T21:00:35Z",
+   "status": "none",
+   "start": null,
+   "channel": "La Fórmula Podcast",
+   "handle": "@laformulapod",
+   "programs": [
+    "La Fórmula Podcast"
+   ],
+   "via": {},
+   "people": [],
+   "firstSeen": 1798163354206
+  },
+  "yF1KsFh2JMw": {
+   "id": "yF1KsFh2JMw",
+   "title": "Eial Moldavsky: ¿POR QUÉ NOS CUESTA TANTO ELEGIR A ALGUIEN? | La Fórmula Podcast",
+   "publishedAt": "2026-12-09T23:00:17Z",
+   "status": "none",
+   "start": null,
+   "channel": "La Fórmula Podcast",
+   "handle": "@laformulapod",
+   "programs": [
+    "La Fórmula Podcast"
+   ],
+   "via": {},
+   "people": [],
+   "firstSeen": 1798163354206
+  },
+  "oAXUIRHZ0jQ": {
+   "id": "oAXUIRHZ0jQ",
+   "title": "Eial Moldavsky: ¿DEJAR ALGO QUE EMPEZASTE ES FRACASAR? | La Fórmula Podcast",
+   "publishedAt": "2026-12-09T21:00:26Z",
+   "status": "none",
+   "start": null,
+   "channel": "La Fórmula Podcast",
+   "handle": "@laformulapod",
+   "programs": [
+    "La Fórmula Podcast"
+   ],
+   "via": {},
+   "people": [],
+   "firstSeen": 1798163354206
   }
  },
  "sent": {
