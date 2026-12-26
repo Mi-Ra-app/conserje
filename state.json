@@ -5,62 +5,6 @@
   "@LaFabricaDelPodcast": "UUDFajagyC0Rq7l5mRSdUnIA"
  },
  "items": {
-  "iz6HCCimI1s": {
-   "id": "iz6HCCimI1s",
-   "title": "¿QUÉ EMPRESARIOS NECESITA ARGENTINA?",
-   "publishedAt": "2026-12-21T21:07:15Z",
-   "status": "none",
-   "start": null,
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [
-    "Sin Manual"
-   ],
-   "via": {
-    "Sin Manual": "la descripción"
-   },
-   "people": [],
-   "firstSeen": 1797896113086
-  },
-  "WA2-qMIGFeU": {
-   "id": "WA2-qMIGFeU",
-   "title": "El costo de los préstamos BAJO LA LUPA: cuánto se paga en impuestos en Argentina",
-   "publishedAt": "2026-12-21T21:00:23Z",
-   "status": "none",
-   "start": null,
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1797896113086
-  },
-  "y12S1N41sGE": {
-   "id": "y12S1N41sGE",
-   "title": "“EL DÓLAR ESTÁ BARATO”: Bossio explica el riesgo que ve para la economía argentina",
-   "publishedAt": "2026-12-21T19:30:20Z",
-   "status": "none",
-   "start": null,
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1797896113086
-  },
-  "67VkQsYMx1c": {
-   "id": "67VkQsYMx1c",
-   "title": "¿QUÉ DIJO STURZENEGGER DEL PARO DE LA CGT Y ATE?",
-   "publishedAt": "2026-12-21T18:08:18Z",
-   "status": "none",
-   "start": null,
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1797896113086
-  },
   "0IVubbUMs-w": {
    "id": "0IVubbUMs-w",
    "title": "“NO VA A HABER SALTO CAMBIARIO”: RAPPALLINI REVELÓ QUE HABLÓ CON CAPUTO SOBRE EL DÓLAR",
@@ -703,8 +647,8 @@
   "NrLh0vxRfSc": {
    "id": "NrLh0vxRfSc",
    "title": "#73 - De trabajar en Spotify en NY a liderar un campo en Argentina, Martina Berg, la Gaucha Yankee",
-   "publishedAt": "2026-12-24T20:49:09Z",
-   "status": "upcoming",
+   "publishedAt": "2026-12-26T01:00:10Z",
+   "status": "live",
    "start": "2026-12-26T01:00:00Z",
    "channel": "La Fábrica Podcast",
    "handle": "@LaFabricaDelPodcast",
@@ -853,8 +797,8 @@
   "3prQl6lWHnA": {
    "id": "3prQl6lWHnA",
    "title": "#41 - Arriesgó todos sus ahorros para fundar un banco en Argentina, Edgardo Obeid",
-   "publishedAt": "2026-12-24T18:30:28Z",
-   "status": "upcoming",
+   "publishedAt": "2026-12-25T23:00:09Z",
+   "status": "none",
    "start": "2026-12-25T23:00:00Z",
    "channel": "La Fábrica Podcast",
    "handle": "@LaFabricaDelPodcast",
@@ -1132,6 +1076,62 @@
    "via": {},
    "people": [],
    "firstSeen": 1798232562715
+  },
+  "yD9uNQNmXsU": {
+   "id": "yD9uNQNmXsU",
+   "title": "Los créditos personales siguen caros: ¿qué va a pasar en 2027? | Fernando Marull",
+   "publishedAt": "2026-12-26T00:23:59Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1798247262971
+  },
+  "0lMDTPwVzTg": {
+   "id": "0lMDTPwVzTg",
+   "title": "¿QUÉ PASA CON LA INDUSTRIA?",
+   "publishedAt": "2026-12-25T23:05:33Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1798247262971
+  },
+  "qvXIUNpNq98": {
+   "id": "qvXIUNpNq98",
+   "title": "Visualizar, soñar y ejecutar: cómo lograr lo imposible con Horacio Marín | La Fórmula Podcast",
+   "publishedAt": "2026-12-18T11:00:20Z",
+   "status": "none",
+   "start": null,
+   "channel": "La Fórmula Podcast",
+   "handle": "@laformulapod",
+   "programs": [
+    "La Fórmula Podcast"
+   ],
+   "via": {},
+   "people": [],
+   "firstSeen": 1798247262971
+  },
+  "y9ea2E9L5tg": {
+   "id": "y9ea2E9L5tg",
+   "title": "Victoria Kopelowicz: TE TENÉS QUE SUBIR AL ESCENARIO | La Fórmula Podcast",
+   "publishedAt": "2026-12-11T16:00:12Z",
+   "status": "none",
+   "start": null,
+   "channel": "La Fórmula Podcast",
+   "handle": "@laformulapod",
+   "programs": [
+    "La Fórmula Podcast"
+   ],
+   "via": {},
+   "people": [],
+   "firstSeen": 1798247262971
   }
  },
  "sent": {
