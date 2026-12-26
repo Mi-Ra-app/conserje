@@ -83,45 +83,6 @@
    "people": [],
    "firstSeen": 1797963368908
   },
-  "Im9OoGyle5Q": {
-   "id": "Im9OoGyle5Q",
-   "title": "¿QUÉ LE REGALARÍAS A TU AMIGO INVISIBLE?",
-   "publishedAt": "2026-12-22T14:55:58Z",
-   "status": "none",
-   "start": null,
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1797963368908
-  },
-  "5GNGsZ_5dFE": {
-   "id": "5GNGsZ_5dFE",
-   "title": "CUÁNTO CUESTA ABRIR UN CAFÉ MARTÍNEZ Y EN CUÁNTO TIEMPO SE RECUPERA LA INVERSIÓN | Sello Argento",
-   "publishedAt": "2026-12-23T10:40:46Z",
-   "status": "none",
-   "start": "2026-12-22T22:00:00Z",
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1797963368908
-  },
-  "FcW2W-3qeQw": {
-   "id": "FcW2W-3qeQw",
-   "title": "¿QUÉ LE PIDIÓ STURZENEGGER A SALVIA?",
-   "publishedAt": "2026-12-22T12:32:55Z",
-   "status": "none",
-   "start": null,
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1797963368908
-  },
   "cYYE0P0nUmE": {
    "id": "cYYE0P0nUmE",
    "title": "🔴 EN VIVO | JAVIER MILEI EN CADENA NACIONAL",
@@ -1132,6 +1093,49 @@
    "via": {},
    "people": [],
    "firstSeen": 1798247262971
+  },
+  "FaA2S5dvdVg": {
+   "id": "FaA2S5dvdVg",
+   "title": "\"A PESAR DE LA BAJA DE CONSUMO, CERRAMOS UN AÑO MUY BUENO\" | CEO de CAFÉ MARTÍNEZ",
+   "publishedAt": "2026-12-26T13:00:30Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1798294400468
+  },
+  "inqYXgJjQHw": {
+   "id": "inqYXgJjQHw",
+   "title": "El 70% del mundo no tolera la lactosa",
+   "publishedAt": "2026-12-26T14:00:07Z",
+   "status": "none",
+   "start": null,
+   "channel": "La Fábrica Podcast",
+   "handle": "@LaFabricaDelPodcast",
+   "programs": [
+    "La Fábrica Podcast"
+   ],
+   "via": {},
+   "people": [],
+   "firstSeen": 1798294400468
+  },
+  "8_FalSuseJY": {
+   "id": "8_FalSuseJY",
+   "title": "¿La IA nos hace laburar más?",
+   "publishedAt": "2026-12-26T14:00:06Z",
+   "status": "none",
+   "start": null,
+   "channel": "La Fábrica Podcast",
+   "handle": "@LaFabricaDelPodcast",
+   "programs": [
+    "La Fábrica Podcast"
+   ],
+   "via": {},
+   "people": [],
+   "firstSeen": 1798294400468
   }
  },
  "sent": {
@@ -1554,15 +1558,19 @@
   "qAhX6I0jZUc:new": 1798214060778,
   "FSr9eh7QkrU:new": 1798214060778,
   "HFxT12iyf-w:new": 1798214060778,
-  "Pww1CXKEjwQ:new": 1798214060778
+  "Pww1CXKEjwQ:new": 1798214060778,
+  "UY1-7jjy3xY:new": 1798294400468,
+  "r8lj6aX1wls:new": 1798294400468,
+  "inqYXgJjQHw:new": 1798294400468,
+  "8_FalSuseJY:new": 1798294400468
  },
  "day": {
   "date": "2026-12-26",
-  "count": 0
+  "count": 4
  },
  "initialized": true,
- "lastDigest": "2026-12-25",
- "lastDigestAt": 1798214060778,
+ "lastDigest": "2026-12-26",
+ "lastDigestAt": 1798294400468,
  "known": {
   "@Cronista_ar": true,
   "@laformulapod": true,
