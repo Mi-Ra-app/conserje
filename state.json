@@ -5,45 +5,6 @@
   "@LaFabricaDelPodcast": "UUDFajagyC0Rq7l5mRSdUnIA"
  },
  "items": {
-  "cYYE0P0nUmE": {
-   "id": "cYYE0P0nUmE",
-   "title": "🔴 EN VIVO | JAVIER MILEI EN CADENA NACIONAL",
-   "publishedAt": "2026-12-22T23:50:18Z",
-   "status": "none",
-   "start": "2026-12-22T23:30:00Z",
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1797981901368
-  },
-  "koJI5ufcXeg": {
-   "id": "koJI5ufcXeg",
-   "title": "\"EL 95% DEL TRABAJO DEL MUNDO LO DAN LAS PYMES\": Esteban Wolf en Nada Personal",
-   "publishedAt": "2026-12-23T01:18:37Z",
-   "status": "none",
-   "start": "2026-12-22T23:00:00Z",
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1797981901368
-  },
-  "53utjG5Mhf0": {
-   "id": "53utjG5Mhf0",
-   "title": "¿CÓMO ESTÁ EL CONSUMO DE CAFÉ EN ARGENTINA?",
-   "publishedAt": "2026-12-22T22:06:43Z",
-   "status": "none",
-   "start": null,
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1797981901368
-  },
   "_Yfq-nTBhKY": {
    "id": "_Yfq-nTBhKY",
    "title": "AGUSTÍN ETCHEBARNE EXPLICÓ CÓMO ESTÁ LA ARGENTINA DE MILEI FRENTE AL MUNDO: \"ESTAMOS MUY BIEN\"",
@@ -1138,6 +1099,49 @@
    "via": {},
    "people": [],
    "firstSeen": 1798336472411
+  },
+  "UonuyJYyXQU": {
+   "id": "UonuyJYyXQU",
+   "title": "Café Martínez puso a prueba un mozo robot y reveló qué pasó con el servicio | Leandro Canabe",
+   "publishedAt": "2026-12-27T13:00:02Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1798384683086
+  },
+  "jcu2qVaRFZk": {
+   "id": "jcu2qVaRFZk",
+   "title": "El día que el Kinesiólogo de River le dijo que no a Gallardo",
+   "publishedAt": "2026-12-27T15:00:18Z",
+   "status": "none",
+   "start": null,
+   "channel": "La Fábrica Podcast",
+   "handle": "@LaFabricaDelPodcast",
+   "programs": [
+    "La Fábrica Podcast"
+   ],
+   "via": {},
+   "people": [],
+   "firstSeen": 1798384683086
+  },
+  "UH_F1h7-HKE": {
+   "id": "UH_F1h7-HKE",
+   "title": "#133 - ¿Cómo se construye una empresa familiar?, Arto, Marcelo y Federico Kalciyan",
+   "publishedAt": "2026-12-26T16:23:45Z",
+   "status": "upcoming",
+   "start": "2026-12-27T23:00:00Z",
+   "channel": "La Fábrica Podcast",
+   "handle": "@LaFabricaDelPodcast",
+   "programs": [
+    "La Fábrica Podcast"
+   ],
+   "via": {},
+   "people": [],
+   "firstSeen": 1798384683086
   }
  },
  "sent": {
@@ -1568,15 +1572,17 @@
   "AqT7_x5_feI:new": 1798311162236,
   "d_K_pSrT59E:new": 1798311162236,
   "VrPew_iljsM:new": 1798311162236,
-  "gsnfe2c305o:new": 1798311162236
+  "gsnfe2c305o:new": 1798311162236,
+  "jcu2qVaRFZk:new": 1798384683086,
+  "UH_F1h7-HKE:new": 1798384683086
  },
  "day": {
   "date": "2026-12-27",
-  "count": 0
+  "count": 2
  },
  "initialized": true,
- "lastDigest": "2026-12-26",
- "lastDigestAt": 1798294400468,
+ "lastDigest": "2026-12-27",
+ "lastDigestAt": 1798384683086,
  "known": {
   "@Cronista_ar": true,
   "@laformulapod": true,
