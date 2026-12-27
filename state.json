@@ -5,34 +5,6 @@
   "@LaFabricaDelPodcast": "UUDFajagyC0Rq7l5mRSdUnIA"
  },
  "items": {
-  "_Yfq-nTBhKY": {
-   "id": "_Yfq-nTBhKY",
-   "title": "AGUSTÍN ETCHEBARNE EXPLICÓ CÓMO ESTÁ LA ARGENTINA DE MILEI FRENTE AL MUNDO: \"ESTAMOS MUY BIEN\"",
-   "publishedAt": "2026-12-23T01:30:25Z",
-   "status": "none",
-   "start": null,
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1797996495527
-  },
-  "3XQ1_VnyyuY": {
-   "id": "3XQ1_VnyyuY",
-   "title": "Todos tenemos un narcisista adentro: cómo cuidar tu autoestima con Luis Gratch | La Fórmula Podcast",
-   "publishedAt": "2026-12-16T11:00:09Z",
-   "status": "none",
-   "start": null,
-   "channel": "La Fórmula Podcast",
-   "handle": "@laformulapod",
-   "programs": [
-    "La Fórmula Podcast"
-   ],
-   "via": {},
-   "people": [],
-   "firstSeen": 1798022503929
-  },
   "sfSgGDNcFOU": {
    "id": "sfSgGDNcFOU",
    "title": "¿DÓNDE CONVIENE VACACIONAR EN ENERO?",
@@ -1090,8 +1062,8 @@
   "UH_F1h7-HKE": {
    "id": "UH_F1h7-HKE",
    "title": "#133 - ¿Cómo se construye una empresa familiar?, Arto, Marcelo y Federico Kalciyan",
-   "publishedAt": "2026-12-26T16:23:45Z",
-   "status": "upcoming",
+   "publishedAt": "2026-12-27T23:00:10Z",
+   "status": "live",
    "start": "2026-12-27T23:00:00Z",
    "channel": "La Fábrica Podcast",
    "handle": "@LaFabricaDelPodcast",
@@ -1144,6 +1116,32 @@
    "via": {},
    "people": [],
    "firstSeen": 1798401305477
+  },
+  "1kNC3xKea8Q": {
+   "id": "1kNC3xKea8Q",
+   "title": "¿CÓMO SE PREPARA LLA PARA 2027?",
+   "publishedAt": "2026-12-27T23:06:21Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1798413928711
+  },
+  "0IFMBBhslV0": {
+   "id": "0IFMBBhslV0",
+   "title": "¿POR QUÉ MILEI NO PUDO LLEVAR ADELANTE LA DOLARIZACIÓN EN LA ARGENTINA? | Agustín Etchebarne",
+   "publishedAt": "2026-12-27T22:30:04Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1798413928711
   }
  },
  "sent": {
