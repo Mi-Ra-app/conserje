@@ -74,21 +74,6 @@
    "people": [],
    "firstSeen": 1798047345434
   },
-  "uujGdLaJ-6w": {
-   "id": "uujGdLaJ-6w",
-   "title": "Luis Gratch: EL ÚNICO SENTIDO DE LA VIDA ES EL QUE VOS LE DAS | La Fórmula Podcast",
-   "publishedAt": "2026-12-16T14:59:17Z",
-   "status": "none",
-   "start": null,
-   "channel": "La Fórmula Podcast",
-   "handle": "@laformulapod",
-   "programs": [
-    "La Fórmula Podcast"
-   ],
-   "via": {},
-   "people": [],
-   "firstSeen": 1798047345434
-  },
   "O5Nt2_BT0oQ": {
    "id": "O5Nt2_BT0oQ",
    "title": "DEBATE: ¿Por qué cae el empleo formal y crece el trabajo informal con Milei?",
@@ -1063,7 +1048,7 @@
    "id": "UH_F1h7-HKE",
    "title": "#133 - ¿Cómo se construye una empresa familiar?, Arto, Marcelo y Federico Kalciyan",
    "publishedAt": "2026-12-27T23:00:10Z",
-   "status": "live",
+   "status": "none",
    "start": "2026-12-27T23:00:00Z",
    "channel": "La Fábrica Podcast",
    "handle": "@LaFabricaDelPodcast",
@@ -1142,6 +1127,21 @@
    "via": {},
    "people": [],
    "firstSeen": 1798413928711
+  },
+  "3XQ1_VnyyuY": {
+   "id": "3XQ1_VnyyuY",
+   "title": "Todos tenemos un narcisista adentro: cómo cuidar tu autoestima con Luis Gratch | La Fórmula Podcast",
+   "publishedAt": "2026-12-16T11:00:09Z",
+   "status": "none",
+   "start": null,
+   "channel": "La Fórmula Podcast",
+   "handle": "@laformulapod",
+   "programs": [
+    "La Fórmula Podcast"
+   ],
+   "via": {},
+   "people": [],
+   "firstSeen": 1798426979882
   }
  },
  "sent": {
@@ -1578,8 +1578,8 @@
   "itvqjSoRkJE:new": 1798401305477
  },
  "day": {
-  "date": "2026-12-27",
-  "count": 3
+  "date": "2026-12-28",
+  "count": 0
  },
  "initialized": true,
  "lastDigest": "2026-12-27",
