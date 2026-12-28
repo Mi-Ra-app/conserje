@@ -5,60 +5,6 @@
   "@LaFabricaDelPodcast": "UUDFajagyC0Rq7l5mRSdUnIA"
  },
  "items": {
-  "sfSgGDNcFOU": {
-   "id": "sfSgGDNcFOU",
-   "title": "¿DÓNDE CONVIENE VACACIONAR EN ENERO?",
-   "publishedAt": "2026-12-23T17:11:18Z",
-   "status": "none",
-   "start": null,
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1798047345434
-  },
-  "xoMevlgAVkI": {
-   "id": "xoMevlgAVkI",
-   "title": "Esteban Wolf señala el cambio que falta para aliviar a las empresas | Nada Personal",
-   "publishedAt": "2026-12-23T15:30:48Z",
-   "status": "none",
-   "start": null,
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1798047345434
-  },
-  "HBwrX-TVDBc": {
-   "id": "HBwrX-TVDBc",
-   "title": "¿PAPÁ NOEL TRANSFORMÓ MONTE CASTRO?",
-   "publishedAt": "2026-12-23T14:04:48Z",
-   "status": "none",
-   "start": null,
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1798047345434
-  },
-  "U-U_7EtaO9c": {
-   "id": "U-U_7EtaO9c",
-   "title": "Fredi Vivas: ¿CUALQUIERA PUEDE HACER CUALQUIER COSA CON IA? | La Fórmula Podcast",
-   "publishedAt": "2026-12-23T16:22:30Z",
-   "status": "none",
-   "start": null,
-   "channel": "La Fórmula Podcast",
-   "handle": "@laformulapod",
-   "programs": [
-    "La Fórmula Podcast"
-   ],
-   "via": {},
-   "people": [],
-   "firstSeen": 1798047345434
-  },
   "O5Nt2_BT0oQ": {
    "id": "O5Nt2_BT0oQ",
    "title": "DEBATE: ¿Por qué cae el empleo formal y crece el trabajo informal con Milei?",
@@ -81,94 +27,6 @@
    "channel": "El Cronista Stream",
    "handle": "@Cronista_ar",
    "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1798063950313
-  },
-  "Ro3NViWdM2U": {
-   "id": "Ro3NViWdM2U",
-   "title": "MILEI 2027: Nahuel Sotelo revela el objetivo que une a La Libertad Avanza",
-   "publishedAt": "2026-12-23T18:00:31Z",
-   "status": "none",
-   "start": null,
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1798063950313
-  },
-  "Za-QrnihwZI": {
-   "id": "Za-QrnihwZI",
-   "title": "#14 - ¿Cuánto de nuestra vida está determinado por nuestra genética?, Jorge Dotto",
-   "publishedAt": "2026-12-24T01:00:07Z",
-   "status": "none",
-   "start": "2026-12-24T01:00:00Z",
-   "channel": "La Fábrica Podcast",
-   "handle": "@LaFabricaDelPodcast",
-   "programs": [
-    "La Fábrica Podcast"
-   ],
-   "via": {},
-   "people": [],
-   "firstSeen": 1798063950313
-  },
-  "di628MH0KGQ": {
-   "id": "di628MH0KGQ",
-   "title": "#76 - De vender ocho camisas en un año a desarrollar 60.000M2, Gastón y Jony Akkauy",
-   "publishedAt": "2026-12-23T23:00:08Z",
-   "status": "none",
-   "start": "2026-12-23T23:00:00Z",
-   "channel": "La Fábrica Podcast",
-   "handle": "@LaFabricaDelPodcast",
-   "programs": [
-    "La Fábrica Podcast"
-   ],
-   "via": {},
-   "people": [],
-   "firstSeen": 1798063950313
-  },
-  "noTiLkcF5aI": {
-   "id": "noTiLkcF5aI",
-   "title": "Fredi Vivas: ¿TE DA ANSIEDAD NO ESTAR AL DÍA CON LA IA? | La Fórmula Podcast",
-   "publishedAt": "2026-12-23T19:00:01Z",
-   "status": "none",
-   "start": null,
-   "channel": "La Fórmula Podcast",
-   "handle": "@laformulapod",
-   "programs": [
-    "La Fórmula Podcast"
-   ],
-   "via": {},
-   "people": [],
-   "firstSeen": 1798063950313
-  },
-  "TjuznVFAmkc": {
-   "id": "TjuznVFAmkc",
-   "title": "Luis Gratch: ¿POR QUÉ NUNCA NOS SENTIMOS DEL TODO SATISFECHOS? | La Fórmula Podcast",
-   "publishedAt": "2026-12-16T19:00:06Z",
-   "status": "none",
-   "start": null,
-   "channel": "La Fórmula Podcast",
-   "handle": "@laformulapod",
-   "programs": [
-    "La Fórmula Podcast"
-   ],
-   "via": {},
-   "people": [],
-   "firstSeen": 1798063950313
-  },
-  "yxNu9pmCX1I": {
-   "id": "yxNu9pmCX1I",
-   "title": "Luis Gratch: TODOS NECESITAMOS UN BUFÓN DEL REY | La Fórmula Podcast",
-   "publishedAt": "2026-12-16T16:00:01Z",
-   "status": "none",
-   "start": null,
-   "channel": "La Fórmula Podcast",
-   "handle": "@laformulapod",
-   "programs": [
-    "La Fórmula Podcast"
-   ],
    "via": {},
    "people": [],
    "firstSeen": 1798063950313
@@ -1142,6 +1000,144 @@
    "via": {},
    "people": [],
    "firstSeen": 1798456821287
+  },
+  "I1oV-5s2Ehc": {
+   "id": "I1oV-5s2Ehc",
+   "title": "Ramiro Castiñeira analiza el dólar en 2027: exportaciones récord y demanda electoral",
+   "publishedAt": "2026-12-28T21:00:31Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1798493848423
+  },
+  "VJeGk787Ec8": {
+   "id": "VJeGk787Ec8",
+   "title": "¿CÓMO EMPEZÓ EN LAS ANTIGÜEDADES?",
+   "publishedAt": "2026-12-28T18:06:42Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1798493848423
+  },
+  "fYMN156ncp0": {
+   "id": "fYMN156ncp0",
+   "title": "¿US$ 35.000 MILLONES AL AÑO SOLO DEL RIGI? La proyección de Domínguez si Milei es reelecto",
+   "publishedAt": "2026-12-28T18:00:25Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1798493848423
+  },
+  "12i9OecGJ9Q": {
+   "id": "12i9OecGJ9Q",
+   "title": "EN VIVO | MILEI ENCABEZA CEREMONIA DE ASCENSOS DE LAS FUERZAS DE SEGURIDAD",
+   "publishedAt": "2026-12-28T14:54:29Z",
+   "status": "none",
+   "start": "2026-12-28T15:00:00Z",
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1798493848423
+  },
+  "31rPhfleMuc": {
+   "id": "31rPhfleMuc",
+   "title": "Qué podría pasar con las acciones argentinas si Milei gana y mantiene el rumbo | Pulso Financiero",
+   "publishedAt": "2026-12-28T15:25:06Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1798493848423
+  },
+  "bt5AVUDkx6o": {
+   "id": "bt5AVUDkx6o",
+   "title": "¿POR QUÉ LANDRISCINA SIGUE VIGENTE?",
+   "publishedAt": "2026-12-28T14:07:36Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1798493848423
+  },
+  "kGtI0uja4c0": {
+   "id": "kGtI0uja4c0",
+   "title": "¿Cómo renconvertirse en medio de la crisis?",
+   "publishedAt": "2026-12-28T15:00:24Z",
+   "status": "none",
+   "start": null,
+   "channel": "La Fábrica Podcast",
+   "handle": "@LaFabricaDelPodcast",
+   "programs": [
+    "La Fábrica Podcast"
+   ],
+   "via": {},
+   "people": [],
+   "firstSeen": 1798493848423
+  },
+  "49d7Hl7Zd7c": {
+   "id": "49d7Hl7Zd7c",
+   "title": "\"No quisiera tener 20 años en esta época\"",
+   "publishedAt": "2026-12-28T14:00:07Z",
+   "status": "none",
+   "start": null,
+   "channel": "La Fábrica Podcast",
+   "handle": "@LaFabricaDelPodcast",
+   "programs": [
+    "La Fábrica Podcast"
+   ],
+   "via": {},
+   "people": [],
+   "firstSeen": 1798493848423
+  },
+  "Cp3p3Q6vQfk": {
+   "id": "Cp3p3Q6vQfk",
+   "title": "El sueño del legado del buen nombre",
+   "publishedAt": "2026-12-28T13:00:30Z",
+   "status": "none",
+   "start": null,
+   "channel": "La Fábrica Podcast",
+   "handle": "@LaFabricaDelPodcast",
+   "programs": [
+    "La Fábrica Podcast"
+   ],
+   "via": {},
+   "people": [],
+   "firstSeen": 1798493848423
+  },
+  "waOeW0XaPYk": {
+   "id": "waOeW0XaPYk",
+   "title": "Todos usan IA, pocos la entienden: cómo sacarle ventaja con Fredi Vivas | La Fórmula Podcast",
+   "publishedAt": "2026-12-23T11:00:13Z",
+   "status": "none",
+   "start": null,
+   "channel": "La Fórmula Podcast",
+   "handle": "@laformulapod",
+   "programs": [
+    "La Fórmula Podcast"
+   ],
+   "via": {},
+   "people": [],
+   "firstSeen": 1798493848423
   }
  },
  "sent": {
@@ -1575,15 +1571,18 @@
   "gsnfe2c305o:new": 1798311162236,
   "jcu2qVaRFZk:new": 1798384683086,
   "UH_F1h7-HKE:new": 1798384683086,
-  "itvqjSoRkJE:new": 1798401305477
+  "itvqjSoRkJE:new": 1798401305477,
+  "kGtI0uja4c0:new": 1798493848423,
+  "49d7Hl7Zd7c:new": 1798493848423,
+  "Cp3p3Q6vQfk:new": 1798493848423
  },
  "day": {
   "date": "2026-12-28",
-  "count": 0
+  "count": 3
  },
  "initialized": true,
- "lastDigest": "2026-12-27",
- "lastDigestAt": 1798384683086,
+ "lastDigest": "2026-12-28",
+ "lastDigestAt": 1798493848423,
  "known": {
   "@Cronista_ar": true,
   "@laformulapod": true,
