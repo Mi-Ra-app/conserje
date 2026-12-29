@@ -5,19 +5,6 @@
   "@LaFabricaDelPodcast": "UUDFajagyC0Rq7l5mRSdUnIA"
  },
  "items": {
-  "krUDM3LGIlo": {
-   "id": "krUDM3LGIlo",
-   "title": "El peligroso camino de las potencias: ¿Qué significa para la Argentina?",
-   "publishedAt": "2026-12-24T16:00:35Z",
-   "status": "none",
-   "start": null,
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1798130494442
-  },
   "pm6Awq9L2IE": {
    "id": "pm6Awq9L2IE",
    "title": "De los comercios del barrio a 10.000 personas: la Navidad que creó Monte Castro | Damián Di Pace",
@@ -218,91 +205,6 @@
    ],
    "via": {},
    "people": [],
-   "firstSeen": 1798148012903
-  },
-  "3prQl6lWHnA": {
-   "id": "3prQl6lWHnA",
-   "title": "#41 - Arriesgó todos sus ahorros para fundar un banco en Argentina, Edgardo Obeid",
-   "publishedAt": "2026-12-25T23:00:09Z",
-   "status": "none",
-   "start": "2026-12-25T23:00:00Z",
-   "channel": "La Fábrica Podcast",
-   "handle": "@LaFabricaDelPodcast",
-   "programs": [
-    "La Fábrica Podcast"
-   ],
-   "via": {},
-   "people": [],
-   "firstSeen": 1798148012903
-  },
-  "EtAV8ZZC-ZY": {
-   "id": "EtAV8ZZC-ZY",
-   "title": "La importancia de la IA en las Startup",
-   "publishedAt": "2026-12-24T18:29:21Z",
-   "status": "none",
-   "start": null,
-   "channel": "La Fábrica Podcast",
-   "handle": "@LaFabricaDelPodcast",
-   "programs": [
-    "La Fábrica Podcast"
-   ],
-   "via": {},
-   "people": [],
-   "firstSeen": 1798148012903
-  },
-  "qAhX6I0jZUc": {
-   "id": "qAhX6I0jZUc",
-   "title": "Logró que Ginóbili y Galperín sean inversores de su fondo",
-   "publishedAt": "2026-12-24T18:28:17Z",
-   "status": "none",
-   "start": null,
-   "channel": "La Fábrica Podcast",
-   "handle": "@LaFabricaDelPodcast",
-   "programs": [
-    "La Fábrica Podcast"
-   ],
-   "via": {},
-   "people": [
-    {
-     "name": "Marcos Galperin",
-     "confidence": "alta"
-    }
-   ],
-   "firstSeen": 1798148012903
-  },
-  "FSr9eh7QkrU": {
-   "id": "FSr9eh7QkrU",
-   "title": "Los puntos en común entre las inversiones",
-   "publishedAt": "2026-12-24T18:27:12Z",
-   "status": "none",
-   "start": null,
-   "channel": "La Fábrica Podcast",
-   "handle": "@LaFabricaDelPodcast",
-   "programs": [
-    "La Fábrica Podcast"
-   ],
-   "via": {},
-   "people": [],
-   "firstSeen": 1798148012903
-  },
-  "HFxT12iyf-w": {
-   "id": "HFxT12iyf-w",
-   "title": "Ginóbili y Galperín invierten en su fondo",
-   "publishedAt": "2026-12-24T18:26:17Z",
-   "status": "none",
-   "start": null,
-   "channel": "La Fábrica Podcast",
-   "handle": "@LaFabricaDelPodcast",
-   "programs": [
-    "La Fábrica Podcast"
-   ],
-   "via": {},
-   "people": [
-    {
-     "name": "Marcos Galperin",
-     "confidence": "alta"
-    }
-   ],
    "firstSeen": 1798148012903
   },
   "y5m5KxjBuL8": {
@@ -1148,6 +1050,88 @@
    "via": {},
    "people": [],
    "firstSeen": 1798546390142
+  },
+  "GZCOMNCFIKc": {
+   "id": "GZCOMNCFIKc",
+   "title": "ELECCIONES: ¿QUÉ ESPERA CAFÉ MARTÍNEZ?",
+   "publishedAt": "2026-12-29T19:05:17Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1798574298532
+  },
+  "QQNp8P0GRzo": {
+   "id": "QQNp8P0GRzo",
+   "title": "¿JP MORGAN MIRA DE REOJO A LA ARGENTINA? El análisis de Javier Timerman",
+   "publishedAt": "2026-12-29T19:00:32Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1798574298532
+  },
+  "AeD499mjfJg": {
+   "id": "AeD499mjfJg",
+   "title": "\"NUNCA HUBO INVERSIÓN\": YOSOVITCH ESTALLÓ CONTRA EL KIRCHNERISMO POR LAS CRITICAS AL PLAN DE MILEI",
+   "publishedAt": "2026-12-29T16:06:03Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1798574298532
+  },
+  "-iW8JeIgXh0": {
+   "id": "-iW8JeIgXh0",
+   "title": "¿CRECE LA ECONOMÍA CON MILEI?",
+   "publishedAt": "2026-12-29T14:37:50Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1798574298532
+  },
+  "KzKCS4ji9t4": {
+   "id": "KzKCS4ji9t4",
+   "title": "#20 - De vender carteles LED a construir una startup tecno internacional, Gustavo Lauria",
+   "publishedAt": "2026-12-29T00:00:29Z",
+   "status": "upcoming",
+   "start": "2026-12-30T01:00:00Z",
+   "channel": "La Fábrica Podcast",
+   "handle": "@LaFabricaDelPodcast",
+   "programs": [
+    "La Fábrica Podcast"
+   ],
+   "via": {},
+   "people": [],
+   "firstSeen": 1798574298532
+  },
+  "HTImyEfAFiw": {
+   "id": "HTImyEfAFiw",
+   "title": "#58 - De encontrar su confianza en el gimnasio a ser el entrenador de los famosos, Lucas Ortega",
+   "publishedAt": "2026-12-27T21:51:02Z",
+   "status": "upcoming",
+   "start": "2026-12-29T23:00:00Z",
+   "channel": "La Fábrica Podcast",
+   "handle": "@LaFabricaDelPodcast",
+   "programs": [
+    "La Fábrica Podcast"
+   ],
+   "via": {},
+   "people": [],
+   "firstSeen": 1798574298532
   }
  },
  "sent": {
@@ -1585,11 +1569,13 @@
   "kGtI0uja4c0:new": 1798493848423,
   "49d7Hl7Zd7c:new": 1798493848423,
   "Cp3p3Q6vQfk:new": 1798493848423,
-  "gHDEkHAdwiA:new": 1798546390142
+  "gHDEkHAdwiA:new": 1798546390142,
+  "KzKCS4ji9t4:new": 1798574298532,
+  "HTImyEfAFiw:new": 1798574298532
  },
  "day": {
   "date": "2026-12-29",
-  "count": 1
+  "count": 3
  },
  "initialized": true,
  "lastDigest": "2026-12-29",
