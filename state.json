@@ -5,32 +5,6 @@
   "@LaFabricaDelPodcast": "UUDFajagyC0Rq7l5mRSdUnIA"
  },
  "items": {
-  "UJH_sw4mbpM": {
-   "id": "UJH_sw4mbpM",
-   "title": "¿QUÉ PLANEA CAFÉ MARTÍNEZ EN VACA MUERTA?",
-   "publishedAt": "2026-12-25T15:34:19Z",
-   "status": "none",
-   "start": null,
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1798214060778
-  },
-  "DSOnt4iqq3M": {
-   "id": "DSOnt4iqq3M",
-   "title": "La ambición de LULA en el MERCOSUR y el desafío que plantea para la Argentina de MILEI",
-   "publishedAt": "2026-12-25T15:21:22Z",
-   "status": "none",
-   "start": null,
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1798214060778
-  },
   "CwDAIhn_hpk": {
    "id": "CwDAIhn_hpk",
    "title": "¿CÓMO HACER PLATA EMPRENDIENDO?",
@@ -66,51 +40,6 @@
    "channel": "El Cronista Stream",
    "handle": "@Cronista_ar",
    "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1798232562715
-  },
-  "r8lj6aX1wls": {
-   "id": "r8lj6aX1wls",
-   "title": "Se endeudó y compró un banco",
-   "publishedAt": "2026-12-25T19:00:07Z",
-   "status": "none",
-   "start": null,
-   "channel": "La Fábrica Podcast",
-   "handle": "@LaFabricaDelPodcast",
-   "programs": [
-    "La Fábrica Podcast"
-   ],
-   "via": {},
-   "people": [],
-   "firstSeen": 1798232562715
-  },
-  "dxgRhDEpwks": {
-   "id": "dxgRhDEpwks",
-   "title": "Victoria Kopelowicz: ¿POR QUÉ LOS JÓVENES TIENEN MENOS SEXO? | La Fórmula Podcast",
-   "publishedAt": "2026-12-11T13:13:58Z",
-   "status": "none",
-   "start": null,
-   "channel": "La Fórmula Podcast",
-   "handle": "@laformulapod",
-   "programs": [
-    "La Fórmula Podcast"
-   ],
-   "via": {},
-   "people": [],
-   "firstSeen": 1798232562715
-  },
-  "YR8JMxS-AhY": {
-   "id": "YR8JMxS-AhY",
-   "title": "No existe la hoja en blanco: despertá tu creatividad con Victoria Kopelowicz | La Fórmula Podcast",
-   "publishedAt": "2026-12-11T11:00:31Z",
-   "status": "none",
-   "start": null,
-   "channel": "La Fórmula Podcast",
-   "handle": "@laformulapod",
-   "programs": [
-    "La Fórmula Podcast"
-   ],
    "via": {},
    "people": [],
    "firstSeen": 1798232562715
@@ -1138,6 +1067,79 @@
    "via": {},
    "people": [],
    "firstSeen": 1798645476717
+  },
+  "i9LDfp0H4H0": {
+   "id": "i9LDfp0H4H0",
+   "title": "¿EMPRENDER DENTRO DE UNA EMPRESA?",
+   "publishedAt": "2026-12-30T18:42:35Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [
+    "Sin Manual"
+   ],
+   "via": {
+    "Sin Manual": "la descripción"
+   },
+   "people": [],
+   "firstSeen": 1798666859986
+  },
+  "DB2stB1wcbI": {
+   "id": "DB2stB1wcbI",
+   "title": "“NO HAY ESPACIO PARA OTRO CANDIDATO QUE NO SEA MILEI” | Alejandro Bongiovanni",
+   "publishedAt": "2026-12-30T18:30:24Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1798666859986
+  },
+  "HiauzPIOrss": {
+   "id": "HiauzPIOrss",
+   "title": "\"ESTÁN ENTRANDO DÓLARES PARA PRODUCIR MÁS DÓLARES\": La apuesta de Daza para la economía argentina",
+   "publishedAt": "2026-12-30T16:03:06Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1798666859986
+  },
+  "XTPNO-DnZwA": {
+   "id": "XTPNO-DnZwA",
+   "title": "Luis Gratch: EL PACTO QUE MEJORA CUALQUIER RELACIÓN | La Fórmula Podcast",
+   "publishedAt": "2026-12-16T21:00:35Z",
+   "status": "none",
+   "start": null,
+   "channel": "La Fórmula Podcast",
+   "handle": "@laformulapod",
+   "programs": [
+    "La Fórmula Podcast"
+   ],
+   "via": {},
+   "people": [],
+   "firstSeen": 1798666859986
+  },
+  "yF1KsFh2JMw": {
+   "id": "yF1KsFh2JMw",
+   "title": "Eial Moldavsky: ¿POR QUÉ NOS CUESTA TANTO ELEGIR A ALGUIEN? | La Fórmula Podcast",
+   "publishedAt": "2026-12-09T23:00:17Z",
+   "status": "none",
+   "start": null,
+   "channel": "La Fórmula Podcast",
+   "handle": "@laformulapod",
+   "programs": [
+    "La Fórmula Podcast"
+   ],
+   "via": {},
+   "people": [],
+   "firstSeen": 1798666859986
   }
  },
  "sent": {
