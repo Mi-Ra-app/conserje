@@ -5,49 +5,6 @@
   "@LaFabricaDelPodcast": "UUDFajagyC0Rq7l5mRSdUnIA"
  },
  "items": {
-  "y5m5KxjBuL8": {
-   "id": "y5m5KxjBuL8",
-   "title": "¿CÓMO TERMINA EL AÑO ECONÓMICO?",
-   "publishedAt": "2026-12-24T23:05:10Z",
-   "status": "none",
-   "start": null,
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1798163354206
-  },
-  "XTPNO-DnZwA": {
-   "id": "XTPNO-DnZwA",
-   "title": "Luis Gratch: EL PACTO QUE MEJORA CUALQUIER RELACIÓN | La Fórmula Podcast",
-   "publishedAt": "2026-12-16T21:00:35Z",
-   "status": "none",
-   "start": null,
-   "channel": "La Fórmula Podcast",
-   "handle": "@laformulapod",
-   "programs": [
-    "La Fórmula Podcast"
-   ],
-   "via": {},
-   "people": [],
-   "firstSeen": 1798163354206
-  },
-  "yF1KsFh2JMw": {
-   "id": "yF1KsFh2JMw",
-   "title": "Eial Moldavsky: ¿POR QUÉ NOS CUESTA TANTO ELEGIR A ALGUIEN? | La Fórmula Podcast",
-   "publishedAt": "2026-12-09T23:00:17Z",
-   "status": "none",
-   "start": null,
-   "channel": "La Fórmula Podcast",
-   "handle": "@laformulapod",
-   "programs": [
-    "La Fórmula Podcast"
-   ],
-   "via": {},
-   "people": [],
-   "firstSeen": 1798163354206
-  },
   "UJH_sw4mbpM": {
    "id": "UJH_sw4mbpM",
    "title": "¿QUÉ PLANEA CAFÉ MARTÍNEZ EN VACA MUERTA?",
@@ -70,36 +27,6 @@
    "channel": "El Cronista Stream",
    "handle": "@Cronista_ar",
    "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1798214060778
-  },
-  "Pww1CXKEjwQ": {
-   "id": "Pww1CXKEjwQ",
-   "title": "Así se fabrica una camioneta: recorremos la fábrica de Renault en Santa Isabel con su CEO",
-   "publishedAt": "2026-12-25T20:00:10Z",
-   "status": "none",
-   "start": "2026-12-25T20:00:00Z",
-   "channel": "La Fábrica Podcast",
-   "handle": "@LaFabricaDelPodcast",
-   "programs": [
-    "La Fábrica Podcast"
-   ],
-   "via": {},
-   "people": [],
-   "firstSeen": 1798214060778
-  },
-  "UY1-7jjy3xY": {
-   "id": "UY1-7jjy3xY",
-   "title": "Riquelme llamó al Kenesiólogo de River",
-   "publishedAt": "2026-12-25T15:00:13Z",
-   "status": "none",
-   "start": null,
-   "channel": "La Fábrica Podcast",
-   "handle": "@LaFabricaDelPodcast",
-   "programs": [
-    "La Fábrica Podcast"
-   ],
    "via": {},
    "people": [],
    "firstSeen": 1798214060778
@@ -1138,6 +1065,79 @@
    "via": {},
    "people": [],
    "firstSeen": 1798617360679
+  },
+  "JMJQWKt2I6Q": {
+   "id": "JMJQWKt2I6Q",
+   "title": "UNA SEGUNDA OPORTUNIDAD TRAS LA CÁRCEL",
+   "publishedAt": "2026-12-30T14:08:44Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1798645476717
+  },
+  "SSo7iIX1hBU": {
+   "id": "SSo7iIX1hBU",
+   "title": "¿Cómo terminó entrenando a todos los de Luzu?",
+   "publishedAt": "2026-12-30T15:00:04Z",
+   "status": "none",
+   "start": null,
+   "channel": "La Fábrica Podcast",
+   "handle": "@LaFabricaDelPodcast",
+   "programs": [
+    "La Fábrica Podcast"
+   ],
+   "via": {},
+   "people": [],
+   "firstSeen": 1798645476717
+  },
+  "xr1fewlDx8Y": {
+   "id": "xr1fewlDx8Y",
+   "title": "Antes de comprar el Banco, fue convocado a Malvinas",
+   "publishedAt": "2026-12-30T14:00:06Z",
+   "status": "none",
+   "start": null,
+   "channel": "La Fábrica Podcast",
+   "handle": "@LaFabricaDelPodcast",
+   "programs": [
+    "La Fábrica Podcast"
+   ],
+   "via": {},
+   "people": [],
+   "firstSeen": 1798645476717
+  },
+  "5UypzU5mS9Q": {
+   "id": "5UypzU5mS9Q",
+   "title": "#77 - El negocio que revolucionó las oficinas corporativas, Gabriel Bucher y Uri Iskin",
+   "publishedAt": "2026-12-30T11:21:22Z",
+   "status": "upcoming",
+   "start": "2026-12-30T23:00:00Z",
+   "channel": "La Fábrica Podcast",
+   "handle": "@LaFabricaDelPodcast",
+   "programs": [
+    "La Fábrica Podcast"
+   ],
+   "via": {},
+   "people": [],
+   "firstSeen": 1798645476717
+  },
+  "oAXUIRHZ0jQ": {
+   "id": "oAXUIRHZ0jQ",
+   "title": "Eial Moldavsky: ¿DEJAR ALGO QUE EMPEZASTE ES FRACASAR? | La Fórmula Podcast",
+   "publishedAt": "2026-12-09T21:00:26Z",
+   "status": "none",
+   "start": null,
+   "channel": "La Fórmula Podcast",
+   "handle": "@laformulapod",
+   "programs": [
+    "La Fórmula Podcast"
+   ],
+   "via": {},
+   "people": [],
+   "firstSeen": 1798645476717
   }
  },
  "sent": {
@@ -1577,15 +1577,23 @@
   "Cp3p3Q6vQfk:new": 1798493848423,
   "gHDEkHAdwiA:new": 1798546390142,
   "KzKCS4ji9t4:new": 1798574298532,
-  "HTImyEfAFiw:new": 1798574298532
+  "HTImyEfAFiw:new": 1798574298532,
+  "fblWdCi2eaw:new": 1798645476717,
+  "dvJQIwblDLs:new": 1798645476717,
+  "ElTdO4ockvc:new": 1798645476717,
+  "iRyR8-M_mdE:new": 1798645476717,
+  "EUWhghOpWEk:new": 1798645476717,
+  "Fg_WQZGHt-4:new": 1798645476717,
+  "Uo_YKPu3LmY:new": 1798645476717,
+  "L0FfC6KZKmU:new": 1798645476717
  },
  "day": {
   "date": "2026-12-30",
-  "count": 0
+  "count": 8
  },
  "initialized": true,
- "lastDigest": "2026-12-29",
- "lastDigestAt": 1798546390142,
+ "lastDigest": "2026-12-30",
+ "lastDigestAt": 1798645476717,
  "known": {
   "@Cronista_ar": true,
   "@laformulapod": true,
