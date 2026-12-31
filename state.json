@@ -44,64 +44,6 @@
    "people": [],
    "firstSeen": 1798311162236
   },
-  "5GNGsZ_5dFE": {
-   "id": "5GNGsZ_5dFE",
-   "title": "CUÁNTO CUESTA ABRIR UN CAFÉ MARTÍNEZ Y EN CUÁNTO TIEMPO SE RECUPERA LA INVERSIÓN | Sello Argento",
-   "publishedAt": "2026-12-23T10:40:46Z",
-   "status": "none",
-   "start": "2026-12-22T22:00:00Z",
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1798311162236
-  },
-  "AqT7_x5_feI": {
-   "id": "AqT7_x5_feI",
-   "title": "Lo que los análisis no detectan",
-   "publishedAt": "2026-12-26T15:00:29Z",
-   "status": "none",
-   "start": null,
-   "channel": "La Fábrica Podcast",
-   "handle": "@LaFabricaDelPodcast",
-   "programs": [
-    "La Fábrica Podcast"
-   ],
-   "via": {},
-   "people": [],
-   "firstSeen": 1798311162236
-  },
-  "d_K_pSrT59E": {
-   "id": "d_K_pSrT59E",
-   "title": "Los consejos de un banquero para invertir en Argentina",
-   "publishedAt": "2026-12-26T15:00:26Z",
-   "status": "none",
-   "start": null,
-   "channel": "La Fábrica Podcast",
-   "handle": "@LaFabricaDelPodcast",
-   "programs": [
-    "La Fábrica Podcast"
-   ],
-   "via": {},
-   "people": [],
-   "firstSeen": 1798311162236
-  },
-  "VrPew_iljsM": {
-   "id": "VrPew_iljsM",
-   "title": "La regla de las 3 E, en el fútbol, en la medicina y en la vida",
-   "publishedAt": "2026-12-26T15:00:17Z",
-   "status": "none",
-   "start": null,
-   "channel": "La Fábrica Podcast",
-   "handle": "@LaFabricaDelPodcast",
-   "programs": [
-    "La Fábrica Podcast"
-   ],
-   "via": {},
-   "people": [],
-   "firstSeen": 1798311162236
-  },
   "6CYQs0c38K0": {
    "id": "6CYQs0c38K0",
    "title": "Empezó vendiendo sus juguetes y hoy es el RELOJERO más joven de Argentina: Matías Islas",
@@ -1144,6 +1086,71 @@
    "via": {},
    "people": [],
    "firstSeen": 1798736516858
+  },
+  "Lvk9ytdGfjo": {
+   "id": "Lvk9ytdGfjo",
+   "title": "¿CON UN MILLÓN DE DÓLARES SOS POBRE? EL ANÁLISIS DE CLAUDIO ZUCHOVICKI | Sin Manual",
+   "publishedAt": "2026-12-31T20:30:31Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [
+    "Sin Manual"
+   ],
+   "via": {
+    "Sin Manual": "el título"
+   },
+   "people": [
+    {
+     "name": "Claudio Zuchovicki",
+     "confidence": "alta"
+    }
+   ],
+   "firstSeen": 1798756748734
+  },
+  "GbeuFG43pdo": {
+   "id": "GbeuFG43pdo",
+   "title": "¿QUÉ LE ESPERA A LA ECONOMÍA EN 2027?",
+   "publishedAt": "2026-12-31T19:07:12Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1798756748734
+  },
+  "qvXIUNpNq98": {
+   "id": "qvXIUNpNq98",
+   "title": "Visualizar, soñar y ejecutar: cómo lograr lo imposible con Horacio Marín | La Fórmula Podcast",
+   "publishedAt": "2026-12-18T11:00:20Z",
+   "status": "none",
+   "start": null,
+   "channel": "La Fórmula Podcast",
+   "handle": "@laformulapod",
+   "programs": [
+    "La Fórmula Podcast"
+   ],
+   "via": {},
+   "people": [],
+   "firstSeen": 1798756748734
+  },
+  "y9ea2E9L5tg": {
+   "id": "y9ea2E9L5tg",
+   "title": "Victoria Kopelowicz: TE TENÉS QUE SUBIR AL ESCENARIO | La Fórmula Podcast",
+   "publishedAt": "2026-12-11T16:00:12Z",
+   "status": "none",
+   "start": null,
+   "channel": "La Fórmula Podcast",
+   "handle": "@laformulapod",
+   "programs": [
+    "La Fórmula Podcast"
+   ],
+   "via": {},
+   "people": [],
+   "firstSeen": 1798756748734
   }
  },
  "sent": {
@@ -1597,11 +1604,12 @@
   "oLopNmJ8YPA:new": 1798736516858,
   "D9c0HzG3MmQ:new": 1798736516858,
   "HrI66o7fez0:new": 1798736516858,
-  "55PxU_3rA-g:new": 1798736516858
+  "55PxU_3rA-g:new": 1798736516858,
+  "Lvk9ytdGfjo:new": 1798756748734
  },
  "day": {
   "date": "2026-12-31",
-  "count": 6
+  "count": 7
  },
  "initialized": true,
  "lastDigest": "2026-12-31",
