@@ -5,45 +5,6 @@
   "@LaFabricaDelPodcast": "UUDFajagyC0Rq7l5mRSdUnIA"
  },
  "items": {
-  "CwDAIhn_hpk": {
-   "id": "CwDAIhn_hpk",
-   "title": "¿CÓMO HACER PLATA EMPRENDIENDO?",
-   "publishedAt": "2026-12-25T19:07:24Z",
-   "status": "none",
-   "start": null,
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1798232562715
-  },
-  "Y9R-SWTK1EY": {
-   "id": "Y9R-SWTK1EY",
-   "title": "Los debates ECONÓMICOS que pueden marcar el 2027 en Argentina | Rochi Grimaldi",
-   "publishedAt": "2026-12-25T19:00:25Z",
-   "status": "none",
-   "start": null,
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1798232562715
-  },
-  "HPYVMw2gWFs": {
-   "id": "HPYVMw2gWFs",
-   "title": "INFLACIÓN, ARANCELES Y POLÍTICA EXTERIOR: LOS DESAFÍOS DE TRUMP PARA 2027 🇺🇸",
-   "publishedAt": "2026-12-25T18:00:08Z",
-   "status": "none",
-   "start": null,
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1798232562715
-  },
   "yD9uNQNmXsU": {
    "id": "yD9uNQNmXsU",
    "title": "Los créditos personales siguen caros: ¿qué va a pasar en 2027? | Fernando Marull",
@@ -1041,8 +1002,8 @@
   "5UypzU5mS9Q": {
    "id": "5UypzU5mS9Q",
    "title": "#77 - El negocio que revolucionó las oficinas corporativas, Gabriel Bucher y Uri Iskin",
-   "publishedAt": "2026-12-30T11:21:22Z",
-   "status": "upcoming",
+   "publishedAt": "2026-12-30T23:00:08Z",
+   "status": "none",
    "start": "2026-12-30T23:00:00Z",
    "channel": "La Fábrica Podcast",
    "handle": "@LaFabricaDelPodcast",
@@ -1140,6 +1101,49 @@
    "via": {},
    "people": [],
    "firstSeen": 1798666859986
+  },
+  "e5wRlkOLcKQ": {
+   "id": "e5wRlkOLcKQ",
+   "title": "MARTINO REABRE EL DEBATE SOBRE LA DOLARIZACIÓN: “Hace 100 años que no tenemos moneda”",
+   "publishedAt": "2026-12-30T22:00:00Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1798682243300
+  },
+  "dxgRhDEpwks": {
+   "id": "dxgRhDEpwks",
+   "title": "Victoria Kopelowicz: ¿POR QUÉ LOS JÓVENES TIENEN MENOS SEXO? | La Fórmula Podcast",
+   "publishedAt": "2026-12-11T13:13:58Z",
+   "status": "none",
+   "start": null,
+   "channel": "La Fórmula Podcast",
+   "handle": "@laformulapod",
+   "programs": [
+    "La Fórmula Podcast"
+   ],
+   "via": {},
+   "people": [],
+   "firstSeen": 1798682243300
+  },
+  "YR8JMxS-AhY": {
+   "id": "YR8JMxS-AhY",
+   "title": "No existe la hoja en blanco: despertá tu creatividad con Victoria Kopelowicz | La Fórmula Podcast",
+   "publishedAt": "2026-12-11T11:00:31Z",
+   "status": "none",
+   "start": null,
+   "channel": "La Fórmula Podcast",
+   "handle": "@laformulapod",
+   "programs": [
+    "La Fórmula Podcast"
+   ],
+   "via": {},
+   "people": [],
+   "firstSeen": 1798682243300
   }
  },
  "sent": {
