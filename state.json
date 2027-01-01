@@ -5,49 +5,10 @@
   "@LaFabricaDelPodcast": "UUDFajagyC0Rq7l5mRSdUnIA"
  },
  "items": {
-  "gP9uDedjhNU": {
-   "id": "gP9uDedjhNU",
-   "title": "¿QUÉ DIJO CATALÁN SOBRE ALBERTO?",
-   "publishedAt": "2026-12-26T18:37:55Z",
-   "status": "none",
-   "start": null,
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1798311162236
-  },
-  "vEM6JsubAsk": {
-   "id": "vEM6JsubAsk",
-   "title": "¿EL DÓLAR PUEDE COMPLICAR LA BAJA DE LA INFLACIÓN EN 2027? | Iván Carrino",
-   "publishedAt": "2026-12-26T18:00:11Z",
-   "status": "none",
-   "start": null,
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1798311162236
-  },
   "6CYQs0c38K0": {
    "id": "6CYQs0c38K0",
    "title": "Empezó vendiendo sus juguetes y hoy es el RELOJERO más joven de Argentina: Matías Islas",
    "publishedAt": "2026-12-26T22:00:28Z",
-   "status": "none",
-   "start": null,
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1798324513739
-  },
-  "RAzGvYCBzkY": {
-   "id": "RAzGvYCBzkY",
-   "title": "LOS CINCO HECHOS QUE MARCARON LA POLÍTICA INTERNACIONAL EN 2026 🌎",
-   "publishedAt": "2026-12-26T20:30:16Z",
    "status": "none",
    "start": null,
    "channel": "El Cronista Stream",
@@ -1151,6 +1112,45 @@
    "via": {},
    "people": [],
    "firstSeen": 1798773294345
+  },
+  "jIiyu8dOqsk": {
+   "id": "jIiyu8dOqsk",
+   "title": "\"SIN EL RIGI ES IMPOSIBLE\": por qué los grandes proyectos necesitan este régimen",
+   "publishedAt": "2027-01-01T18:00:25Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1798829534473
+  },
+  "2YtNgsq4bVg": {
+   "id": "2YtNgsq4bVg",
+   "title": "¿SE AGOTA EL MARGEN ECONÓMICO?",
+   "publishedAt": "2027-01-01T15:34:10Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1798829534473
+  },
+  "mlq1CmwkwUQ": {
+   "id": "mlq1CmwkwUQ",
+   "title": "Antes de Milei, casi NADIE hablaba de estas IDEAS: qué pasó en Argentina | Agustín Laje",
+   "publishedAt": "2027-01-01T15:00:33Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1798829534473
   }
  },
  "sent": {
@@ -1612,8 +1612,8 @@
   "count": 0
  },
  "initialized": true,
- "lastDigest": "2026-12-31",
- "lastDigestAt": 1798736516858,
+ "lastDigest": "2027-01-01",
+ "lastDigestAt": 1798829534473,
  "known": {
   "@Cronista_ar": true,
   "@laformulapod": true,
