@@ -5,66 +5,10 @@
   "@LaFabricaDelPodcast": "UUDFajagyC0Rq7l5mRSdUnIA"
  },
  "items": {
-  "R-g-nOoSFWY": {
-   "id": "R-g-nOoSFWY",
-   "title": "¿ES MOMENTO DE COMPRAR BITCOIN?",
-   "publishedAt": "2026-12-27T18:40:03Z",
-   "status": "none",
-   "start": null,
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1798401305477
-  },
-  "itvqjSoRkJE": {
-   "id": "itvqjSoRkJE",
-   "title": "Cómo es la MENTALIDAD de un empresario EXITOSO | Jonatan Loidi en Sin Manual",
-   "publishedAt": "2026-12-27T18:00:09Z",
-   "status": "none",
-   "start": null,
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [
-    "Sin Manual"
-   ],
-   "via": {
-    "Sin Manual": "el título"
-   },
-   "people": [],
-   "firstSeen": 1798401305477
-  },
-  "9g5hlTw3uM8": {
-   "id": "9g5hlTw3uM8",
-   "title": "¿ARGENTINA DEBERÍA DEJAR EL MERCOSUR?",
-   "publishedAt": "2026-12-27T15:33:04Z",
-   "status": "none",
-   "start": null,
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1798401305477
-  },
   "1kNC3xKea8Q": {
    "id": "1kNC3xKea8Q",
    "title": "¿CÓMO SE PREPARA LLA PARA 2027?",
    "publishedAt": "2026-12-27T23:06:21Z",
-   "status": "none",
-   "start": null,
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1798413928711
-  },
-  "0IFMBBhslV0": {
-   "id": "0IFMBBhslV0",
-   "title": "¿POR QUÉ MILEI NO PUDO LLEVAR ADELANTE LA DOLARIZACIÓN EN LA ARGENTINA? | Agustín Etchebarne",
-   "publishedAt": "2026-12-27T22:30:04Z",
    "status": "none",
    "start": null,
    "channel": "El Cronista Stream",
@@ -1149,6 +1093,62 @@
    "via": {},
    "people": [],
    "firstSeen": 1798899198957
+  },
+  "QW6I-h62bRc": {
+   "id": "QW6I-h62bRc",
+   "title": "STURZENEGGER APUNTÓ CONTRA EL KIRCHNERISMO",
+   "publishedAt": "2027-01-02T19:04:48Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1798918099869
+  },
+  "alNVPoZcRns": {
+   "id": "alNVPoZcRns",
+   "title": "¿VACA MUERTA PUEDE DERRAMAR MÁS?",
+   "publishedAt": "2027-01-02T15:34:18Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1798918099869
+  },
+  "CAS66Hm7azU": {
+   "id": "CAS66Hm7azU",
+   "title": "Empresas y emprendedores hablan distintos idiomas",
+   "publishedAt": "2027-01-02T15:00:35Z",
+   "status": "none",
+   "start": null,
+   "channel": "La Fábrica Podcast",
+   "handle": "@LaFabricaDelPodcast",
+   "programs": [
+    "La Fábrica Podcast"
+   ],
+   "via": {},
+   "people": [],
+   "firstSeen": 1798918099869
+  },
+  "uthbXXkei2Q": {
+   "id": "uthbXXkei2Q",
+   "title": "Encontró la confianza en el gimnasio",
+   "publishedAt": "2027-01-02T15:00:04Z",
+   "status": "none",
+   "start": null,
+   "channel": "La Fábrica Podcast",
+   "handle": "@LaFabricaDelPodcast",
+   "programs": [
+    "La Fábrica Podcast"
+   ],
+   "via": {},
+   "people": [],
+   "firstSeen": 1798918099869
   }
  },
  "sent": {
@@ -1604,11 +1604,13 @@
   "HrI66o7fez0:new": 1798736516858,
   "55PxU_3rA-g:new": 1798736516858,
   "Lvk9ytdGfjo:new": 1798756748734,
-  "No9l3QUyfl4:new": 1798899198957
+  "No9l3QUyfl4:new": 1798899198957,
+  "CAS66Hm7azU:new": 1798918099869,
+  "uthbXXkei2Q:new": 1798918099869
  },
  "day": {
   "date": "2027-01-02",
-  "count": 1
+  "count": 3
  },
  "initialized": true,
  "lastDigest": "2027-01-02",
