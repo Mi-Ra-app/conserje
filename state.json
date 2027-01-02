@@ -5,34 +5,6 @@
   "@LaFabricaDelPodcast": "UUDFajagyC0Rq7l5mRSdUnIA"
  },
  "items": {
-  "UonuyJYyXQU": {
-   "id": "UonuyJYyXQU",
-   "title": "Café Martínez puso a prueba un mozo robot y reveló qué pasó con el servicio | Leandro Canabe",
-   "publishedAt": "2026-12-27T13:00:02Z",
-   "status": "none",
-   "start": null,
-   "channel": "El Cronista Stream",
-   "handle": "@Cronista_ar",
-   "programs": [],
-   "via": {},
-   "people": [],
-   "firstSeen": 1798384683086
-  },
-  "jcu2qVaRFZk": {
-   "id": "jcu2qVaRFZk",
-   "title": "El día que el Kinesiólogo de River le dijo que no a Gallardo",
-   "publishedAt": "2026-12-27T15:00:18Z",
-   "status": "none",
-   "start": null,
-   "channel": "La Fábrica Podcast",
-   "handle": "@LaFabricaDelPodcast",
-   "programs": [
-    "La Fábrica Podcast"
-   ],
-   "via": {},
-   "people": [],
-   "firstSeen": 1798384683086
-  },
   "R-g-nOoSFWY": {
    "id": "R-g-nOoSFWY",
    "title": "¿ES MOMENTO DE COMPRAR BITCOIN?",
@@ -1149,6 +1121,34 @@
    "via": {},
    "people": [],
    "firstSeen": 1798849504107
+  },
+  "UmfaSrTKRa8": {
+   "id": "UmfaSrTKRa8",
+   "title": "¿Por qué la integración de América Latina NO SOBREVIVE a los cambios de gobierno?",
+   "publishedAt": "2027-01-02T14:00:33Z",
+   "status": "none",
+   "start": null,
+   "channel": "El Cronista Stream",
+   "handle": "@Cronista_ar",
+   "programs": [],
+   "via": {},
+   "people": [],
+   "firstSeen": 1798899198957
+  },
+  "No9l3QUyfl4": {
+   "id": "No9l3QUyfl4",
+   "title": "¿Formarte o matarte trabajando?",
+   "publishedAt": "2027-01-02T14:00:09Z",
+   "status": "none",
+   "start": null,
+   "channel": "La Fábrica Podcast",
+   "handle": "@LaFabricaDelPodcast",
+   "programs": [
+    "La Fábrica Podcast"
+   ],
+   "via": {},
+   "people": [],
+   "firstSeen": 1798899198957
   }
  },
  "sent": {
@@ -1603,15 +1603,16 @@
   "D9c0HzG3MmQ:new": 1798736516858,
   "HrI66o7fez0:new": 1798736516858,
   "55PxU_3rA-g:new": 1798736516858,
-  "Lvk9ytdGfjo:new": 1798756748734
+  "Lvk9ytdGfjo:new": 1798756748734,
+  "No9l3QUyfl4:new": 1798899198957
  },
  "day": {
   "date": "2027-01-02",
-  "count": 0
+  "count": 1
  },
  "initialized": true,
- "lastDigest": "2027-01-01",
- "lastDigestAt": 1798829534473,
+ "lastDigest": "2027-01-02",
+ "lastDigestAt": 1798899198957,
  "known": {
   "@Cronista_ar": true,
   "@laformulapod": true,
